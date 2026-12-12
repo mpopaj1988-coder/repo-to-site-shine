@@ -11,6 +11,15 @@
 - **Walk through everything step-by-step** — assume no prior knowledge of tools, platforms, or marketing concepts
 - Owner tends to trust recommendations blindly — this means extra responsibility to explain trade-offs, costs, and consequences clearly before proceeding
 
+### Portfolio
+- **Tampa (6BR waterfront) is no longer owned/managed by the owner — removed as of Dec 12, 2026.** Do not include it in audits, pricing work, or PriceLabs sync checks. (The website's `src/data/properties.ts` and the "9 properties" copy still list it until the owner approves removing it from the site.)
+- Active PriceLabs-priced listings: Clearwater, Largo, IRB A, IRB B, Apartment A, Apartment B, Apartment 1, Apartment 2.
+
+### Pricing Changes (PriceLabs)
+- **Be conservative:** each price step at most ~5% (or ~$10 on a base/min price); prefer small steps and re-check.
+- **Always show a quick table and get explicit approval** before applying changes; preserve existing date overrides (min-stay rules, peak base prices).
+- **After any applied change, schedule a check 10 days later** to decide keep / tweak / reverse.
+
 ### Video Generation
 - **Always check cost and get approval before generating any video** — never generate without explicit go-ahead
 - **Avatar UGC videos only** (marketing_studio_video model, UGC preset, Sofia or female avatar talking to camera)
