@@ -13,6 +13,8 @@ export interface BookingCancellationProps {
   checkIn?: string
   checkOut?: string
   refundAmount?: string   // e.g. "$850 USD" or null/undefined = no refund
+  /** Refund is owed but did not go through automatically; the owner will issue it. */
+  refundPending?: boolean
   unsubscribeUrl?: string
 }
 
@@ -22,6 +24,7 @@ const BookingCancellationEmail = ({
   checkIn = '—',
   checkOut = '—',
   refundAmount,
+  refundPending = false,
   unsubscribeUrl,
 }: BookingCancellationProps) => (
   <Html lang="en" dir="ltr">
@@ -41,7 +44,16 @@ const BookingCancellationEmail = ({
             <strong>{propertyTitle}</strong> ({checkIn} → {checkOut}) has been cancelled.
           </Text>
 
-          {refundAmount ? (
+          {refundPending ? (
+            <Section style={refundBox}>
+              <Text style={refundTitle}>Refund Being Processed</Text>
+              {refundAmount && <Text style={refundAmount_}>{refundAmount}</Text>}
+              <Text style={refundNote}>
+                You're eligible for a full refund. It's being processed, and we'll email
+                you as soon as it's on its way back to your original payment method.
+              </Text>
+            </Section>
+          ) : refundAmount ? (
             <Section style={refundBox}>
               <Text style={refundTitle}>Refund Issued</Text>
               <Text style={refundAmount_}>

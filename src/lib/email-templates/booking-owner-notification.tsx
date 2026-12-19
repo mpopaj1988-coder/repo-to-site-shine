@@ -24,6 +24,8 @@ export interface BookingOwnerNotificationProps {
   total?: string
   stripeSessionId?: string
   hospitableCreated?: boolean
+  /** Hospitable's error message when the reservation could not be created. */
+  hospitableError?: string
 }
 
 const BookingOwnerNotificationEmail = ({
@@ -44,6 +46,7 @@ const BookingOwnerNotificationEmail = ({
   total = '—',
   stripeSessionId = '—',
   hospitableCreated = false,
+  hospitableError,
 }: BookingOwnerNotificationProps) => (
   <Html lang="en" dir="ltr">
     <Head />
@@ -138,6 +141,9 @@ const BookingOwnerNotificationEmail = ({
                 ? '✓ Reservation created in Hospitable — calendar blocked automatically.'
                 : '⚠ Could not create reservation in Hospitable. Please block these dates manually to prevent double-booking.'}
             </Text>
+            {!hospitableCreated && hospitableError && (
+              <Text style={reasonText}>Hospitable said: {hospitableError}</Text>
+            )}
           </Section>
 
           <Text style={smallText}>
@@ -209,6 +215,7 @@ const warningBox = {
   backgroundColor: '#fffbeb', margin: '20px 0',
 }
 const statusText = { fontSize: '13px', color: '#333', margin: '0', lineHeight: '1.5' }
+const reasonText = { fontSize: '12px', color: '#92400e', margin: '8px 0 0', lineHeight: '1.5' }
 const smallText = { fontSize: '12px', color: '#999', margin: '0 0 4px' }
 const hr = { borderColor: '#e5e5e5', margin: '24px 0 16px' }
 const footer = { fontSize: '12px', color: '#999', margin: '0' }
