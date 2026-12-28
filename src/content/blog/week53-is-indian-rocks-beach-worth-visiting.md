@@ -28,7 +28,7 @@ Our [Indian Rocks Beach vacation rental with a private hot tub](https://seaandci
 
 One of Indian Rocks Beach's biggest advantages is its location. Visitors can easily explore Clearwater Beach, Largo, downtown St. Petersburg, and Tampa attractions while staying in a quieter setting.
 
-For larger families or groups who want a waterfront experience with even more room, the [Tampa waterfront home that sleeps 15](https://seaandcityrentals.com/listings/tampa) is a 30-minute drive from IRB and gives everyone their own space.
+For larger families or groups who want even more room, the [Largo pool home that sleeps 11](https://seaandcityrentals.com/listings/largo) is five minutes from IRB and gives everyone their own space.
 
 ## Great Restaurants
 

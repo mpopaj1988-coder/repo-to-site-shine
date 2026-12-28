@@ -16,11 +16,11 @@ interface PropertyShowcaseProps {
 
 const properties = [
   {
-    slug: 'tampa',
-    title: 'Waterfront 6BR Pool Home',
-    location: 'Tampa, FL',
-    tagline: 'Sleeps 15 · Heated pool · Private dock · Hot tub',
-    badge: 'Most Popular',
+    slug: 'clearwater',
+    title: 'Clearwater Family Pool Home',
+    location: 'Clearwater, FL',
+    tagline: 'Sleeps 14 · Heated pool · Fire pit · 9 min to the beach',
+    badge: 'Most Reviewed',
   },
   {
     slug: 'stpete-hottub',
@@ -91,7 +91,7 @@ const PropertyShowcaseEmail = ({
 
           <Section style={{ textAlign: 'center', margin: '24px 0' }}>
             <Button style={button} href={`${SITE_URL}/properties`}>
-              See all 9 properties
+              See all 8 properties
             </Button>
           </Section>
 

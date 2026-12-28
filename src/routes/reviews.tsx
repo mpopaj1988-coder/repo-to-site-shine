@@ -24,7 +24,7 @@ function ReviewsPage() {
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
           <p className="text-[11px] font-medium uppercase tracking-[0.35em] text-[var(--color-gold)]">Guest Reviews</p>
           <h1 className="mt-4 font-display text-4xl font-medium leading-tight tracking-tight sm:text-6xl">What our guests say</h1>
-          <p className="mt-4 text-white/75">{total.toLocaleString()}+ verified reviews across our 9 Florida properties.</p>
+          <p className="mt-4 text-white/75">{total.toLocaleString()}+ verified reviews across our 8 Florida properties.</p>
         </div>
       </section>
       <section className="mx-auto max-w-7xl px-6 py-20 lg:px-10">

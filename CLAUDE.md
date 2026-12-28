@@ -29,7 +29,7 @@ The value pitch is: hosts get both a guest email capture system AND a profession
 
 ## Project Overview
 
-**Sea & City Rentals** is a vacation rental website for 9 properties across the Tampa Bay area (Tampa, St. Petersburg, Clearwater, Largo, Indian Rocks Beach). It is a full-stack SSR React app deployed to **Cloudflare Workers**, built on **TanStack Start** with file-based routing.
+**Sea & City Rentals** is a vacation rental website for 8 properties across the Tampa Bay area (St. Petersburg, Clearwater, Largo, Indian Rocks Beach). It is a full-stack SSR React app deployed to **Cloudflare Workers**, built on **TanStack Start** with file-based routing.
 
 The site enables direct bookings (bypassing Airbnb fees), displays live pricing/availability from the Hospitable PMS API, captures email leads, and publishes a travel blog targeting Tampa Bay visitors.
 
@@ -66,7 +66,7 @@ src/
 ├── content/
 │   └── blog/                 # Markdown blog posts (frontmatter + body)
 ├── data/
-│   ├── properties.ts         # Source of truth for all 9 properties
+│   ├── properties.ts         # Source of truth for all 8 properties
 │   ├── guides.ts             # Neighborhood guide data (Tampa, St. Pete, Clearwater)
 │   └── galleryAlts.ts        # Alt-text manifest for property gallery images
 ├── hooks/                    # Custom React hooks
@@ -213,7 +213,7 @@ export const myFn = createServerFn({ method: "GET" })
 Use `track()` from `@/lib/analytics` for GA4 events — always use this helper, never call `window.gtag` directly:
 ```ts
 import { track } from "@/lib/analytics";
-track("book_direct_click", { surface: "header", property: "tampa" });
+track("book_direct_click", { surface: "header", property: "clearwater" });
 ```
 
 **Tracked events (complete list):**
@@ -248,14 +248,17 @@ All properties are defined in `src/data/properties.ts`. Each entry includes:
 - `categories` — `"Beach"`, `"City"`, `"Large Groups"` (used for filter tabs)
 - Gallery images are auto-discovered from `src/assets/properties/<slug>/` and ordered by `galleryAlts.ts`
 
-**Current properties (9 total):** `tampa`, `largo`, `irb-b`, `clearwater`, `irb-a`, `stpete-sunsoaked`, `stpete-modern`, `stpete-hottub`, `stpete-patio`
+**Current properties (8 total):** `largo`, `irb-b`, `clearwater`, `irb-a`, `stpete-sunsoaked`, `stpete-modern`, `stpete-hottub`, `stpete-patio`
+
+The Tampa home (`tampa`) was removed in December 2026. `/listings/tampa` redirects (301) to `/properties`, blog posts that linked it now link the Clearwater or Largo home, and the Tampa city guide (`/explore/tampa`) stays, showing the most-reviewed homes.
 
 ### Adding a New Property
 
 1. Create `src/assets/properties/<slug>/` and add numbered `.jpg` photos
 2. Add alt-text entries in `src/data/galleryAlts.ts`
 3. Add the property object in `src/data/properties.ts`
-4. Update the property count in marketing copy on the homepage (currently hardcoded as "9")
+4. Update the property count, hardcoded as "8" (or "eight") on the homepage, About, Map, Properties, Reviews, listing and guide pages, and in the property-showcase and weekly-reminder emails
+5. For its WiFi page (`/wifi/<slug>`) and QR plaque (`/plaque/<slug>`), add it to `WIFI_CONFIG` in `src/data/wifiConfig.server.ts`, `VALID_SLUGS` in `src/routes/plaque.$slug.tsx` and `scripts/gen-qr-codes.mjs`
 
 ---
 

@@ -16,7 +16,7 @@ Why the shift? The answer comes down to comfort, convenience, and value.
 
 One hotel room can feel cramped quickly — especially when traveling with children, grandparents, or multiple families. Vacation rentals provide separate bedrooms, living rooms, kitchens, and outdoor spaces. Families can spend time together without feeling crowded.
 
-Our [Indian Rocks Beach vacation rental](https://seaandcityrentals.com/listings/irb-a) sleeps 6 in two bedrooms with a private hot tub and walk-to-beach access — the kind of space that no hotel room comes close to matching. For larger groups, the [Tampa waterfront home that sleeps 15](https://seaandcityrentals.com/listings/tampa) makes the hotel-vs-rental math even more obvious.
+Our [Indian Rocks Beach vacation rental](https://seaandcityrentals.com/listings/irb-a) sleeps 6 in two bedrooms with a private hot tub and walk-to-beach access — the kind of space that no hotel room comes close to matching. For larger groups, the [Clearwater pool home that sleeps 14](https://seaandcityrentals.com/listings/clearwater) makes the hotel-vs-rental math even more obvious.
 
 ## Better Value
 

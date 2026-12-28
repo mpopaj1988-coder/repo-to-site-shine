@@ -51,6 +51,11 @@ export function RealReviews({ limit = 6, propertySlug }: { limit?: number; prope
       let q = supabase
         .from("hospitable_reviews_cache")
         .select("hospitable_review_id, property_slug, guest_name, rating, text, review_date")
+        // Only homes still on the site: saved reviews include homes that have since left it.
+        .in(
+          "property_slug",
+          properties.map((p) => p.slug),
+        )
         .order("review_date", { ascending: false })
         .limit(limit);
       if (propertySlug) q = q.eq("property_slug", propertySlug);

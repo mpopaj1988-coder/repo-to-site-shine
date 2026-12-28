@@ -66,32 +66,6 @@ export type Property = {
 
 const data: Omit<Property, "image" | "images" | "imageAlts">[] = [
   {
-    slug: "tampa",
-    cleaningFee: 189,
-    hospitableId: "4c48de03-be86-4dc4-99de-45df7cd16d29",
-    airbnbUrl: "https://www.airbnb.com/rooms/1583296551133303414",
-    lat: 27.98832102, lng: -82.5822876,
-    alt: "Tampa Florida waterfront luxury 6-bedroom home with heated pool and private dock",
-    location: "Tampa, FL",
-    title: "Waterfront 6BR | Heated Pool + Dock | Sleeps 15",
-    description: "Waterfront Tampa vacation rental with heated pool, private dock and two master suites — sleeps 15 in luxury. Book direct and save.",
-    bedrooms: 6, bathrooms: 4, sleeps: 15,
-    feature: "Pool + Dock",
-    rating: 5.0, reviews: 16,
-    categories: ["Large Groups"],
-    badge: "Guest Favorite",
-    href: "https://seaandcityrentals.hospitable.rentals/",
-    directBookingUrl: "https://seaandcityrentals.hospitable.rentals/",
-    tagline: "Waterfront luxury for unforgettable group escapes.",
-    longDescription: "Escape to one of Tampa's most photographed waterfront vacation rentals — a 6-bedroom, 4-bath estate built for large families, milestone trips and reunions of up to 15 guests. Wake up in one of two oversized master suites, brew coffee on a sun-drenched lanai, then step from your private dock straight into the bay. Afternoons drift between the heated pool, the outdoor kitchen and the fire pit; evenings end with sunset cocktails over open water. Inside, a chef's kitchen, multiple living areas and resort-grade beds make group travel effortless. Five minutes to dining, seven minutes to Tampa International — the rare home where everyone gets their own space without ever leaving the property.",
-    amenities: ["Heated pool","Private dock","Outdoor kitchen","Fire pit","Two master suites","Smart TVs throughout","Fast Wi-Fi","Washer & dryer","Central A/C","Free parking"],
-    highlights: [
-      { icon: "🛥️", title: "Private dock", body: "Step right onto the water from your backyard." },
-      { icon: "🏊", title: "Heated pool", body: "Resort-style pool deck with seating for the group." },
-      { icon: "👨‍🍳", title: "Chef kitchen", body: "Gourmet kitchen with island, ideal for cooking together." },
-    ],
-  },
-  {
     slug: "largo",
     cleaningFee: 199,
     hospitableId: "eb384a9c-3877-4628-ae9b-f4f0d39ed132",

@@ -12,8 +12,8 @@ export function Footer() {
             Sea <span className="italic text-[var(--color-sea)]">&amp;</span> City Rentals
           </p>
           <p className="mt-4 max-w-md text-sm text-white/70">
-            Beautifully furnished vacation rentals across the Sunshine State — beach escapes,
-            waterfront homes and vibrant city retreats. Personally hosted with heart.
+            Beautifully furnished vacation rentals across the Sunshine State — beach escapes, family
+            pool homes and vibrant city retreats. Personally hosted with heart.
           </p>
           <Link
             to="/properties"

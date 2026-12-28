@@ -24,7 +24,7 @@ export const Route = createFileRoute("/map")({
   head: () => {
     const title = "Florida Vacation Rentals Map — Sea & City Rentals";
     const description =
-      "Explore all 9 Sea & City Rentals on an interactive map of Tampa Bay, St. Petersburg, Clearwater, Largo and Indian Rocks Beach.";
+      "Explore all 8 Sea & City Rentals on an interactive map of Tampa Bay, St. Petersburg, Clearwater, Largo and Indian Rocks Beach.";
     return {
       meta: [
         { title },
@@ -54,7 +54,7 @@ function MapPage() {
             Our properties, mapped
           </h1>
           <p className="mt-4 max-w-xl text-white/75">
-            Drop a pin and see how close you are to the beach. All 9 Sea &amp; City Rentals across
+            Drop a pin and see how close you are to the beach. All 8 Sea &amp; City Rentals across
             Tampa Bay, St. Petersburg, Clearwater, Largo and Indian Rocks Beach.
           </p>
         </div>

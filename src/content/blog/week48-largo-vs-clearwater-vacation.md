@@ -40,7 +40,7 @@ Many families choose Largo because it provides quick access to the beaches witho
 
 For families traveling with children, Largo often offers better overall value. Vacation rentals in Largo frequently provide multiple bedrooms, full kitchens, outdoor entertainment areas, and private pools — while Clearwater Beach remains only a short drive away.
 
-If your group is larger, our [Tampa waterfront home that sleeps 15](https://seaandcityrentals.com/listings/tampa) offers a similarly strategic location — a peaceful waterfront base with easy access to beaches, airport, and downtown Tampa.
+If your group is larger, our [Clearwater pool home that sleeps 14](https://seaandcityrentals.com/listings/clearwater) is 9 minutes from Clearwater Beach and 20 minutes from Tampa airport.
 
 ## Best of Both Worlds
 

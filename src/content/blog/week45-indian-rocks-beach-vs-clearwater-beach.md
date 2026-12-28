@@ -76,7 +76,7 @@ Hotels work well for short trips. However, families staying 4+ nights often pref
 * More room for children
 * Better value for larger groups
 
-For groups of 10 or more, the [Tampa waterfront home with a private pool and dock](https://seaandcityrentals.com/listings/tampa) is worth considering — it sleeps 15 and is still a short drive to both beaches.
+For groups of 10 or more, the [Clearwater pool home](https://seaandcityrentals.com/listings/clearwater) is worth considering — it sleeps 14 and is 9 minutes from Clearwater Beach.
 
 ## Final Thoughts
 

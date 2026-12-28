@@ -35,4 +35,4 @@ On a scorching July afternoon when everyone's had enough sand, Splash Harbour Wa
 * Many restaurants have kids menus and will accommodate early dinner — go at 5pm and skip the wait
 * Vacation rentals with a private pool are a lifesaver when afternoon storms roll in
 
-For large multi-family groups, the [6-bedroom Tampa home with pool and dock](https://seaandcityrentals.com/listings/tampa) is within 45 minutes of Clearwater's attractions and offers the outdoor space that makes a family trip genuinely comfortable. [Browse all available properties](https://seaandcityrentals.com/properties) to find the right fit for your group size and budget.
+For large multi-family groups, the [4-bedroom Clearwater pool home](https://seaandcityrentals.com/listings/clearwater) sleeps 14, is 9 minutes from Clearwater Beach and offers the outdoor space that makes a family trip genuinely comfortable. [Browse all available properties](https://seaandcityrentals.com/properties) to find the right fit for your group size and budget.

@@ -1,4 +1,4 @@
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { Layout } from "@/components/site/Layout";
 import { PropertyCard } from "@/components/site/PropertyCard";
@@ -16,6 +16,8 @@ export const Route = createFileRoute("/listings/$slug")({
   }),
   staleTime: 5 * 60 * 1000,
   loader: async ({ params }) => {
+    // The Tampa home is no longer listed: send old links and search results to all homes.
+    if (params.slug === "tampa") throw redirect({ to: "/properties", statusCode: 301 });
     const p = properties.find((x) => x.slug === params.slug);
     if (!p) throw notFound();
     let pricing: Pricing = null;
@@ -508,7 +510,7 @@ function BookDirectFooter() {
         data-testid="listing-footer-book-direct"
         className="text-xs uppercase tracking-[0.3em] text-[var(--color-gold)] underline-offset-4 hover:underline"
       >
-        See all 9 properties →
+        See all 8 properties →
       </a>
     </div>
   );

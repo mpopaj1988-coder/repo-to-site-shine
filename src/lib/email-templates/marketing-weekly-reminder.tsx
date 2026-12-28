@@ -26,7 +26,7 @@ const WeeklyReminderEmail = ({ code, unsubscribeUrl }: WeeklyReminderProps) => (
         <Section style={body}>
           <Text style={text}>
             Just a friendly nudge — the code we sent you is still active, and it's good
-            on any of our 9 properties across Tampa, St. Pete, Clearwater, and Indian
+            on any of our 8 properties across St. Pete, Clearwater, Largo, and Indian
             Rocks Beach.
           </Text>
 

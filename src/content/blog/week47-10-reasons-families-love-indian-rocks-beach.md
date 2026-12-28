@@ -46,7 +46,7 @@ From local docks to charter trips, fishing is a popular activity.
 
 ## 9. Close to Clearwater Attractions
 
-Families can easily visit Clearwater Beach and return to a quieter setting. For those who want the Tampa side of the bay too, the [Tampa waterfront home that sleeps 15](https://seaandcityrentals.com/listings/tampa) is a great base for exploring the whole region.
+Families can easily visit Clearwater Beach and return to a quieter setting. For bigger groups, the [Largo pool home that sleeps 11](https://seaandcityrentals.com/listings/largo) is five minutes from Indian Rocks Beach and a great base for exploring the whole region.
 
 ## 10. Excellent Vacation Rentals
 

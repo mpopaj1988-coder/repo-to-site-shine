@@ -97,7 +97,7 @@ export const template = {
   displayName: 'Booking Cancellation',
   previewData: {
     guestName: 'Jessica M.',
-    propertyTitle: 'Waterfront 6BR | Heated Pool + Dock | Sleeps 15',
+    propertyTitle: 'Family Pool Getaway | 9 Min to Clearwater Beach',
     checkIn: 'June 15, 2026',
     checkOut: 'June 22, 2026',
     refundAmount: '$3,850 USD',

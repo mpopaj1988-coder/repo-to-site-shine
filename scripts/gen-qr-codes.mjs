@@ -2,7 +2,6 @@ import QRCode from "qrcode";
 import { mkdirSync } from "fs";
 
 const SLUGS = {
-  "tampa": "Waterfront 6BR Tampa",
   "largo": "Luxury Pool Home Largo",
   "irb-b": "Walk to Beach — IRB (Unit A)",
   "clearwater": "Family Pool Home Clearwater",

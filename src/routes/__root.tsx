@@ -74,7 +74,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Sea & City Rentals — Florida Vacation Rentals in Tampa, St. Pete & the Beaches" },
+      {
+        title: "Sea & City Rentals — Florida Vacation Rentals in Tampa Bay, St. Pete & the Beaches",
+      },
       {
         name: "description",
         content:
@@ -84,17 +86,25 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "theme-color", content: "#152238" },
       { property: "og:site_name", content: "Sea & City Rentals" },
       { property: "og:type", content: "website" },
-      { property: "og:title", content: "Sea & City Rentals — Florida Vacation Rentals in Tampa, St. Pete & the Beaches" },
+      {
+        property: "og:title",
+        content:
+          "Sea & City Rentals — Florida Vacation Rentals in Tampa Bay, St. Pete & the Beaches",
+      },
       {
         property: "og:description",
         content:
-          "Beach escapes, waterfront homes and vibrant city retreats across Florida. Book direct & skip the platform fees.",
+          "Beach escapes, family pool homes and vibrant city retreats across Florida. Book direct & skip the platform fees.",
       },
       { property: "og:image", content: "https://www.seaandcityrentals.com/og.jpg" },
       { property: "og:image:width", content: "1200" },
       { property: "og:image:height", content: "630" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Sea & City Rentals — Florida Vacation Rentals in Tampa, St. Pete & the Beaches" },
+      {
+        name: "twitter:title",
+        content:
+          "Sea & City Rentals — Florida Vacation Rentals in Tampa Bay, St. Pete & the Beaches",
+      },
       {
         name: "twitter:description",
         content:

@@ -25,7 +25,7 @@ interface LastMinuteProps {
 }
 
 const FALLBACK_PROPS: AvailableProp[] = [
-  { title: 'Waterfront 6BR Pool Home', location: 'Tampa, FL', slug: 'tampa', tagline: 'Sleeps 15 · Heated pool · Private dock', openWindow: 'Dates open' },
+  { title: 'Clearwater Family Pool Home', location: 'Clearwater, FL', slug: 'clearwater', tagline: 'Sleeps 14 · Heated pool · 9 min to the beach', openWindow: 'Dates open' },
   { title: 'Indian Rocks Beachside Retreat', location: 'Indian Rocks Beach, FL', slug: 'irb-a', tagline: 'Sleeps 6 · Steps to the beach · Hot tub', openWindow: 'Dates open' },
 ]
 
@@ -100,7 +100,7 @@ export const template = {
   previewData: {
     firstName: 'Jessica',
     availableProps: [
-      { title: 'Waterfront 6BR Pool Home', location: 'Tampa, FL', slug: 'tampa', tagline: 'Sleeps 15 · Heated pool · Private dock', openWindow: 'Jun 7–11' },
+      { title: 'Clearwater Family Pool Home', location: 'Clearwater, FL', slug: 'clearwater', tagline: 'Sleeps 14 · Heated pool · 9 min to the beach', openWindow: 'Jun 7–11' },
       { title: 'St. Pete Rooftop Hot Tub', location: 'St. Petersburg, FL', slug: 'stpete-hottub', tagline: 'Sleeps 4 · Rooftop terrace · Walk to downtown', openWindow: 'Jun 9–12' },
     ] as AvailableProp[],
     promoCode: 'RETURN10',
