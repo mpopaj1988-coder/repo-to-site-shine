@@ -1,16 +1,12 @@
-import * as React from "react";
-import { render } from "@react-email/components";
 import { createServerFn } from "@tanstack/react-start";
 import { createClient } from "@supabase/supabase-js";
-import { sendLovableEmail } from "@lovable.dev/email-js";
-import { sendResendEmail } from "@/lib/resend-email";
-import { TEMPLATES } from "@/lib/email-templates/registry";
+import { cancelHospitableReservation } from "@/lib/hospitable-reservations.server";
+import { getOrCreateUnsubscribeToken, sendTemplateEmail } from "@/lib/send-template-email.server";
 import type { BookingCancellationProps } from "@/lib/email-templates/booking-cancellation";
+import type { BookingCancellationOwnerProps } from "@/lib/email-templates/booking-cancellation-owner";
 
 const SUPABASE_URL = "https://bgollemualqrwfrxrmwx.supabase.co";
-const SITE_NAME = "Sea & City Rentals";
-const FROM_DOMAIN = "seaandcityrentals.com";
-const SENDER_DOMAIN = "notify.seaandcityrentals.com";
+const OWNER_EMAIL = "mpopaj1988@gmail.com";
 
 // Days-before-checkin threshold for a full refund.
 const REFUND_WINDOW_DAYS = 5;
@@ -27,12 +23,6 @@ function daysUntil(checkIn: string): number {
   return Math.ceil((checkinMs - todayMs) / (1000 * 60 * 60 * 24));
 }
 
-function genToken(): string {
-  const bytes = new Uint8Array(32);
-  crypto.getRandomValues(bytes);
-  return Array.from(bytes).map((b) => b.toString(16).padStart(2, "0")).join("");
-}
-
 function formatDate(iso: string): string {
   return new Date(iso).toLocaleDateString("en-US", {
     year: "numeric",
@@ -40,6 +30,41 @@ function formatDate(iso: string): string {
     day: "numeric",
     timeZone: "UTC",
   });
+}
+
+function formatMoney(amount: number, currency: string): string {
+  return `$${amount.toFixed(0)} ${currency.toUpperCase()}`;
+}
+
+/** Full refund of a Stripe payment. The idempotency key stops a retry from refunding twice. */
+async function refundPayment(
+  paymentIntentId: string | null,
+  idempotencyKey: string,
+): Promise<{ ok: true } | { ok: false; error: string }> {
+  if (!paymentIntentId)
+    return { ok: false, error: "No Stripe payment is on record for this booking." };
+  const stripeKey = process.env.STRIPE_SECRET_KEY;
+  if (!stripeKey) return { ok: false, error: "STRIPE_SECRET_KEY is not set on the server." };
+  try {
+    const res = await fetch("https://api.stripe.com/v1/refunds", {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${stripeKey}`,
+        "Content-Type": "application/x-www-form-urlencoded",
+        "Idempotency-Key": idempotencyKey,
+      },
+      body: new URLSearchParams({ payment_intent: paymentIntentId }).toString(),
+    });
+    if (res.ok) return { ok: true };
+    const err = (await res.json().catch(() => null)) as { error?: { message?: string } } | null;
+    const error = err?.error?.message ?? `HTTP ${res.status}`;
+    console.error("Stripe refund failed", error);
+    return { ok: false, error };
+  } catch (err) {
+    const error = err instanceof Error ? err.message : String(err);
+    console.error("Stripe refund error", error);
+    return { ok: false, error };
+  }
 }
 
 export type BookingRecord = {
@@ -57,6 +82,7 @@ export type BookingRecord = {
   status: string;
   cancel_token: string;
   created_at: string;
+  hospitable_reservation_id?: string | null;
 };
 
 export const getBookingByToken = createServerFn({ method: "GET" })
@@ -73,156 +99,153 @@ export const getBookingByToken = createServerFn({ method: "GET" })
     return row as BookingRecord;
   });
 
+export type CancelBookingResult = {
+  ok: boolean;
+  refunded: boolean;
+  /** True when the guest is owed a refund that Stripe did not accept; the owner is alerted. */
+  refundPending: boolean;
+  refundAmount: string | null;
+  error?: string;
+};
+
 export const cancelBooking = createServerFn({ method: "POST" })
   .inputValidator((data: { token: string }) => data)
-  .handler(
-    async ({ data }): Promise<{ ok: boolean; refunded: boolean; refundAmount: string | null; error?: string }> => {
-      if (!data.token) return { ok: false, refunded: false, refundAmount: null, error: "Invalid token" };
+  .handler(async ({ data }): Promise<CancelBookingResult> => {
+    const fail = (error: string): CancelBookingResult => ({
+      ok: false,
+      refunded: false,
+      refundPending: false,
+      refundAmount: null,
+      error,
+    });
+    if (!data.token) return fail("Invalid token");
 
-      const sb = adminClient();
-      const { data: row, error: fetchErr } = await sb
-        .from("bookings")
-        .select("*")
-        .eq("cancel_token", data.token)
-        .maybeSingle();
+    const sb = adminClient();
+    const { data: found, error: fetchErr } = await sb
+      .from("bookings")
+      .select("*")
+      .eq("cancel_token", data.token)
+      .maybeSingle();
+    if (fetchErr || !found) return fail("Booking not found");
+    const row = found as BookingRecord;
+    if (row.status !== "confirmed") return fail("Already cancelled");
 
-      if (fetchErr || !row) return { ok: false, refunded: false, refundAmount: null, error: "Booking not found" };
-      if (row.status !== "confirmed") return { ok: false, refunded: false, refundAmount: null, error: "Already cancelled" };
+    // Mark the booking cancelled first, and only if it is still confirmed, so a
+    // double-click or a second tab can't run the refund twice.
+    const { data: claimed, error: claimErr } = await sb
+      .from("bookings")
+      .update({ status: "cancelled", cancelled_at: new Date().toISOString() })
+      .eq("id", row.id)
+      .eq("status", "confirmed")
+      .select("id");
+    if (claimErr) {
+      console.error("Could not mark booking cancelled", row.id, claimErr);
+      return fail("Could not cancel booking");
+    }
+    if (!claimed?.length) return fail("Already cancelled");
 
-      const days = daysUntil(row.check_in);
-      const eligible = days >= REFUND_WINDOW_DAYS;
-      let refundAmount: number | null = null;
+    const totalPaid = Number(row.total_amount);
+    const days = daysUntil(row.check_in);
 
-      // Issue Stripe refund if within the free-cancellation window.
-      if (eligible && row.stripe_payment_intent_id) {
-        const stripeKey = process.env.STRIPE_SECRET_KEY;
-        if (stripeKey) {
-          const body = new URLSearchParams({
-            payment_intent: row.stripe_payment_intent_id,
-          });
-          const res = await fetch("https://api.stripe.com/v1/refunds", {
-            method: "POST",
-            headers: {
-              Authorization: `Bearer ${stripeKey}`,
-              "Content-Type": "application/x-www-form-urlencoded",
-            },
-            body: body.toString(),
-          });
-          if (res.ok) {
-            refundAmount = row.total_amount;
-          } else {
-            const err = (await res.json()) as { error?: { message?: string } };
-            console.error("Stripe refund failed", err.error?.message);
-          }
-        }
+    // Refund, if the guest cancelled inside the free-cancellation window.
+    let refundStatus: "refunded" | "not_eligible" | "failed" = "not_eligible";
+    let refundError: string | undefined;
+    if (days >= REFUND_WINDOW_DAYS) {
+      const refund = await refundPayment(row.stripe_payment_intent_id, `booking-refund-${row.id}`);
+      if (refund.ok) {
+        refundStatus = "refunded";
+        const { error: refundSaveErr } = await sb
+          .from("bookings")
+          .update({ refund_amount: totalPaid })
+          .eq("id", row.id);
+        if (refundSaveErr) console.error("Could not save refund amount", row.id, refundSaveErr);
+      } else {
+        refundStatus = "failed";
+        refundError = refund.error;
       }
+    }
 
-      // Update booking record.
-      await sb.from("bookings").update({
-        status: "cancelled",
-        refund_amount: refundAmount,
-        cancelled_at: new Date().toISOString(),
-      }).eq("id", row.id);
-
-      // Send cancellation email.
-      try {
-        const lovableApiKey = process.env.LOVABLE_API_KEY;
-        const resendApiKey = process.env.RESEND_API_KEY;
-
-        // Get or create unsubscribe token.
-        let unsubscribeToken = "";
-        const { data: existingUnsubToken } = await sb
-          .from("email_unsubscribe_tokens")
-          .select("token, used_at")
-          .eq("email", row.guest_email)
-          .maybeSingle();
-        unsubscribeToken = existingUnsubToken?.token ?? "";
-        if (!unsubscribeToken || existingUnsubToken?.used_at) {
-          unsubscribeToken = genToken();
-          await sb.from("email_unsubscribe_tokens").upsert(
-            { email: row.guest_email, token: unsubscribeToken },
-            { onConflict: "email" },
-          );
-        }
-        const unsubscribeUrl = `https://seaandcityrentals.com/unsubscribe?token=${encodeURIComponent(unsubscribeToken)}`;
-
-        const template = TEMPLATES["booking-cancellation"];
-        const props: BookingCancellationProps = {
-          guestName: row.guest_name ?? "Guest",
-          propertyTitle: row.property_title,
-          checkIn: formatDate(row.check_in),
-          checkOut: formatDate(row.check_out),
-          refundAmount: refundAmount != null
-            ? `$${refundAmount.toFixed(0)} ${row.currency.toUpperCase()}`
-            : undefined,
-          unsubscribeUrl,
-        };
-        const element = React.createElement(template.component, props);
-        const html = await render(element);
-        const text = await render(element, { plainText: true });
-        const subject = typeof template.subject === "function"
-          ? template.subject(props as Record<string, any>)
-          : template.subject;
-
-        if (lovableApiKey) {
-          await sendLovableEmail(
-            {
-              to: row.guest_email,
-              from: `${SITE_NAME} <noreply@${FROM_DOMAIN}>`,
-              sender_domain: SENDER_DOMAIN,
-              subject,
-              html,
-              text,
-              purpose: "transactional",
-              label: "booking-cancellation",
-              idempotency_key: `booking-cancel-${row.id}`,
-              unsubscribe_token: unsubscribeToken,
-            },
-            { apiKey: lovableApiKey, sendUrl: process.env.LOVABLE_SEND_URL },
-          );
-        } else if (resendApiKey) {
-          await sendResendEmail(
-            {
-              to: row.guest_email,
-              from: `${SITE_NAME} <noreply@${FROM_DOMAIN}>`,
-              subject,
-              html,
-              text,
-              reply_to: `vacation@${FROM_DOMAIN}`,
-              idempotency_key: `booking-cancel-${row.id}`,
-              unsubscribe_token: unsubscribeToken,
-            },
-            { apiKey: resendApiKey },
-          );
+    // Cancel the Hospitable reservation so the dates reopen on every channel.
+    let hospitableStatus: "cancelled" | "failed" | "not_linked" = "not_linked";
+    let hospitableError: string | undefined;
+    const hospitableApiKey = process.env.HOSPITABLE_API_KEY;
+    if (row.hospitable_reservation_id) {
+      if (!hospitableApiKey) {
+        hospitableStatus = "failed";
+        hospitableError = "HOSPITABLE_API_KEY is not set on the server.";
+      } else {
+        const cancelled = await cancelHospitableReservation(
+          row.hospitable_reservation_id,
+          "guest",
+          hospitableApiKey,
+        );
+        if (cancelled.ok) {
+          hospitableStatus = "cancelled";
         } else {
-          await sb.rpc("enqueue_email", {
-            queue_name: "transactional_emails",
-            payload: {
-              message_id: crypto.randomUUID(),
-              to: row.guest_email,
-              from: `${SITE_NAME} <noreply@${FROM_DOMAIN}>`,
-              sender_domain: SENDER_DOMAIN,
-              subject,
-              html,
-              text,
-              purpose: "transactional",
-              label: "booking-cancellation",
-              idempotency_key: `booking-cancel-${row.id}`,
-              unsubscribe_token: unsubscribeToken,
-              queued_at: new Date().toISOString(),
-            },
-          });
+          hospitableStatus = "failed";
+          hospitableError = cancelled.error;
         }
-      } catch (err) {
-        console.error("cancellation email failed", err);
       }
+    }
 
-      return {
-        ok: true,
-        refunded: refundAmount != null,
-        refundAmount: refundAmount != null
-          ? `$${refundAmount.toFixed(0)} ${row.currency.toUpperCase()}`
-          : null,
+    const refundAmount =
+      refundStatus === "not_eligible" ? null : formatMoney(totalPaid, row.currency);
+
+    // Tell the guest.
+    try {
+      const unsubscribeToken = await getOrCreateUnsubscribeToken(sb, row.guest_email);
+      const guestProps: BookingCancellationProps = {
+        guestName: row.guest_name ?? "Guest",
+        propertyTitle: row.property_title,
+        checkIn: formatDate(row.check_in),
+        checkOut: formatDate(row.check_out),
+        refundAmount: refundAmount ?? undefined,
+        refundPending: refundStatus === "failed",
+        unsubscribeUrl: `https://seaandcityrentals.com/unsubscribe?token=${encodeURIComponent(unsubscribeToken)}`,
       };
-    },
-  );
+      await sendTemplateEmail(sb, {
+        templateName: "booking-cancellation",
+        to: row.guest_email,
+        props: guestProps,
+        idempotencyKey: `booking-cancel-${row.id}`,
+        unsubscribeToken,
+      });
+    } catch (err) {
+      console.error("cancellation email failed", err);
+    }
+
+    // Tell the owner what happened and anything left to do by hand.
+    try {
+      const ownerProps: BookingCancellationOwnerProps = {
+        guestName: row.guest_name ?? "A guest",
+        guestEmail: row.guest_email,
+        propertyTitle: row.property_title,
+        checkIn: formatDate(row.check_in),
+        checkOut: formatDate(row.check_out),
+        nights: row.nights,
+        totalPaid: formatMoney(totalPaid, row.currency),
+        daysBeforeCheckIn: Math.max(0, days),
+        refundStatus,
+        refundAmount: refundAmount ?? undefined,
+        refundError,
+        hospitableStatus,
+        hospitableError,
+        stripePaymentIntentId: row.stripe_payment_intent_id ?? undefined,
+      };
+      await sendTemplateEmail(sb, {
+        templateName: "booking-cancellation-owner",
+        to: OWNER_EMAIL,
+        props: ownerProps,
+        idempotencyKey: `booking-cancel-owner-${row.id}`,
+      });
+    } catch (err) {
+      console.error("owner cancellation email failed", err);
+    }
+
+    return {
+      ok: true,
+      refunded: refundStatus === "refunded",
+      refundPending: refundStatus === "failed",
+      refundAmount,
+    };
+  });

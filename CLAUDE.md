@@ -288,6 +288,15 @@ Three exported server functions:
 
 All use in-process stale-while-revalidate caching (1h fresh / 24h stale for pricing; 15min / 6h for availability). They also set `Cache-Control` headers for CDN caching.
 
+### Direct booking sync (`src/lib/hospitable-reservations.server.ts`)
+
+Each paid website booking is written to Hospitable so its dates close on Airbnb, VRBO and Booking.com:
+- **Create**: `POST /v2/reservations` with `property_id` in the JSON body. `/v2/properties/{uuid}/reservations` does not exist; an earlier version posted there, so no website booking reached Hospitable. Amounts are in cents.
+- **Cancel**: `POST /v2/reservations/{uuid}/cancel` with `{ "initiated_by": "guest" | "host" }`.
+- On each booking row: the reservation UUID in `hospitable_reservation_id` (cancel needs it), its short code in `hospitable_reservation_code` (what Hospitable shows), and the failure reason in `hospitable_sync_error` (cleared on success). A guest cancelling via `/cancel-booking` refunds through Stripe (5+ days out), cancels the Hospitable reservation, and emails both guest (`booking-cancellation`) and owner (`booking-cancellation-owner`).
+- Both owner emails print Hospitable's error message when a call fails, so the owner knows to block or unblock dates by hand.
+- developer.hospitable.com is not reachable from cloud sessions. The Hospitable MCP's `get-tool-schema` and the `hospitable` npm SDK both document these endpoints.
+
 ---
 
 ## Email System
@@ -311,13 +320,14 @@ The email system uses Supabase `pgmq` message queues and `@lovable.dev/email-js`
 
 | Table | Purpose |
 |---|---|
+| `bookings` | Direct (Stripe) bookings: amounts, `status` (`confirmed`/`cancelled`), `cancel_token`, `hospitable_reservation_id` / `_code`, `hospitable_sync_error` |
 | `email_leads` | Email captures from signup forms |
 | `email_send_log` | Audit trail for all email send attempts |
 | `email_unsubscribe_tokens` | One-time tokens for unsubscribe links |
 | `suppressed_emails` | Bounce/complaint suppression list |
 | `hospitable_reviews_cache` | Reviews fetched by `/api/public/refresh-reviews` |
 
-Migrations are in `supabase/migrations/`. Run them against the project (`ywstqonfcfjfqfuwscya`) via `supabase db push` or Supabase dashboard SQL editor.
+Migrations are in `supabase/migrations/`. Run them against project `bgollemualqrwfrxrmwx` ("sea and city rentals"), the one the server code and `.mcp.json` use, via the Supabase MCP `apply_migration` or the dashboard SQL editor. Name the file with the version the live database records, so the two histories match. `supabase/config.toml` still names `ywstqonfcfjfqfuwscya`, which is not in the owner's Supabase account.
 
 ---
 

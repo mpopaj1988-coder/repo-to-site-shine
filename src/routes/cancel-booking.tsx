@@ -36,7 +36,11 @@ function CancelBookingPage() {
   const { token } = Route.useSearch();
   const [booking, setBooking] = useState<BookingRecord | null>(null);
   const [phase, setPhase] = useState<Phase>("loading");
-  const [result, setResult] = useState<{ refunded: boolean; refundAmount: string | null } | null>(null);
+  const [result, setResult] = useState<{
+    refunded: boolean;
+    refundPending: boolean;
+    refundAmount: string | null;
+  } | null>(null);
 
   useEffect(() => {
     if (!token) { setPhase("not-found"); return; }
@@ -54,7 +58,11 @@ function CancelBookingPage() {
     try {
       const res = await cancelBooking({ data: { token } });
       if (res.ok) {
-        setResult({ refunded: res.refunded, refundAmount: res.refundAmount });
+        setResult({
+          refunded: res.refunded,
+          refundPending: res.refundPending,
+          refundAmount: res.refundAmount,
+        });
         setPhase("done");
       } else {
         setPhase("error");
@@ -191,6 +199,14 @@ function CancelBookingPage() {
                 <p className="mt-1 text-emerald-600">
                   Allow 5–10 business days to appear on your statement.
                 </p>
+              </div>
+            ) : result?.refundPending ? (
+              <div className="mt-6 rounded-sm bg-emerald-50 px-6 py-4 text-sm">
+                <p className="font-semibold text-emerald-700">
+                  Your full refund{result.refundAmount ? ` of ${result.refundAmount}` : ""} is being
+                  processed
+                </p>
+                <p className="mt-1 text-emerald-600">We'll email you as soon as it's on its way.</p>
               </div>
             ) : (
               <div className="mt-6 rounded-sm bg-muted/40 px-6 py-4 text-sm text-muted-foreground">

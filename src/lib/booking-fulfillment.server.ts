@@ -3,7 +3,8 @@
  * checkout session is paid:
  *   1. Store the booking in the `bookings` table.
  *   2. Send the guest a confirmation email with a cancel link.
- *   3. Create a Hospitable reservation to block the calendar.
+ *   3. Create a Hospitable reservation to block the calendar, and save its id
+ *      on the booking so a guest cancellation can cancel it again.
  *   4. Send the owner a notification email.
  *
  * Used by BOTH the Stripe webhook (src/routes/api/webhooks/stripe.ts) and the
@@ -16,6 +17,7 @@ import { render } from "@react-email/components";
 import { createClient } from "@supabase/supabase-js";
 import { sendLovableEmail } from "@lovable.dev/email-js";
 import { sendResendEmail } from "@/lib/resend-email";
+import { createHospitableReservation } from "@/lib/hospitable-reservations.server";
 import { TEMPLATES } from "@/lib/email-templates/registry";
 import type { BookingConfirmationProps } from "@/lib/email-templates/booking-confirmation";
 import type { BookingOwnerNotificationProps } from "@/lib/email-templates/booking-owner-notification";
@@ -26,7 +28,6 @@ const SITE_URL = "https://www.seaandcityrentals.com";
 const FROM_DOMAIN = "seaandcityrentals.com";
 const SENDER_DOMAIN = "notify.seaandcityrentals.com";
 const OWNER_EMAIL = "mpopaj1988@gmail.com";
-const HOSPITABLE_API = "https://public.api.hospitable.com/v2";
 
 function genToken(): string {
   const bytes = new Uint8Array(32);
@@ -43,72 +44,6 @@ function formatDate(iso: string): string {
     day: "numeric",
     timeZone: "UTC",
   });
-}
-
-// ── Hospitable reservation creation ──────────────────────────────────────────
-
-async function createHospitableReservation(opts: {
-  hospitableId: string;
-  checkIn: string;
-  checkOut: string;
-  guestFirstName: string;
-  guestLastName: string;
-  guestEmail: string;
-  adults: number;
-  pets: number;
-  accommodationCents: number;
-  cleaningFeeCents: number;
-  petFeeCents: number;
-  taxCents: number;
-  currency: string;
-  stripeSessionId: string;
-  apiKey: string;
-}): Promise<boolean> {
-  const url = `${HOSPITABLE_API}/properties/${opts.hospitableId}/reservations`;
-  const body = {
-    check_in: opts.checkIn,
-    check_out: opts.checkOut,
-    guests: {
-      adults: Math.max(1, opts.adults),
-      ...(opts.pets > 0 ? { pets: opts.pets } : {}),
-    },
-    guest: {
-      first_name: opts.guestFirstName,
-      last_name: opts.guestLastName,
-      email: opts.guestEmail,
-    },
-    language: "en",
-    channel: "direct",
-    notes: `Booked via seaandcityrentals.com — Stripe session: ${opts.stripeSessionId}`,
-    financials: {
-      currency: opts.currency.toUpperCase(),
-      accommodation: opts.accommodationCents,
-      ...(opts.cleaningFeeCents > 0 ? { cleaning_fee: opts.cleaningFeeCents } : {}),
-      ...(opts.petFeeCents > 0 ? { pet_fee: opts.petFeeCents } : {}),
-      ...(opts.taxCents > 0 ? { pass_through_taxes: opts.taxCents } : {}),
-    },
-  };
-
-  try {
-    const res = await fetch(url, {
-      method: "POST",
-      headers: {
-        Authorization: `Bearer ${opts.apiKey}`,
-        "Content-Type": "application/json",
-        Accept: "application/json",
-      },
-      body: JSON.stringify(body),
-    });
-    if (!res.ok) {
-      const err = await res.text();
-      console.error("Hospitable reservation creation failed", res.status, err);
-      return false;
-    }
-    return true;
-  } catch (err) {
-    console.error("Hospitable reservation creation error", err);
-    return false;
-  }
 }
 
 // ── Fulfillment ──────────────────────────────────────────────────────────────
@@ -352,29 +287,75 @@ export async function fulfillCheckoutSession(
     console.error("confirmation email failed", err);
   }
 
-  // Create Hospitable reservation to block the calendar.
+  // Create Hospitable reservation to block the calendar on every channel.
+  // A Stripe retry of the same session must not create a second reservation,
+  // so skip creation when this booking is already linked to one. Read in its
+  // own query so a missing column (migration not yet applied) can't break the
+  // cancel-token lookup above.
+  const { data: linked } = await sb
+    .from("bookings")
+    .select("hospitable_reservation_id")
+    .eq("stripe_session_id", sessionId)
+    .maybeSingle();
+  const existingReservationId: string | null = linked?.hospitable_reservation_id ?? null;
+
   const hospitableApiKey = process.env.HOSPITABLE_API_KEY;
   let hospitableCreated = false;
-  if (hospitableId && hospitableApiKey) {
-    hospitableCreated = await createHospitableReservation({
-      hospitableId,
-      checkIn,
-      checkOut,
-      guestFirstName,
-      guestLastName,
-      guestEmail,
-      adults: guestCount,
-      pets,
-      accommodationCents,
-      cleaningFeeCents,
-      petFeeCents,
-      taxCents,
-      currency,
-      stripeSessionId: sessionId,
-      apiKey: hospitableApiKey,
-    });
+  let hospitableError: string | undefined;
+  if (existingReservationId) {
+    hospitableCreated = true;
   } else if (!hospitableId) {
-    console.warn("No hospitable_id in Stripe metadata — calendar not blocked for session", sessionId);
+    hospitableError = "This property has no Hospitable ID on the website.";
+    console.warn("No hospitable_id in Stripe metadata — calendar not blocked:", sessionId);
+  } else if (!hospitableApiKey) {
+    hospitableError = "HOSPITABLE_API_KEY is not set on the server.";
+    console.error("HOSPITABLE_API_KEY not configured — calendar not blocked:", sessionId);
+  } else {
+    const created = await createHospitableReservation(
+      {
+        propertyId: hospitableId,
+        checkIn,
+        checkOut,
+        adults: guestCount,
+        pets,
+        guest: { firstName: guestFirstName, lastName: guestLastName, email: guestEmail },
+        currency,
+        accommodationCents,
+        cleaningFeeCents,
+        petFeeCents,
+        taxCents,
+        notes: `Booked via seaandcityrentals.com — Stripe session: ${sessionId}`,
+      },
+      hospitableApiKey,
+    );
+    if (created.ok) {
+      hospitableCreated = true;
+      const { error: linkErr } = await sb
+        .from("bookings")
+        .update({
+          hospitable_reservation_id: created.reservationId,
+          hospitable_reservation_code: created.reservationCode,
+          hospitable_sync_error: null,
+        })
+        .eq("stripe_session_id", sessionId);
+      if (linkErr) {
+        console.error("Could not save Hospitable reservation on booking", sessionId, linkErr);
+      }
+    } else {
+      hospitableError = created.error;
+    }
+  }
+
+  // Keep the reason on the booking as well as in the owner email, so a booking
+  // whose dates are still open on the other channels can be found later.
+  if (hospitableError) {
+    const { error: syncErr } = await sb
+      .from("bookings")
+      .update({ hospitable_sync_error: hospitableError })
+      .eq("stripe_session_id", sessionId);
+    if (syncErr) {
+      console.error("Could not save Hospitable sync error on booking", sessionId, syncErr);
+    }
   }
 
   // Send owner notification email.
@@ -398,6 +379,7 @@ export async function fulfillCheckoutSession(
       total: `$${totalAmount.toFixed(0)} ${currency.toUpperCase()}`,
       stripeSessionId: sessionId,
       hospitableCreated,
+      hospitableError,
     };
     const ownerElement = React.createElement(ownerTemplate.component, ownerProps);
     const ownerHtml = await render(ownerElement);
