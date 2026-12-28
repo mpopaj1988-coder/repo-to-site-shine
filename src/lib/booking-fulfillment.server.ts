@@ -330,17 +330,31 @@ export async function fulfillCheckoutSession(
     );
     if (created.ok) {
       hospitableCreated = true;
-      if (created.reservationId) {
-        const { error: linkErr } = await sb
-          .from("bookings")
-          .update({ hospitable_reservation_id: created.reservationId })
-          .eq("stripe_session_id", sessionId);
-        if (linkErr) {
-          console.error("Could not save Hospitable reservation id on booking", sessionId, linkErr);
-        }
+      const { error: linkErr } = await sb
+        .from("bookings")
+        .update({
+          hospitable_reservation_id: created.reservationId,
+          hospitable_reservation_code: created.reservationCode,
+          hospitable_sync_error: null,
+        })
+        .eq("stripe_session_id", sessionId);
+      if (linkErr) {
+        console.error("Could not save Hospitable reservation on booking", sessionId, linkErr);
       }
     } else {
       hospitableError = created.error;
+    }
+  }
+
+  // Keep the reason on the booking as well as in the owner email, so a booking
+  // whose dates are still open on the other channels can be found later.
+  if (hospitableError) {
+    const { error: syncErr } = await sb
+      .from("bookings")
+      .update({ hospitable_sync_error: hospitableError })
+      .eq("stripe_session_id", sessionId);
+    if (syncErr) {
+      console.error("Could not save Hospitable sync error on booking", sessionId, syncErr);
     }
   }
 

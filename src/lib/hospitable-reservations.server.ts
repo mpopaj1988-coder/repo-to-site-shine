@@ -71,10 +71,14 @@ export type CreateReservationInput = {
   notes: string;
 };
 
+/**
+ * Returns the new reservation's id, which the API needs to cancel it, and its
+ * code, the short reference Hospitable shows on screen.
+ */
 export async function createHospitableReservation(
   input: CreateReservationInput,
   apiKey: string,
-): Promise<HospitableResult<{ reservationId: string | null }>> {
+): Promise<HospitableResult<{ reservationId: string | null; reservationCode: string | null }>> {
   const body = {
     property_id: input.propertyId,
     check_in: input.checkIn,
@@ -112,12 +116,15 @@ export async function createHospitableReservation(
       console.error("Hospitable reservation creation failed", error);
       return { ok: false, error };
     }
-    const json = (await res.json().catch(() => null)) as { data?: { id?: string } } | null;
+    const json = (await res.json().catch(() => null)) as {
+      data?: { id?: string; code?: string };
+    } | null;
     const reservationId = json?.data?.id ?? null;
+    const reservationCode = json?.data?.code ?? null;
     if (!reservationId) {
       console.warn("Hospitable reservation created but no id in response");
     }
-    return { ok: true, reservationId };
+    return { ok: true, reservationId, reservationCode };
   } catch (err) {
     const error = describeError(err);
     console.error("Hospitable reservation creation error", error);
