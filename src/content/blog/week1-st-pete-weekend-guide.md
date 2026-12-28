@@ -26,13 +26,15 @@ Fly in, grab your rental car at TPA, and head over the Gandy or Howard Frankland
 
 ### Evening: Sunset & Dinner
 
-The Gulf Coast sunset is the real headline act of any trip here. Grab a drink from a beachfront bar around 7:30–8pm and just be present for it. For dinner, walk Corey Avenue and pick what looks good. Mastry's Brewing Co. is a local favorite for craft beer and bar bites. For fresh seafood, Crabby Bill's has been doing it right for decades.
+The Gulf Coast sunset is the real headline act of any trip here. Grab a drink from a beachfront bar around 7:30–8pm and just be present for it. For dinner, walk Corey Avenue and pick what looks good. For craft beer, Mastry's Brewing Co. on Blind Pass Road, at the north end of the island, is a local favorite.
 
-Already thinking about where to stay? [Browse Sea & City Rentals properties](https://seaandcityrentals.com) across St. Pete Beach, Clearwater, Indian Rocks Beach, and the broader Gulf Coast — book direct and skip the Airbnb fees entirely. For a quieter base just 20 minutes up the coast, the [walk-to-beach rental at Indian Rocks Beach](https://seaandcityrentals.com/listings/irb-a) with a hot tub is a great option for smaller groups.
+Already thinking about where to stay? [Browse Sea & City Rentals properties](https://seaandcityrentals.com/properties) across downtown St. Pete, Clearwater, Largo and Indian Rocks Beach — book direct and skip the Airbnb fees entirely. For a quieter base just 20 minutes up the coast, the [walk-to-beach rental at Indian Rocks Beach](https://seaandcityrentals.com/listings/irb-a) with a hot tub is a great option for smaller groups.
 
 ## Day 2: Downtown St. Pete + Waterfront
 
 Downtown St. Petersburg is one of the best mid-size city downtowns in the entire South — walkable, with a thriving arts and restaurant scene right on Tampa Bay. Plan to spend most of Day 2 here.
+
+Would you rather wake up downtown? Our [Sun-Soaked 2BR condo](https://seaandcityrentals.com/listings/stpete-sunsoaked) sleeps six and is steps from Central Ave and Crescent Lake, and the [private hot tub bungalow](https://seaandcityrentals.com/listings/stpete-hottub) sleeps four, three blocks from Central Avenue. Both are about a 20-minute drive from St. Pete Beach.
 
 ### Morning: Coffee & the Warehouse Arts District
 
@@ -44,9 +46,9 @@ The Salvador Dali Museum is one of the largest collections of Dali's work outsid
 
 ### Evening: Dinner in Downtown St. Pete
 
-* Locale Market: Upscale food hall, great for groups with different tastes — everyone gets what they want.
-* The Avenue: New American with a great craft cocktail program. Reservation recommended on weekends.
-* Sea Salt: Seafood-forward fine dining steps from the waterfront. The splurge option.
+* Il Ritorno: Modern Italian recognized by the Michelin Guide. The splurge option — book ahead on weekends.
+* Forbici Modern Italian: A big, lively coastal Italian room at the Sundial that opened in 2026. A good bet for groups.
+* Teak: On the fourth floor of Pier Point at the end of the St. Pete Pier, looking back across the water at the skyline.
 
 ## Day 3: Fort De Soto & Relaxed Beach Day
 
@@ -54,7 +56,8 @@ Set your alarm earlier than you think you need to — parking fills up by 9am in
 
 ## Getting Around Without a Headache
 
-* The Suncoast Beach Trolley runs along Gulf Blvd from Clearwater to Pass-a-Grille — great for evenings when you don't want to drive
+* The Suncoast Beach Trolley runs along Gulf Blvd between Clearwater Beach and Treasure Island — great for evenings when you don't want to drive. Its St. Pete Beach section is scheduled to end in early 2027, so check psta.net for the current route
+* The SunRunner bus connects downtown St. Pete and St. Pete Beach, so you can go between the two without parking twice
 * Downtown St. Pete has metered street parking and affordable garages — the Sundial garage is usually your best bet
 * Uber and Lyft work well between the beach and downtown St. Pete (about 20–25 min, budget $15–20 each way)
 

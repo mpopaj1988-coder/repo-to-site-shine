@@ -42,6 +42,8 @@ Popular attractions include:
 * Museums
 * Waterfront parks
 
+For a family of up to six, our [Sun-Soaked 2BR condo in downtown St. Pete](https://seaandcityrentals.com/listings/stpete-sunsoaked) has two king beds plus a sofa bed and a washer and dryer, and it's steps from the walking path around Crescent Lake.
+
 ## Why Vacation Rentals Work Better for Families
 
 Hotels often require multiple rooms for larger families. Vacation rentals provide full kitchens, private outdoor areas, multiple bedrooms, pool access, and better value. For many families, the rental becomes part of the vacation experience itself.

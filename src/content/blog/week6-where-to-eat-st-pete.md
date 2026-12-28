@@ -4,56 +4,65 @@ description: "A neighborhood-by-neighborhood guide to the best restaurants in St
 publishDate: "2026-06-12"
 author: "Sea & City Rentals"
 ---
+*Updated December 2026: we took out restaurants that have closed since this guide first ran and added newer favorites.*
+
 St. Petersburg has quietly become one of the best food cities in Florida — in the way where locals know it, visiting chefs talk about it, and anyone who eats their way through a weekend here leaves wondering why it took them so long to discover it.
 
-## Downtown St. Pete: The Waterfront & Central Ave
-
-### The Avenue
-
-New American cuisine with a creative cocktail program that punches above its weight. The menu changes seasonally and the service is genuinely warm. Make a reservation for Friday or Saturday dinner — the bar fills up fast.
-
-### Locale Market
-
-The play for groups with different tastes. A full-service food hall with multiple chef-driven counters — pasta, seafood, charcuterie, wood-fired meats. Great for families too.
-
-### Sea Salt
-
-The splurge option, and it earns it. Chef Roger Radwan's seafood-forward menu is consistently excellent, the room is beautiful, and the wine list is serious without being intimidating.
-
-### Intermezzo Coffee & Cocktails
-
-The anchor of morning and late night in downtown St. Pete. Excellent espresso, beautiful space, and a cocktail menu at night that makes it worth returning to after dinner.
-
-## Grand Central District
-
-### Burg
-
-Iconic St. Pete burger spot. Smash-style, properly seasoned, unpretentious. The craft beer list changes regularly and the fries are some of the best in the city.
+## Downtown St. Pete: The Waterfront & Beach Drive
 
 ### Il Ritorno
 
-Neighborhood Italian that understands what neighborhood Italian should be: handmade pasta, approachable wine, a warm room, food that makes you want to come back the next night.
+Chef David Benstock's modern Italian restaurant is recognized by the Michelin Guide and made the Tampa Bay Times list of the area's top 50 restaurants for 2026. It's a special-occasion dinner, so book ahead, especially for a weekend.
+
+### Forbici Modern Italian
+
+Opened in summer 2026 at the Sundial, in the space Sea Salt used to fill. Coastal Italian food in a big, lively room with around 400 seats, which makes it a good bet for a large group.
+
+### Birch & Vine
+
+The restaurant inside The Birchwood hotel on Beach Drive, across from the waterfront parks. Weekend brunch features endless mimosas. Afterward, head up to The Canopy, the hotel's rooftop lounge, for a drink with a view of the bay.
+
+### Teak at the St. Pete Pier
+
+On the fourth floor of the Pier Point building at the very end of the Pier, looking back across the water at the downtown skyline. Reserve ahead. For something more casual, Pier Teaki, an open-air tiki bar, is one floor up.
+
+## Central Avenue & the EDGE District
+
+### Intermezzo Coffee & Cocktails
+
+A coffee shop by day and a cocktail bar by night on Central Ave. Start the morning with espresso and come back after dinner for a coffee cocktail. Its sibling, Bar Mezzo, just down the avenue, is all about cocktails.
+
+### Bodega on Central
+
+Latin street food with a loyal following. The Cuban sandwich is the order. Casual and quick, and an easy lunch stop while you explore Central Ave.
 
 ### Mandarin Hide
 
-Cocktail bar first, food second — but both are excellent. One of the most creative cocktail programs in St. Pete, with genuinely good bar snacks. Good spot for a late first drink of the night.
-
-## The Edge District
+One of downtown's best-known cocktail bars, on the 200 block of Central. Dim, retro and usually busy, with a huge spirits list. A great first stop on a night out.
 
 ### Green Bench Brewing
 
-The go-to craft brewery for St. Pete locals. Excellent beer across a wide range of styles, huge outdoor dog-friendly space, and solid food. Perfect for a laid-back afternoon.
+The go-to craft brewery for St. Pete locals, in the EDGE District, with a big beer garden that's made for a laid-back afternoon.
 
-## St. Pete Beach Area
-
-### Crabby Bill's
-
-A Gulf Coast institution. Fresh grouper, stone crab, shrimp, and oysters — casual, waterfront, unpretentious. The grouper sandwich alone is worth the visit.
+## St. Pete Beach & Pass-a-Grille
 
 ### Mastry's Brewing Co.
 
-Right on Corey Avenue in St. Pete Beach. Excellent tap list and a kitchen that goes beyond bar food. The brisket tacos and smash burgers are regulars on the menu.
+On Blind Pass Road at the north end of St. Pete Beach, in a converted auto repair shop. A strong tap list and a relaxed local crowd. The brewery turned 10 in 2026.
 
-Make reservations Thursday before your weekend trip — popular spots book out quickly. And [ask your Sea & City Rentals host](https://seaandcityrentals.com) for their personal favorites — always the most useful food intel you'll get.
+### The Seahorse
 
-Staying in the area with a big group? The [Clearwater pool home](https://seaandcityrentals.com/listings/clearwater) — 4 bedrooms, heated pool, sleeps 14 — is a natural base for groups who want the full Tampa Bay experience. For smaller groups looking to stay close to the beach, the [walk-to-beach rental at Indian Rocks Beach](https://seaandcityrentals.com/listings/irb-a) is an easy drive to all the restaurants on this list.
+A Pass-a-Grille favorite that reopened in February 2026. Stop in after a morning on the beach at the quiet south end of the island.
+
+Make reservations the Thursday before your weekend trip — popular spots book out quickly. And [ask your Sea & City Rentals host](https://seaandcityrentals.com) for their personal favorites — always the most useful food intel you'll get.
+
+## Where to Stay to Eat Like a Local
+
+Want to walk to dinner? Our four St. Pete homes are close to Central Ave:
+
+* The [Sun-Soaked 2BR condo](https://seaandcityrentals.com/listings/stpete-sunsoaked) sleeps six with two king beds and is steps from Central Ave restaurants and Crescent Lake.
+* The [Art & Character bungalow](https://seaandcityrentals.com/listings/stpete-patio) sleeps six, has a dartboard game room, and is a walk from downtown nightlife.
+* The [private hot tub bungalow](https://seaandcityrentals.com/listings/stpete-hottub) sleeps four and is three blocks from Central Avenue.
+* The [Modern Retreat](https://seaandcityrentals.com/listings/stpete-modern) is a one-bedroom for two with a chef's kitchen and a private balcony.
+
+Staying in the area with a big group? The [Clearwater pool home](https://seaandcityrentals.com/listings/clearwater) — 4 bedrooms, heated pool, sleeps 14 — is a natural base for groups who want the full Tampa Bay experience. For smaller groups who want to be right by the sand, the [walk-to-beach rental at Indian Rocks Beach](https://seaandcityrentals.com/listings/irb-a) is a drive down Gulf Boulevard from the St. Pete Beach spots on this list.
