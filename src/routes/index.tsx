@@ -8,7 +8,7 @@ import { getListingPricing, type Pricing } from "@/lib/hospitable.functions";
 import { getPublishedPosts } from "@/lib/blog";
 import { track } from "@/lib/analytics";
 import heroBeach from "@/assets/hero-beach.jpg?format=webp&quality=85&as=url";
-import heroTampa from "@/assets/properties/tampa/3010EF30-59E8-45E4-A635-58D933FF1504.jpg?format=webp&quality=85&as=url";
+import heroClearwater from "@/assets/properties/clearwater/B7A0BCC2-B211-4442-A1EA-E0A80CB155C0.jpg?format=webp&quality=85&as=url";
 import heroLargo from "@/assets/hero-largo.jpg?format=webp&quality=85&as=url";
 import heroStpete from "@/assets/hero-stpete.jpg?format=webp&quality=85&as=url";
 import nella from "@/assets/nella.jpg?format=webp&quality=85&as=url";
@@ -42,7 +42,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Luxury short-term rentals in Tampa, St. Petersburg, Clearwater, Largo and Indian Rocks Beach. Book direct with the host and save up to 15% — no Airbnb fees.",
+          "Luxury short-term rentals across Tampa Bay in St. Petersburg, Clearwater, Largo and Indian Rocks Beach. Book direct with the host and save up to 15% — no Airbnb fees.",
       },
       {
         property: "og:title",
@@ -51,7 +51,7 @@ export const Route = createFileRoute("/")({
       {
         property: "og:description",
         content:
-          "Designer beach houses, waterfront homes and downtown retreats across Florida's Gulf Coast. Book direct and save up to 15%.",
+          "Designer beach houses, family pool homes and downtown retreats across Florida's Gulf Coast. Book direct and save up to 15%.",
       },
       { property: "og:image", content: "/og.jpg" },
     ],
@@ -78,7 +78,7 @@ export const Route = createFileRoute("/")({
 
 const heroSlides = [
   { img: heroBeach, label: "Indian Rocks Beach, FL", caption: "Gulf Sunsets · Steps from the Sand" },
-  { img: heroTampa, label: "Tampa, FL", caption: "Waterfront Estate · Pool + Private Dock" },
+  { img: heroClearwater, label: "Clearwater, FL", caption: "Family Pool Home · Sleeps 14" },
   { img: heroStpete, label: "St. Petersburg, FL", caption: "Downtown Retreat · Hot Tub Garden" },
   { img: heroLargo, label: "St. Petersburg, FL", caption: "Modern Apartment · Downtown Arts District" },
 ];
@@ -123,7 +123,7 @@ function Index() {
             <span className="text-white/95"> Hosted With Care.</span>
           </h1>
           <p className="mx-auto mt-5 max-w-xl text-balance text-[15px] leading-relaxed text-white/85 sm:mt-7 sm:text-lg">
-            Designer homes across Tampa, St. Petersburg, Clearwater and the Gulf beaches.
+            Designer homes across Tampa Bay — St. Petersburg, Clearwater and the Gulf beaches.
             Book direct with the host and save up to 15%.
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:mt-10 sm:flex-row sm:flex-wrap">
@@ -181,7 +181,7 @@ function Index() {
             to="/properties"
             className="text-sm font-medium text-[var(--color-deep)] underline-offset-4 hover:underline"
           >
-            View all 9 properties →
+            View all 8 properties →
           </Link>
         </div>
 

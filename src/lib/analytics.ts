@@ -9,7 +9,7 @@ export const GA4_MEASUREMENT_ID = "G-Y94QM048EZ";
  * Safely fire a GA4 event. Works only in the browser when gtag is loaded
  * (no-op during SSR or before GA loads). Use for conversion tracking.
  *
- * Example: track("book_direct_click", { surface: "header", property: "tampa" })
+ * Example: track("book_direct_click", { surface: "header", property: "clearwater" })
  */
 export function track(eventName: string, params?: Record<string, unknown>) {
   if (typeof window === "undefined") return;

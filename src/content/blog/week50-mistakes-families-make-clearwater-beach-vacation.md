@@ -18,7 +18,7 @@ The best vacation rentals and family-friendly properties often book months in ad
 
 Many travelers focus exclusively on Clearwater Beach and overlook nearby areas like Indian Rocks Beach, Largo, and St. Petersburg. These communities often offer more space, lower prices, and easier parking.
 
-Our [Indian Rocks Beach beach house with a hot tub](https://seaandcityrentals.com/listings/irb-a) and [2-bedroom IRB coastal home](https://seaandcityrentals.com/listings/irb-b) are both walk-to-beach and 15 minutes from everything Clearwater has to offer — at a fraction of the beachfront price. For large groups, the [Tampa waterfront home that sleeps 15](https://seaandcityrentals.com/listings/tampa) is similarly well-positioned for the whole region.
+Our [Indian Rocks Beach beach house with a hot tub](https://seaandcityrentals.com/listings/irb-a) and [2-bedroom IRB coastal home](https://seaandcityrentals.com/listings/irb-b) are both walk-to-beach and 15 minutes from everything Clearwater has to offer — at a fraction of the beachfront price. For large groups, the [Clearwater pool home that sleeps 14](https://seaandcityrentals.com/listings/clearwater) is just 9 minutes from Clearwater Beach.
 
 ## Mistake #3: Underestimating Parking Costs
 

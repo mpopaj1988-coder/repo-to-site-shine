@@ -29,7 +29,7 @@ Beachfront accommodations often command a significant premium. Properties locate
 
 Guests enjoy beach access while also having room to relax. Many vacation rentals near Indian Rocks Beach include full kitchens, multiple bedrooms, outdoor seating, hot tubs, and dedicated parking — a combination that's difficult to find in traditional hotels.
 
-Both our [IRB vacation rental](https://seaandcityrentals.com/listings/irb-a) and our [2-bedroom IRB coastal home](https://seaandcityrentals.com/listings/irb-b) offer exactly this setup: steps to the beach, private hot tub, all beach gear included. For larger groups who also want the waterfront experience, the [Tampa waterfront home that sleeps 15](https://seaandcityrentals.com/listings/tampa) is a 30-minute drive with a private pool and dock.
+Both our [IRB vacation rental](https://seaandcityrentals.com/listings/irb-a) and our [2-bedroom IRB coastal home](https://seaandcityrentals.com/listings/irb-b) offer exactly this setup: steps to the beach, private hot tub, all beach gear included. For larger groups, the [Largo pool home that sleeps 11](https://seaandcityrentals.com/listings/largo) is five minutes from Indian Rocks Beach, with a heated pool and fire pit.
 
 ## Walk to Restaurants and Attractions
 

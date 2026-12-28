@@ -28,7 +28,7 @@ export const Route = createFileRoute("/properties")({
       {
         name: "description",
         content:
-          "Browse all 9 Sea & City Rentals properties across Tampa, St. Petersburg, Clearwater, Largo and Indian Rocks Beach. Book direct to skip Airbnb fees.",
+          "Browse all 8 Sea & City Rentals properties across St. Petersburg, Clearwater, Largo and Indian Rocks Beach. Book direct to skip Airbnb fees.",
       },
       { property: "og:title", content: "Our Properties — Sea & City Rentals" },
       { property: "og:description", content: "Hand-picked Florida vacation rentals — book direct & save." },
@@ -48,11 +48,11 @@ function PropertiesPage() {
             Our Properties
           </p>
           <h1 className="mt-4 font-display text-5xl leading-tight sm:text-6xl">
-            All 9 rentals
+            All 8 rentals
           </h1>
           <p className="mt-4 max-w-xl text-white/75">
-            From waterfront pool homes to beachside hot-tub condos and downtown St. Pete retreats —
-            find the right space for your trip.
+            From family pool homes to beachside hot-tub condos and downtown St. Pete retreats — find
+            the right space for your trip.
           </p>
         </div>
       </section>

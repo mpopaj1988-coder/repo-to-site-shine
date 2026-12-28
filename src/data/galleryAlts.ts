@@ -5,44 +5,6 @@
 export type GalleryEntry = { file: string; alt: string };
 
 export const galleryManifest: Record<string, GalleryEntry[]> = {
-  // ===================== TAMPA =====================
-  tampa: [
-    { file: "IMG_7271.jpg", alt: "Tampa waterfront rental pool at night with illuminated palm trees reflected in glowing water" },
-    { file: "14773F44-0C3A-4B77-9D78-1B21DDFA61DE.jpg", alt: "Tampa waterfront rental heated pool at twilight with lounge chairs, wine and dramatic sunset sky" },
-    { file: "IMG_7268.jpg", alt: "Sparkling kidney-shaped pool with teal lounge chairs under vivid blue Florida sky at Tampa waterfront rental" },
-    { file: "38.jpg", alt: "Covered outdoor living room with string lights, sectional sofa, pink bougainvillea and heated pool view at Tampa waterfront rental" },
-    { file: "42.jpg", alt: "Tampa private dock at sunset with teal Adirondack chairs, lanterns and canal twilight views" },
-    { file: "9D177890-A454-411B-82D9-FB97C8B28E69.jpg", alt: "Four-poster king master suite with caramel leather club chairs, geometric rug and tropical palm views at Tampa waterfront rental" },
-    { file: "41.jpg", alt: "Spa primary suite soaking tub with candles, wine and book tray opening to four-poster master bedroom at Tampa rental" },
-    { file: "CAEB62AB-81FF-473C-9987-55F98F2418BB.jpg", alt: "Modern chef kitchen with large marble island, three wood rattan stools, orchid and gray cabinetry at Tampa rental" },
-    { file: "2108A0A7-7E0D-422D-91CD-BA4090C8D3F2.jpg", alt: "Round dining table set for four with French doors opening to outdoor patio and pool at Tampa rental" },
-    { file: "36.jpg", alt: "Open kitchen and dining area with marble island, bar stools and pool views through French doors at Tampa rental" },
-    { file: "19.jpg", alt: "Spacious open-plan living room with curved green sectional and smart TV in Tampa rental" },
-    { file: "7AECF52A-8D4F-4FE7-BB90-8514096AF852.jpg", alt: "Twin queen bedroom with olive curved velvet headboards, rust accent pillows, water views and ceiling fan at Tampa waterfront rental" },
-    { file: "D4A21E67-1FA7-4AF2-94D5-D258B25F887F.jpg", alt: "Twin queen bedroom with olive green headboards, rust pillows, wall-mounted smart TV and bright windows at Tampa vacation home" },
-    { file: "4299ED75-DE64-4415-A3E6-1C74B8BF78D7.jpg", alt: "Twin queen bedroom with dark green velvet headboards and pool canal views at Tampa waterfront home" },
-    { file: "2C5BA573-2562-4A58-A819-530D4008C40B.jpg", alt: "King bedroom with warm neutral tones, landscape art and en-suite bathroom access at Tampa rental" },
-    { file: "39112B37-8888-43F2-88E7-DBD4F9B2CC78.jpg", alt: "Cozy bedroom with terracotta platform bed, landscape painting and natural window light at Tampa vacation home" },
-    { file: "52.jpg", alt: "Pink upholstered queen bedroom with sunset view and ceiling fan at Tampa waterfront rental" },
-    { file: "30.jpg", alt: "Bunk bed room with full-size bunk, study desk and canal views at Tampa waterfront rental" },
-    { file: "54.jpg", alt: "Primary bath with freestanding soaking tub, marble accents and wood-look tile floors at Tampa rental" },
-    { file: "55.jpg", alt: "Designer master bath with freestanding tub, white subway tile walls and hex mosaic floor at Tampa rental" },
-    { file: "37.jpg", alt: "Spa bathroom with double arch mirrors, floating wood vanity and glass walk-in shower at Tampa rental" },
-    { file: "9CCE45C8-EF6A-4E5B-9953-3136562232D0.jpg", alt: "Bright bathroom with sage green vanity, black-framed mirror and glass walk-in shower at Tampa vacation home" },
-    { file: "CAC6B858-317C-498E-BD3E-790AF5136854.jpg", alt: "Guest bathroom with dark wood vanity, antique mirror, blue tile tub surround and teal mosaic floor at Tampa rental" },
-    { file: "47.jpg", alt: "Guest bathroom with blue tile surround, dark wood vanity and combo shower-tub at Tampa rental" },
-    { file: "3010EF30-59E8-45E4-A635-58D933FF1504.jpg", alt: "Heated pool with lounge chairs and wine under a vivid blue Florida sky at Tampa waterfront rental" },
-    { file: "14.jpg", alt: "Pool loungers and umbrella beside the heated pool at Tampa waterfront rental" },
-    { file: "22.jpg", alt: "Kitchen and dining area with marble island, fresh flowers and views to living room at Tampa rental" },
-    { file: "25.jpg", alt: "Curved green sectional living room with leather accent chairs and designer lighting at Tampa rental" },
-    { file: "48.jpg", alt: "Bright open kitchen and living area with marble island, flowers and garden views at Tampa rental" },
-    { file: "04.jpg", alt: "Renovated kitchen sink and quartz counters with tropical view at Tampa rental" },
-    { file: "45.jpg", alt: "Twin queen bedroom with green velvet headboards, water views and smart TV at Tampa waterfront home" },
-    { file: "IMG_7269.jpg", alt: "Workspace with desk, laptop, beach-scene smart TV and palm tree views at Tampa vacation home" },
-    { file: "IMG_7270.jpg", alt: "Tampa vacation home front exterior at pink and purple sunset with palm trees and manicured lawn" },
-    { file: "10.jpg", alt: "Aerial of Tampa pool home from canal showing yard, patio and private dock" },
-  ],
-
   // ===================== CLEARWATER =====================
   clearwater: [
     { file: "B7A0BCC2-B211-4442-A1EA-E0A80CB155C0.jpg", alt: "Clearwater pool home backyard at dramatic sunset with palm trees, lounge chairs, outdoor dining and lanterns" },

@@ -11,7 +11,7 @@ export const Route = createFileRoute("/about")({
       {
         name: "description",
         content:
-          "Meet Nella — host of Sea & City Rentals. Personally managing 9 vacation rentals across Tampa Bay and the Florida Gulf Coast for over 5 years.",
+          "Meet Nella — host of Sea & City Rentals. Personally managing 8 vacation rentals across Tampa Bay and the Florida Gulf Coast for over 5 years.",
       },
       { property: "og:title", content: "About Sea & City Rentals" },
       { property: "og:description", content: "Hosted with heart — meet Nella." },

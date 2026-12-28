@@ -89,7 +89,12 @@ function slugifyHeading(heading: string) {
 function GuidePage() {
   const { guide: g } = Route.useLoaderData() as { guide: Guide };
   const others = guides.filter((x) => x.slug !== g.slug);
-  const nearbyProperties = propertiesForGuide(g.slug);
+  const localProperties = propertiesForGuide(g.slug);
+  // A city with no home of its own (Tampa) shows our most-reviewed homes nearby instead.
+  const nearbyProperties =
+    localProperties.length > 0
+      ? localProperties
+      : [...properties].sort((a, b) => b.reviews - a.reviews || b.rating - a.rating);
 
   return (
     <Layout>
@@ -238,10 +243,10 @@ function GuidePage() {
           Stay nearby
         </p>
         <h2 className="mt-3 font-display text-3xl font-medium tracking-tight sm:text-4xl">
-          Find your perfect base in {g.city}
+          Find your perfect base {localProperties.length > 0 ? "in" : "near"} {g.city}
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
-          Book direct with us and save up to 15% on any of our nine Tampa Bay properties.
+          Book direct with us and save up to 15% on any of our eight Tampa Bay properties.
         </p>
       </section>
 

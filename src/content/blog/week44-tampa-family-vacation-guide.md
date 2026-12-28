@@ -32,7 +32,7 @@ This is where many visitors make an expensive mistake.
 
 Families often book multiple hotel rooms because they assume that's the easiest option. However, once parking fees, resort fees, and separate rooms are added together, hotels can become surprisingly expensive.
 
-Many larger families are now choosing vacation rentals instead. A [Tampa waterfront home with a private pool and dock](https://seaandcityrentals.com/listings/tampa) keeps everyone together and costs less per person than three separate hotel rooms.
+Many larger families are now choosing vacation rentals instead. A [Clearwater pool home that sleeps 14](https://seaandcityrentals.com/listings/clearwater) keeps everyone together and costs less per person than three separate hotel rooms.
 
 A family vacation rental provides:
 

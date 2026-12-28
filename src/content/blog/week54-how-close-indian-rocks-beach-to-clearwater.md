@@ -28,7 +28,7 @@ Popular attractions include Pier 60, dolphin cruises, beach shops, waterfront di
 
 ## The Best Strategy
 
-Many experienced travelers choose to stay in Indian Rocks Beach and visit Clearwater Beach. This provides the best balance between convenience and relaxation. For larger groups who need more bedrooms, the [Tampa waterfront home that sleeps 15](https://seaandcityrentals.com/listings/tampa) is about 30 minutes from both beaches and offers a private pool and dock on top of it.
+Many experienced travelers choose to stay in Indian Rocks Beach and visit Clearwater Beach. This provides the best balance between convenience and relaxation. For larger groups who need more bedrooms, the [Clearwater pool home that sleeps 14](https://seaandcityrentals.com/listings/clearwater) is 9 minutes from Clearwater Beach and has a heated pool on top of it.
 
 ## Vacation Rentals vs Hotels
 

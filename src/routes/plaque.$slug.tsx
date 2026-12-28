@@ -3,7 +3,6 @@ import QRCode from "react-qr-code";
 import { SITE_URL, properties } from "@/data/properties";
 
 const VALID_SLUGS = [
-  "tampa",
   "largo",
   "irb-b",
   "clearwater",

@@ -78,50 +78,6 @@ const IRB_BEACHES: Tip[] = [
 // ── Config ───────────────────────────────────────────────────────────────────
 
 export const WIFI_CONFIG: Record<string, PropertyHouseInfo> = {
-  tampa: {
-    propertyName: "Waterfront 6BR Tampa",
-    wifiNetwork: "waterfront",
-    wifiPassword: "vacation1",
-    checkInTime: "4:00 PM",
-    checkoutTime: "10:00 AM",
-    parking: "Park in the driveway or garage — room for multiple cars.",
-    address: "Tampa, FL",
-    emergencyContact: "248-766-2957",
-    guideSlug: "tampa",
-    notes: [
-      "Quiet hours: 10 PM – 8 AM. Neighbors are sensitive to noise.",
-      "Pool is heated to ~88°F and turns on automatically at arrival.",
-      "Induction cooktop: place a stainless steel pot on the burner first, then it turns on.",
-      "Check-out by 10 AM — no chores needed, you're on vacation! Enjoy your last morning and when you're ready to go, just head out. A 5-star review is the best thank-you we could ask for.",
-    ],
-    restaurants: [
-      { name: "Bern's Steak House", note: "One of the top 5 steakhouses in the USA — legendary Hyde Park institution" },
-      { name: "Armature Works", note: "Heights Public Market — multiple food halls, waterfront views, best vibe in Tampa" },
-      { name: "Columbia Restaurant (Ybor City)", note: "Florida's oldest restaurant — authentic Cuban, flamenco shows" },
-      { name: "Sparkman Wharf", note: "Waterfront food trucks, craft drinks, outdoor seating by the river" },
-      { name: "On Swann", note: "Hyde Park's top table — elegant, seasonal American cuisine" },
-    ],
-    activities: [
-      { name: "Florida Aquarium", note: "World-class aquarium right on the waterfront" },
-      { name: "Busch Gardens", note: "Theme park + wildlife — roller coasters and African safari animals" },
-      { name: "Tampa Riverwalk", note: "2.6-mile waterfront walk connecting parks, restaurants & the aquarium" },
-      { name: "Ybor City", note: "Historic cigar district — cobblestone streets, Cuban food & wild nightlife" },
-      { name: "Seminole Hard Rock Casino", note: "World-class casino, concerts, live entertainment & dining" },
-      { name: "Amalie Arena", note: "Tampa Bay Lightning home — check for concerts & events during your stay" },
-    ],
-    nightlife: [
-      { name: "Gaspar's Grotto (Ybor)", note: "Pirate-themed bar, legendary Cuban sandwiches, always packed" },
-      { name: "M. Bird at Armature Works", note: "Best rooftop bar in Tampa — views, cocktails, great crowd" },
-      { name: "CW's Gin Joint", note: "1920s speakeasy vibes, smooth jazz, handcrafted gin cocktails" },
-      { name: "EDGE Rooftop Bar", note: "Panoramic Tampa skyline views from the Epicurean Hotel" },
-    ],
-    beaches: [
-      { name: "Clearwater Beach", note: "Award-winning white sand — 25 min" },
-      { name: "St. Pete Beach", note: "Gorgeous Gulf Coast, great sunset bars — 25 min" },
-      { name: "Indian Rocks Beach", note: "Quieter, less crowded, great for families — 30 min" },
-    ],
-  },
-
   largo: {
     propertyName: "Luxury Pool Home Largo",
     wifiNetwork: "Oval",

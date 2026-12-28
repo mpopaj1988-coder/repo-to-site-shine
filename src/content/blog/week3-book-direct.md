@@ -12,7 +12,7 @@ Airbnb's guest service fee typically runs 14–16% on top of the nightly rate. O
 
 ## 2. The Nightly Rate Is Often Lower
 
-Hosts who list on Airbnb frequently set higher nightly rates to offset the platform's host fees (usually 3%). When you go direct, hosts can offer the same or lower price without taking a hit. It's a win for everyone except the platform. For example, the [Tampa waterfront property](https://seaandcityrentals.com/listings/tampa) — 6 bedrooms, heated pool, private dock, sleeps 15 — is available to book directly with transparent pricing and no platform fees.
+Hosts who list on Airbnb frequently set higher nightly rates to offset the platform's host fees (usually 3%). When you go direct, hosts can offer the same or lower price without taking a hit. It's a win for everyone except the platform. For example, the [Clearwater pool home](https://seaandcityrentals.com/listings/clearwater) — 4 bedrooms, heated pool, fenced yard, sleeps 14 — is available to book directly with transparent pricing and no platform fees.
 
 ## 3. You Talk to an Actual Human
 

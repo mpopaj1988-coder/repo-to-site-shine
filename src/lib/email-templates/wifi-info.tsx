@@ -147,7 +147,7 @@ export const template = {
     `WiFi & house guide — ${data.propertyName ?? "your property"}`,
   displayName: "WiFi & House Guide",
   previewData: {
-    propertyName: "Waterfront 6BR Tampa",
+    propertyName: "Family Pool Home Clearwater",
     wifiNetwork: "SeaCity_Tampa",
     wifiPassword: "SunshineState2025",
     checkInTime: "4:00 PM",
@@ -155,7 +155,7 @@ export const template = {
     parking: "Free parking in the driveway — room for 4 cars.",
     trash: "Trash pickup: Mondays. Bins in the garage.",
     emergencyContact: "248-766-2957",
-    guideSlug: "tampa",
+    guideSlug: "clearwater-beach",
     notes: [
       "Please lock all doors and windows when you leave.",
       "Pool heat is on and ready to enjoy.",

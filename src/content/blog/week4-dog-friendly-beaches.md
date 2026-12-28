@@ -6,7 +6,7 @@ author: "Sea & City Rentals"
 ---
 Let's be honest: leaving your dog behind when you go on vacation is the worst part of going on vacation. The good news? The Tampa Bay area is genuinely one of the best places in Florida to travel with your dog — and yes, that includes the beach.
 
-Traveling with a dog? [Sea & City Rentals has pet-friendly properties](https://seaandcityrentals.com) across Clearwater, Indian Rocks Beach, St. Pete, and more. Just let us know you're bringing a pup. For larger groups traveling with dogs, the [waterfront rental that sleeps 15](https://seaandcityrentals.com/listings/tampa) in Tampa has outdoor space and is a short drive from Fred Howard Park and Philippe Park.
+Traveling with a dog? [Sea & City Rentals has pet-friendly properties](https://seaandcityrentals.com) across Clearwater, Indian Rocks Beach, St. Pete, and more. Just let us know you're bringing a pup. For larger groups traveling with dogs, the [Clearwater pool home that sleeps 14](https://seaandcityrentals.com/listings/clearwater) has a large fenced yard.
 
 ## Fred Howard Park Beach — Tarpon Springs
 

@@ -46,7 +46,7 @@ Popular attractions include:
 
 Hotels often require multiple rooms for larger families. Vacation rentals provide full kitchens, private outdoor areas, multiple bedrooms, pool access, and better value. For many families, the rental becomes part of the vacation experience itself.
 
-For larger groups of 10 or more, the [Tampa waterfront home that sleeps 15](https://seaandcityrentals.com/listings/tampa) — with a heated pool and private dock — is worth considering. It's a short drive to Clearwater and offers far more space than anything you'd find in a hotel.
+For larger groups of 10 or more, the [Clearwater pool home that sleeps 14](https://seaandcityrentals.com/listings/clearwater) — with a heated pool and fenced yard — is worth considering. It's a short drive to Clearwater and offers far more space than anything you'd find in a hotel.
 
 ## Final Thoughts
 

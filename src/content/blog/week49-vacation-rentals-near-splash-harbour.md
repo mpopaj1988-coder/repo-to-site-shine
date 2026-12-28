@@ -51,7 +51,7 @@ Popular activities include:
 * Paddleboarding
 * Clearwater attractions
 
-Many visitors use Indian Rocks Beach as a home base for exploring the entire Gulf Coast. If you're bringing a larger group, the [Tampa waterfront home that sleeps 15](https://seaandcityrentals.com/listings/tampa) is also worth considering — a 30-minute drive to IRB with a private pool, dock, and far more room to spread out.
+Many visitors use Indian Rocks Beach as a home base for exploring the entire Gulf Coast. If you're bringing a larger group, the [Largo pool home that sleeps 11](https://seaandcityrentals.com/listings/largo) is also worth considering — five minutes from Indian Rocks Beach, with a heated pool and far more room to spread out.
 
 ## Why Indian Rocks Beach Is Better Than Many Beach Towns
 
