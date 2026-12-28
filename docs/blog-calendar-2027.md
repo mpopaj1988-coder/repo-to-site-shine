@@ -25,7 +25,7 @@ Columns: **Homes** are the listing slugs to link (St. Pete homes and Largo get t
 | Tue Feb 23 | downtown-st-pete-vs-beach-where-to-stay | all eight |
 | Fri Feb 26 | st-pete-saturday-morning-market-guide | all four St. Pete homes |
 
-**Re-check before they go live:** the MLB lockout (began Dec 2, 2026) touches the Jan 26, Jan 29 and Feb 16 posts; the Sant'Yago Knight Parade date (reported as Feb 13) in the Jan 26 post.
+**Re-check before they go live:** the MLB lockout (began Dec 2, 2026) touches the Jan 26, Jan 29 and Feb 16 posts; the Sant'Yago Knight Parade date (reported as Feb 13) in the Jan 5 and Jan 26 posts.
 
 ## March
 
