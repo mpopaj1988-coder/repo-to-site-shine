@@ -30,7 +30,7 @@ Go hungry. Grazing your way through the market is half the fun.
 ## Tips for Visiting
 
 * **Arrive early.** The first hour is calmer, and the most popular vendors can sell out.
-* **Bring a reusable bag** for your finds.
+* **Bring a reusable bag** for your finds, and an insulated one if you're buying produce or cheese to take back.
 * **Walk, bike or rideshare if you can.** Downtown parking garages and street parking are nearby, but they fill up on busy Saturdays.
 * **Wear sunscreen and a hat.** The market is in an open parking lot with little shade.
 * **Check the weather.** It's an outdoor market, so check the market's website if storms are in the forecast.
@@ -48,7 +48,7 @@ For more ideas, see our list of [things to do in St. Pete in winter](https://sea
 
 ## Cooking at Home
 
-If you're staying in a home with a kitchen, the market is the best place to shop for a dinner in. Pick up produce, bread and something sweet, and cook together that night.
+If you're staying in a home with a kitchen, the market is the best place to shop for a dinner in. Pick up produce, bread and something sweet, and cook together that night. It's an easy way to taste what's in season and enjoy a slow evening in.
 
 ## Where to Stay
 
