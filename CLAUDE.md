@@ -282,7 +282,7 @@ A post with a future `publishDate` stays hidden until that date (the check runs 
 
 ### Writing schedule and rules
 
-- **Schedule:** two posts a week, Tuesday and Friday. The plan for the year is in `docs/blog-calendar-2027.md`. A monthly scheduled task writes the next month's posts about three weeks ahead and opens a pull request. The owner reviews it and says when to merge.
+- **Schedule:** two posts a week, Tuesday and Friday. The plan for the year is in `docs/blog-calendar-2027.md`. A monthly scheduled task writes the next month's posts about three weeks ahead and opens a pull request. The owner reviews it and says when to merge. The same task re-checks posts going live in the next five weeks and fact-checks four older posts, logged in `docs/blog-fact-audit.md`.
 - **File name (slug):** short, descriptive, lowercase, no week numbers (`week1-…` files are older posts). Put a year in the slug only for posts about a single month, like `tampa-bay-events-march-2027`. Yearly guides like Gasparilla or spring break keep a year-free slug and are updated in place each year.
 - **Frontmatter:** `author: "Sea & City Rentals"`, a `tags` list, a title of about 60 characters or fewer and a description of 160 or fewer. No double quotes inside a value.
 - **Length and links:** 550–800 words. Link 1–4 homes with descriptive text (a monthly events roundup, a where-to-stay guide or a post about the homes themselves may link more, grouped in one "where to stay" section), using absolute URLs (`https://seaandcityrentals.com/listings/<slug>`), and end with a link to `/properties`. Link another post only if its `publishDate` is on or before this one's, or the link 404s until then.
