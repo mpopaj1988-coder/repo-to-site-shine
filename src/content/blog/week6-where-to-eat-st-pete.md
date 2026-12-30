@@ -54,6 +54,6 @@ A Gulf Coast institution. Fresh grouper, stone crab, shrimp, and oysters — cas
 
 Right on Corey Avenue in St. Pete Beach. Excellent tap list and a kitchen that goes beyond bar food. The brisket tacos and smash burgers are regulars on the menu.
 
-Make reservations Thursday before your weekend trip — popular spots book out quickly. And [ask your Sea & City Rentals host](https://seaandcityrentals.com) for their personal favorites — always the most useful food intel you'll get.
+Make reservations Thursday before your weekend trip — popular spots book out quickly. And [ask your Sea & City Rentals host](https://www.seaandcityrentals.com) for their personal favorites — always the most useful food intel you'll get.
 
-Staying in the area with a big group? The [Clearwater pool home](https://seaandcityrentals.com/listings/clearwater) — 4 bedrooms, heated pool, sleeps 14 — is a natural base for groups who want the full Tampa Bay experience. For smaller groups looking to stay close to the beach, the [walk-to-beach rental at Indian Rocks Beach](https://seaandcityrentals.com/listings/irb-a) is an easy drive to all the restaurants on this list.
+Staying in the area with a big group? The [Clearwater pool home](https://www.seaandcityrentals.com/listings/clearwater) — 4 bedrooms, heated pool, sleeps 14 — is a natural base for groups who want the full Tampa Bay experience. For smaller groups looking to stay close to the beach, the [walk-to-beach rental at Indian Rocks Beach](https://www.seaandcityrentals.com/listings/irb-a) is an easy drive to all the restaurants on this list.

@@ -25,8 +25,8 @@ Groups often search in Tampa first, but staying in Clearwater or Largo puts you 
 
 ## Two Pool Homes for Groups
 
-**Up to 14 guests:** The [Clearwater pool home](https://seaandcityrentals.com/listings/clearwater) has 4 bedrooms and 2 baths, a heated pool, a fire pit, a fenced yard and a bunk room.
+**Up to 14 guests:** The [Clearwater pool home](https://www.seaandcityrentals.com/listings/clearwater) has 4 bedrooms and 2 baths, a heated pool, a fire pit, a fenced yard and a bunk room.
 
-**Up to 11 guests:** The [Largo pool home](https://seaandcityrentals.com/listings/largo) has 3 bedrooms and 3 baths, a heated pool, a lit gazebo and a fire pit. It's five minutes from Indian Rocks Beach.
+**Up to 11 guests:** The [Largo pool home](https://www.seaandcityrentals.com/listings/largo) has 3 bedrooms and 3 baths, a heated pool, a lit gazebo and a fire pit. It's five minutes from Indian Rocks Beach.
 
-Traveling with a smaller group? Our two Indian Rocks Beach homes, the [vacation rental with a sunset deck](https://seaandcityrentals.com/listings/irb-a) and the [coastal home](https://seaandcityrentals.com/listings/irb-b), each sleep 6 and are a short walk from the sand. You can also [view all Sea & City Rentals homes](https://seaandcityrentals.com/properties) to find the right fit.
+Traveling with a smaller group? Our two Indian Rocks Beach homes, the [vacation rental with a sunset deck](https://www.seaandcityrentals.com/listings/irb-a) and the [coastal home](https://www.seaandcityrentals.com/listings/irb-b), each sleep 6 and are a short walk from the sand. You can also [view all Sea & City Rentals homes](https://www.seaandcityrentals.com/properties) to find the right fit.

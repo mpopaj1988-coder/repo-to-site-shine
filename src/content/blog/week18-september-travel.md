@@ -16,9 +16,9 @@ Gulf water temperatures in September are at or near their annual peak — typica
 
 ## Prices Drop Noticeably
 
-After Labor Day, vacation rental rates typically step down from summer peak pricing. You'll generally find better availability and lower nightly rates than you'd pay in July or August. [Booking direct](https://seaandcityrentals.com) amplifies this further — you skip the 14–16% Airbnb service fee on top of the already-lower September rates.
+After Labor Day, vacation rental rates typically step down from summer peak pricing. You'll generally find better availability and lower nightly rates than you'd pay in July or August. [Booking direct](https://www.seaandcityrentals.com) amplifies this further — you skip the 14–16% Airbnb service fee on top of the already-lower September rates.
 
-September availability is better than you'd think. [Check what's open at seaandcityrentals.com](https://seaandcityrentals.com) and book direct for the best rate. The [Indian Rocks Beach vacation rental](https://seaandcityrentals.com/listings/irb-a) is a particularly good September pick — warm water, near-empty beaches, hot tub evenings when the temperature finally cools. Groups of 8 or more should look at the [4-bedroom Clearwater pool home that sleeps 14](https://seaandcityrentals.com/listings/clearwater), where the post-Labor Day price drop can make a large-group stay remarkably affordable.
+September availability is better than you'd think. [Check what's open at seaandcityrentals.com](https://www.seaandcityrentals.com) and book direct for the best rate. The [Indian Rocks Beach vacation rental](https://www.seaandcityrentals.com/listings/irb-a) is a particularly good September pick — warm water, near-empty beaches, hot tub evenings when the temperature finally cools. Groups of 8 or more should look at the [4-bedroom Clearwater pool home that sleeps 14](https://www.seaandcityrentals.com/listings/clearwater), where the post-Labor Day price drop can make a large-group stay remarkably affordable.
 
 ## The Afternoon Storm Pattern Shifts
 

@@ -22,7 +22,7 @@ One of the biggest advantages is convenience. Instead of spending vacation time 
 * Ice cream shops
 * Sunset views
 
-Many families find themselves returning to the property throughout the day for naps, meals, and downtime. Our [Indian Rocks Beach vacation rental with a private hot tub](https://seaandcityrentals.com/listings/irb-a) is steps from both the beach and Splash Harbour — and our [2-bedroom IRB coastal home](https://seaandcityrentals.com/listings/irb-b) sleeps 6 with the same walk-to-everything location.
+Many families find themselves returning to the property throughout the day for naps, meals, and downtime. Our [Indian Rocks Beach vacation rental with a private hot tub](https://www.seaandcityrentals.com/listings/irb-a) is steps from both the beach and Splash Harbour — and our [2-bedroom IRB coastal home](https://www.seaandcityrentals.com/listings/irb-b) sleeps 6 with the same walk-to-everything location.
 
 ## Hotel vs Vacation Rental
 
@@ -51,7 +51,7 @@ Popular activities include:
 * Paddleboarding
 * Clearwater attractions
 
-Many visitors use Indian Rocks Beach as a home base for exploring the entire Gulf Coast. If you're bringing a larger group, the [Largo pool home that sleeps 11](https://seaandcityrentals.com/listings/largo) is also worth considering — five minutes from Indian Rocks Beach, with a heated pool and far more room to spread out.
+Many visitors use Indian Rocks Beach as a home base for exploring the entire Gulf Coast. If you're bringing a larger group, the [Largo pool home that sleeps 11](https://www.seaandcityrentals.com/listings/largo) is also worth considering — five minutes from Indian Rocks Beach, with a heated pool and far more room to spread out.
 
 ## Why Indian Rocks Beach Is Better Than Many Beach Towns
 
@@ -61,6 +61,6 @@ Families frequently choose Indian Rocks Beach because it offers less traffic, ea
 
 Splash Harbour may be what brings many families to Indian Rocks Beach, but the beaches, restaurants, and relaxed atmosphere are often what keep them coming back.
 
-[Browse all Sea & City Rentals properties](https://seaandcityrentals.com/properties) for family-friendly vacation rentals near Splash Harbour, Indian Rocks Beach, Clearwater, and Largo.
+[Browse all Sea & City Rentals properties](https://www.seaandcityrentals.com/properties) for family-friendly vacation rentals near Splash Harbour, Indian Rocks Beach, Clearwater, and Largo.
 
-[Sea & City Rentals](https://seaandcityrentals.com) — book direct and save.
+[Sea & City Rentals](https://www.seaandcityrentals.com) — book direct and save.
