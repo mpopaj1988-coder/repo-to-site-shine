@@ -26,7 +26,7 @@ export const Route = createFileRoute("/explore/$slug")({
   head: ({ loaderData }) => {
     const g = loaderData?.guide;
     if (!g) return { meta: [{ title: "Neighborhood Guide — Sea & City Rentals" }] };
-    const title = `${g.city} ${g.state} Travel Guide — ${g.tagline} | Sea & City Rentals`;
+    const title = `${g.city} Travel Guide: Beaches, Food & Things to Do`;
     const description = g.intro.slice(0, 158);
     const url = `${SITE_URL}/explore/${g.slug}`;
     const allAttractionNames = g.sections.flatMap((s) => s.items.map((i) => i.name));

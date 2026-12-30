@@ -44,7 +44,7 @@ export const Route = createFileRoute("/listings/$slug")({
     const pricing = loaderData?.pricing ?? null;
     const reviews = loaderData?.reviews ?? [];
     if (!p) return { meta: [{ title: "Listing — Sea & City Rentals" }] };
-    const title = `${p.title} — ${p.location} | Sea & City Rentals`;
+    const title = p.seoTitle;
     const desc = `${p.tagline} ${p.description}`.slice(0, 158);
     const url = `${SITE_URL}/listings/${p.slug}`;
     const validUntil = new Date();
@@ -126,7 +126,7 @@ export const Route = createFileRoute("/listings/$slug")({
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
         { "@type": "ListItem", position: 2, name: "Properties", item: `${SITE_URL}/properties` },
-        { "@type": "ListItem", position: 3, name: p.title, item: url },
+        { "@type": "ListItem", position: 3, name: p.heading, item: url },
       ],
     };
     return {
@@ -226,7 +226,7 @@ function ListingPage() {
                 <MapPin className="size-3.5" /> {p.location}
               </p>
               <h1 className="mt-3 font-display text-3xl font-medium leading-tight tracking-tight sm:text-4xl lg:text-5xl">
-                {p.title}
+                {p.heading}
               </h1>
               <ul className="mt-5 flex flex-wrap gap-2">
                 <li className="rounded-full border border-white/20 bg-white/5 px-3 py-1 text-xs font-medium text-white/90">

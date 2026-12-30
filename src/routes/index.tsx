@@ -303,9 +303,9 @@ function Index() {
               perfect setting for someone&apos;s best memories.”
             </blockquote>
             <p className="mt-6 text-muted-foreground">
-              I&apos;m Nella, founder of Sea &amp; City Rentals, and I personally manage all nine
-              of our properties across Tampa Bay — from St. Pete and Clearwater to Indian Rocks
-              Beach, Tampa, Largo, and Palm Harbor.
+              I&apos;m Nella, founder of Sea &amp; City Rentals, and I personally manage all eight
+              of our properties across Tampa Bay — in St. Pete, Clearwater, Indian Rocks Beach and
+              Largo.
             </p>
             <p className="mt-4 text-muted-foreground">
               Every guest who walks through our doors gets the same attention to detail and care

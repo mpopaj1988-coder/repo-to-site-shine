@@ -24,7 +24,7 @@ export const Route = createFileRoute("/properties")({
   },
   head: () => ({
     meta: [
-      { title: "Florida Vacation Rentals — Sea & City Rentals" },
+      { title: "Vacation Rentals in Clearwater, St. Pete & Gulf Beaches" },
       {
         name: "description",
         content:
@@ -48,10 +48,10 @@ function PropertiesPage() {
             Our Properties
           </p>
           <h1 className="mt-4 font-display text-5xl leading-tight sm:text-6xl">
-            All 8 rentals
+            Tampa Bay Vacation Rentals
           </h1>
           <p className="mt-4 max-w-xl text-white/75">
-            From family pool homes to beachside hot-tub condos and downtown St. Pete retreats — find
+            All 8 of our homes, from family pool homes to beachside hot-tub condos and downtown St. Pete retreats — find
             the right space for your trip.
           </p>
         </div>

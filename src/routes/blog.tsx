@@ -4,7 +4,10 @@ import { SITE_URL } from "@/data/properties";
 import { Header } from "@/components/site/Header";
 
 export const Route = createFileRoute("/blog")({
-  head: () => {
+  head: ({ matches }) => {
+    // This route also wraps every /blog/$slug page. Those set their own tags, so only the
+    // blog index gets this canonical and Blog schema.
+    const isIndex = matches[matches.length - 1]?.routeId === "/blog";
     const title = "Blog — Sea & City Rentals | Tampa Bay & Gulf Beach Travel Guides";
     const description =
       "Local guides, neighborhood picks and travel tips for Tampa, St. Petersburg, Clearwater and the Gulf beaches — written by Sea & City Rentals hosts.";
@@ -33,8 +36,8 @@ export const Route = createFileRoute("/blog")({
         { name: "twitter:image", content: image },
         { name: "twitter:image:alt", content: "Sea & City Rentals — Florida vacation rental travel guides" },
       ],
-      links: [{ rel: "canonical", href: url }],
-      scripts: [
+      links: isIndex ? [{ rel: "canonical", href: url }] : [],
+      scripts: !isIndex ? [] : [
         {
           type: "application/ld+json",
           children: JSON.stringify({

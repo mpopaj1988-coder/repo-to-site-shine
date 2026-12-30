@@ -46,7 +46,6 @@ If you arrive early, consider visiting:
 Popular locations include:
 
 * Downtown Tampa
-* Bay Crest
 * Westshore
 * Channelside
 
