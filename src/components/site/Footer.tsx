@@ -41,11 +41,10 @@ export function Footer() {
             Locations
           </p>
           <ul className="mt-5 space-y-3 text-sm text-white/85">
-            <li>Tampa, FL</li>
             <li>St. Petersburg, FL</li>
             <li>Clearwater, FL</li>
             <li>Largo, FL</li>
-            <li>Indian Rocks Beach, FL</li>
+            <li><Link to="/indian-rocks-beach-vacation-rentals" className="hover:text-[var(--color-sea)]">Indian Rocks Beach, FL</Link></li>
           </ul>
           <p className="mt-8 text-xs font-semibold uppercase tracking-[0.25em] text-white/60">
             Contact

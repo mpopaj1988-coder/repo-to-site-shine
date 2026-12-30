@@ -86,6 +86,6 @@ If you're looking for a relaxing beach vacation where families can unwind, India
 
 The good news? You don't have to choose one or the other. By staying near Indian Rocks Beach, you can enjoy a quieter vacation while remaining minutes from all the attractions Clearwater Beach has to offer.
 
-[Browse Sea & City Rentals](https://www.seaandcityrentals.com/properties) for family-friendly vacation homes near Indian Rocks Beach, Clearwater, Largo, and St. Petersburg.
+See our [Indian Rocks Beach vacation rentals](https://www.seaandcityrentals.com/indian-rocks-beach-vacation-rentals), or [browse all Sea & City Rentals homes](https://www.seaandcityrentals.com/properties) for family-friendly vacation homes near Indian Rocks Beach, Clearwater, Largo, and St. Petersburg.
 
 [Sea & City Rentals](https://www.seaandcityrentals.com) — book direct and save.

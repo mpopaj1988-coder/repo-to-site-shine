@@ -42,6 +42,6 @@ Indian Rocks Beach is ideal for vacation rentals because guests can enjoy full k
 
 If you're looking for a relaxing beach vacation with easy access to Clearwater attractions, Indian Rocks Beach is absolutely worth visiting. Many travelers who discover it end up returning year after year.
 
-[Browse Sea & City Rentals properties](https://www.seaandcityrentals.com/properties) for accommodations near the beach that make it easy to experience everything Indian Rocks Beach has to offer.
+See our [Indian Rocks Beach vacation rentals](https://www.seaandcityrentals.com/indian-rocks-beach-vacation-rentals), about a 5-minute walk from the sand, that make it easy to experience everything Indian Rocks Beach has to offer.
 
 [Sea & City Rentals](https://www.seaandcityrentals.com) — book direct and save.

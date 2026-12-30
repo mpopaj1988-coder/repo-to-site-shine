@@ -107,7 +107,7 @@ const data: Omit<Property, "image" | "images" | "imageAlts">[] = [
     title: "Walk to Beach | Hot Tub | 2BR Coastal House",
     seoTitle: "Indian Rocks Beach House Rental | Hot Tub, Walk to Beach",
     heading: "Indian Rocks Beach House Rental, Steps From the Sand",
-    description: "Walk to Indian Rocks Beach in seconds — 2BR coastal home with private hot tub, sunny deck and beach gear included. Sleeps 6.",
+    description: "About a 5-minute walk to Indian Rocks Beach — 2BR coastal home with private hot tub, sunny deck and beach gear included. Sleeps 6.",
     bedrooms: 2, bathrooms: 2, sleeps: 6,
     feature: "Hot Tub",
     rating: 4.96, reviews: 90,
@@ -115,7 +115,7 @@ const data: Omit<Property, "image" | "images" | "imageAlts">[] = [
     href: "https://seaandcityrentals.hospitable.rentals/",
     directBookingUrl: "https://seaandcityrentals.hospitable.rentals/listings/d6509a01-5557-50cd-b5bd-2e9db649f1c3",
     tagline: "Beach house bliss — steps from the Gulf.",
-    longDescription: "The Indian Rocks Beach hideaway you picture when you daydream about Florida — a 2-bedroom coastal cottage where you can leave your shoes at the door and walk to the white sand in under a minute. A private hot tub bubbles under string lights on a sunny deck stocked with rocking chairs, a gas grill and palm-shaded views. Two bedrooms — each with two beds — plus a queen sofa bed comfortably sleep six, while marble counters, designer baths and premium linens elevate every quiet morning. Walkable dining and ice cream are at your door; sunset over the Gulf is your nightly tradition.",
+    longDescription: "The Indian Rocks Beach hideaway you picture when you daydream about Florida — a 2-bedroom coastal cottage where you can leave your shoes at the door and walk to the white sand in about five minutes. A private hot tub bubbles under string lights on a sunny deck stocked with rocking chairs, a gas grill and palm-shaded views. Two bedrooms — each with two beds — plus a queen sofa bed comfortably sleep six, while marble counters, designer baths and premium linens elevate every quiet morning. Walkable dining and ice cream are at your door; sunset over the Gulf is your nightly tradition.",
     amenities: ["Private hot tub","Sunny deck + grill","Steps to the beach","Beach essentials provided","Marble kitchen","Two designer baths","Premium linens","Fast Wi-Fi","Washer & dryer","Central A/C"],
     highlights: [
       { icon: "🛁", title: "Private hot tub", body: "Soak under string lights every night." },
