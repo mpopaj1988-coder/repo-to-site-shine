@@ -41,3 +41,5 @@ IRB has a small but solid dining scene. Guppy's on the Beach is the local instit
 ## Getting There
 
 Indian Rocks Beach is about 30 minutes from Tampa International Airport and sits roughly in the middle of the Gulf Coast beach corridor — an easy drive to both Clearwater to the north and downtown St. Pete to the south, making it a perfect base for exploring the whole area.
+
+Ready to stay? See our two [Indian Rocks Beach vacation rentals](https://www.seaandcityrentals.com/indian-rocks-beach-vacation-rentals), about a 5-minute walk from the sand.

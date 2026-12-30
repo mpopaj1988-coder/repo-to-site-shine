@@ -43,4 +43,4 @@ Parents quickly realize how valuable proximity becomes. When kids need a break f
 
 For many travelers, staying across the street from Indian Rocks Beach offers the ideal vacation experience — easy beach access without sacrificing comfort, convenience, or value.
 
-[Sea & City Rentals](https://www.seaandcityrentals.com) offers family-friendly accommodations just steps from Indian Rocks Beach. [Browse all available properties](https://www.seaandcityrentals.com/properties) to find the right fit for your group.
+[Sea & City Rentals](https://www.seaandcityrentals.com) offers family-friendly accommodations just steps from Indian Rocks Beach. [See our Indian Rocks Beach vacation rentals](https://www.seaandcityrentals.com/indian-rocks-beach-vacation-rentals) to find the right fit for your group.

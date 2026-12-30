@@ -15,6 +15,7 @@ import { Route as RobotsDottxtRouteImport } from './routes/robots[.]txt'
 import { Route as ReviewsRouteImport } from './routes/reviews'
 import { Route as PropertiesRouteImport } from './routes/properties'
 import { Route as MapRouteImport } from './routes/map'
+import { Route as IndianRocksBeachVacationRentalsRouteImport } from './routes/indian-rocks-beach-vacation-rentals'
 import { Route as ExploreRouteImport } from './routes/explore'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as CancelBookingRouteImport } from './routes/cancel-booking'
@@ -87,6 +88,12 @@ const MapRoute = MapRouteImport.update({
   path: '/map',
   getParentRoute: () => rootRouteImport,
 } as any)
+const IndianRocksBeachVacationRentalsRoute =
+  IndianRocksBeachVacationRentalsRouteImport.update({
+    id: '/indian-rocks-beach-vacation-rentals',
+    path: '/indian-rocks-beach-vacation-rentals',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ExploreRoute = ExploreRouteImport.update({
   id: '/explore',
   path: '/explore',
@@ -311,6 +318,7 @@ export interface FileRoutesByFullPath {
   '/cancel-booking': typeof CancelBookingRoute
   '/contact': typeof ContactRoute
   '/explore': typeof ExploreRouteWithChildren
+  '/indian-rocks-beach-vacation-rentals': typeof IndianRocksBeachVacationRentalsRoute
   '/map': typeof MapRoute
   '/properties': typeof PropertiesRoute
   '/reviews': typeof ReviewsRoute
@@ -360,6 +368,7 @@ export interface FileRoutesByTo {
   '/cancel-booking': typeof CancelBookingRoute
   '/contact': typeof ContactRoute
   '/explore': typeof ExploreRouteWithChildren
+  '/indian-rocks-beach-vacation-rentals': typeof IndianRocksBeachVacationRentalsRoute
   '/map': typeof MapRoute
   '/properties': typeof PropertiesRoute
   '/reviews': typeof ReviewsRoute
@@ -410,6 +419,7 @@ export interface FileRoutesById {
   '/cancel-booking': typeof CancelBookingRoute
   '/contact': typeof ContactRoute
   '/explore': typeof ExploreRouteWithChildren
+  '/indian-rocks-beach-vacation-rentals': typeof IndianRocksBeachVacationRentalsRoute
   '/map': typeof MapRoute
   '/properties': typeof PropertiesRoute
   '/reviews': typeof ReviewsRoute
@@ -461,6 +471,7 @@ export interface FileRouteTypes {
     | '/cancel-booking'
     | '/contact'
     | '/explore'
+    | '/indian-rocks-beach-vacation-rentals'
     | '/map'
     | '/properties'
     | '/reviews'
@@ -510,6 +521,7 @@ export interface FileRouteTypes {
     | '/cancel-booking'
     | '/contact'
     | '/explore'
+    | '/indian-rocks-beach-vacation-rentals'
     | '/map'
     | '/properties'
     | '/reviews'
@@ -559,6 +571,7 @@ export interface FileRouteTypes {
     | '/cancel-booking'
     | '/contact'
     | '/explore'
+    | '/indian-rocks-beach-vacation-rentals'
     | '/map'
     | '/properties'
     | '/reviews'
@@ -609,6 +622,7 @@ export interface RootRouteChildren {
   CancelBookingRoute: typeof CancelBookingRoute
   ContactRoute: typeof ContactRoute
   ExploreRoute: typeof ExploreRouteWithChildren
+  IndianRocksBeachVacationRentalsRoute: typeof IndianRocksBeachVacationRentalsRoute
   MapRoute: typeof MapRoute
   PropertiesRoute: typeof PropertiesRoute
   ReviewsRoute: typeof ReviewsRoute
@@ -691,6 +705,13 @@ declare module '@tanstack/react-router' {
       path: '/map'
       fullPath: '/map'
       preLoaderRoute: typeof MapRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/indian-rocks-beach-vacation-rentals': {
+      id: '/indian-rocks-beach-vacation-rentals'
+      path: '/indian-rocks-beach-vacation-rentals'
+      fullPath: '/indian-rocks-beach-vacation-rentals'
+      preLoaderRoute: typeof IndianRocksBeachVacationRentalsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/explore': {
@@ -1013,6 +1034,7 @@ const rootRouteChildren: RootRouteChildren = {
   CancelBookingRoute: CancelBookingRoute,
   ContactRoute: ContactRoute,
   ExploreRoute: ExploreRouteWithChildren,
+  IndianRocksBeachVacationRentalsRoute: IndianRocksBeachVacationRentalsRoute,
   MapRoute: MapRoute,
   PropertiesRoute: PropertiesRoute,
   ReviewsRoute: ReviewsRoute,

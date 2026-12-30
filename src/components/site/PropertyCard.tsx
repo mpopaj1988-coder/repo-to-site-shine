@@ -4,7 +4,7 @@ import type { Property } from "@/data/properties";
 import type { Pricing } from "@/lib/hospitable.functions";
 import { track } from "@/lib/analytics";
 
-export function PropertyCard({ p, pricing, priority = false }: { p: Property; pricing?: Pricing; priority?: boolean }) {
+export function PropertyCard({ p, pricing, priority = false, photo = 0 }: { p: Property; pricing?: Pricing; priority?: boolean; /** Which gallery photo to show; 0 is the cover. */ photo?: number }) {
   return (
     <Link
       to="/listings/$slug"
@@ -14,8 +14,8 @@ export function PropertyCard({ p, pricing, priority = false }: { p: Property; pr
     >
       <div className="relative aspect-[4/3] overflow-hidden">
         <img
-          src={p.image}
-          alt={p.imageAlts?.[0] ?? p.alt}
+          src={p.images[photo] ?? p.image}
+          alt={p.imageAlts?.[photo] ?? p.alt}
           loading={priority ? "eager" : "lazy"}
           decoding="async"
           fetchPriority={priority ? "high" : "auto"}
