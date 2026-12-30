@@ -20,7 +20,7 @@ Probably the most famous seafood spot on Clearwater Beach, and for good reason. 
 
 Old-school, no-pretense seafood in a waterfront setting. Buckets of crab, boiled shrimp, and cold beer. The kind of place where the paper on the table serves as a placemat and a garbage bag simultaneously. Go hungry.
 
-Stone crab season runs October–May. If your trip overlaps, don't skip it — [ask your Sea & City Rentals host](https://seaandcityrentals.com) which local spots have the best claws when you arrive. Large groups can base themselves at the [Clearwater pool home that sleeps 14](https://seaandcityrentals.com/listings/clearwater), 9 minutes from Clearwater Beach. Guests based at the [walk-to-beach rental at Indian Rocks Beach](https://seaandcityrentals.com/listings/irb-a) can walk to Crabby Bill's original location in under 10 minutes.
+Stone crab season runs October–May. If your trip overlaps, don't skip it — [ask your Sea & City Rentals host](https://www.seaandcityrentals.com) which local spots have the best claws when you arrive. Large groups can base themselves at the [Clearwater pool home that sleeps 14](https://www.seaandcityrentals.com/listings/clearwater), 9 minutes from Clearwater Beach. Guests based at the [walk-to-beach rental at Indian Rocks Beach](https://www.seaandcityrentals.com/listings/irb-a) can walk to Crabby Bill's original location in under 10 minutes.
 
 ## The Elevated Options
 

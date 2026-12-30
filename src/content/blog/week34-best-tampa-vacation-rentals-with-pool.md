@@ -18,7 +18,7 @@ While Tampa enjoys warm weather most of the year, pool temperatures can feel chi
 
 ### Outdoor Entertainment Areas
 
-The best vacation rentals combine a pool with outdoor seating, dining space, grilling areas, and waterfront views.
+The best vacation rentals combine a pool with outdoor seating, dining space, and grilling areas.
 
 ### Family-Friendly Features
 
@@ -34,11 +34,10 @@ Families should look for:
 
 Popular areas for pool rentals include:
 
-* Bay Crest
-* Tampa Waterfront Communities
 * Clearwater
-* Indian Rocks Beach
 * Largo
+* Indian Rocks Beach
+* Tampa
 
 ## Why a Private Pool Makes the Difference
 
@@ -46,4 +45,4 @@ A private pool often becomes the center of the vacation. Many guests spend more 
 
 Whether you're planning a weekend getaway or a week-long family vacation, choosing a vacation rental with a pool can create memories that last long after your trip ends.
 
-[Sea & City Rentals](https://seaandcityrentals.com) offers family-friendly vacation homes with private pools, outdoor entertainment spaces, and convenient access to Tampa's top attractions. The largest option is the [4-bedroom Clearwater pool home](https://seaandcityrentals.com/listings/clearwater) — a heated pool, stone fire pit, outdoor dining for 8, and room for 14 guests, 20 minutes from Tampa airport. For groups who want a pool in a beach community, [browse all Sea & City Rentals properties](https://seaandcityrentals.com/properties) — including options on the Indian Rocks Beach side of the coast.
+[Sea & City Rentals](https://www.seaandcityrentals.com) offers family-friendly vacation homes with private pools, outdoor entertainment spaces, and convenient access to Tampa's top attractions. The largest option is the [4-bedroom Clearwater pool home](https://www.seaandcityrentals.com/listings/clearwater) — a heated pool, stone fire pit, outdoor dining for 8, and room for 14 guests, 20 minutes from Tampa airport. For groups who want a pool in a beach community, the [Largo pool home](https://www.seaandcityrentals.com/listings/largo) sleeps 11 and is 5 minutes from Indian Rocks Beach. [Browse all Sea & City Rentals properties](https://www.seaandcityrentals.com/properties) to compare.

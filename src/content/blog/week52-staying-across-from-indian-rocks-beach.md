@@ -19,7 +19,7 @@ One of the biggest advantages of staying across from the beach is flexibility. I
 * Head back for sunset
 * Take breaks throughout the day
 
-Families especially appreciate being able to return quickly for naps, snacks, or forgotten beach gear. Our [Indian Rocks Beach vacation rental with a private hot tub](https://seaandcityrentals.com/listings/irb-a) sits steps from the sand — close enough that guests pop back and forth throughout the day without a second thought.
+Families especially appreciate being able to return quickly for naps, snacks, or forgotten beach gear. Our [Indian Rocks Beach vacation rental with a private hot tub](https://www.seaandcityrentals.com/listings/irb-a) sits steps from the sand — close enough that guests pop back and forth throughout the day without a second thought.
 
 ## Avoid Beachfront Prices
 
@@ -29,7 +29,7 @@ Beachfront accommodations often command a significant premium. Properties locate
 
 Guests enjoy beach access while also having room to relax. Many vacation rentals near Indian Rocks Beach include full kitchens, multiple bedrooms, outdoor seating, hot tubs, and dedicated parking — a combination that's difficult to find in traditional hotels.
 
-Both our [IRB vacation rental](https://seaandcityrentals.com/listings/irb-a) and our [2-bedroom IRB coastal home](https://seaandcityrentals.com/listings/irb-b) offer exactly this setup: steps to the beach, private hot tub, all beach gear included. For larger groups, the [Largo pool home that sleeps 11](https://seaandcityrentals.com/listings/largo) is five minutes from Indian Rocks Beach, with a heated pool and fire pit.
+Both our [IRB vacation rental](https://www.seaandcityrentals.com/listings/irb-a) and our [2-bedroom IRB coastal home](https://www.seaandcityrentals.com/listings/irb-b) offer exactly this setup: steps to the beach, private hot tub, all beach gear included. For larger groups, the [Largo pool home that sleeps 11](https://www.seaandcityrentals.com/listings/largo) is five minutes from Indian Rocks Beach, with a heated pool and fire pit.
 
 ## Walk to Restaurants and Attractions
 
@@ -43,4 +43,4 @@ Parents quickly realize how valuable proximity becomes. When kids need a break f
 
 For many travelers, staying across the street from Indian Rocks Beach offers the ideal vacation experience — easy beach access without sacrificing comfort, convenience, or value.
 
-[Sea & City Rentals](https://seaandcityrentals.com) offers family-friendly accommodations just steps from Indian Rocks Beach. [Browse all available properties](https://seaandcityrentals.com/properties) to find the right fit for your group.
+[Sea & City Rentals](https://www.seaandcityrentals.com) offers family-friendly accommodations just steps from Indian Rocks Beach. [Browse all available properties](https://www.seaandcityrentals.com/properties) to find the right fit for your group.

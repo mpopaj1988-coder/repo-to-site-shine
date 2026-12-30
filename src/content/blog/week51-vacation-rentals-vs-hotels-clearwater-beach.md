@@ -16,7 +16,7 @@ Why the shift? The answer comes down to comfort, convenience, and value.
 
 One hotel room can feel cramped quickly — especially when traveling with children, grandparents, or multiple families. Vacation rentals provide separate bedrooms, living rooms, kitchens, and outdoor spaces. Families can spend time together without feeling crowded.
 
-Our [Indian Rocks Beach vacation rental](https://seaandcityrentals.com/listings/irb-a) sleeps 6 in two bedrooms with a private hot tub and walk-to-beach access — the kind of space that no hotel room comes close to matching. For larger groups, the [Clearwater pool home that sleeps 14](https://seaandcityrentals.com/listings/clearwater) makes the hotel-vs-rental math even more obvious.
+Our [Indian Rocks Beach vacation rental](https://www.seaandcityrentals.com/listings/irb-a) sleeps 6 in two bedrooms with a private hot tub and walk-to-beach access — the kind of space that no hotel room comes close to matching. For larger groups, the [Clearwater pool home that sleeps 14](https://www.seaandcityrentals.com/listings/clearwater) makes the hotel-vs-rental math even more obvious.
 
 ## Better Value
 
@@ -30,7 +30,7 @@ Many families enjoy having the option to prepare breakfast, store snacks, pack b
 
 One of the biggest advantages of vacation rentals is privacy. Depending on the property, guests may enjoy private pools, hot tubs, outdoor dining, beach gear, and waterfront views. These amenities often become some of the most memorable parts of the trip.
 
-The [2-bedroom IRB coastal home](https://seaandcityrentals.com/listings/irb-b) is a great example — private hot tub, sunny deck, beach gear included, and steps from the sand.
+The [2-bedroom IRB coastal home](https://www.seaandcityrentals.com/listings/irb-b) is a great example — private hot tub, sunny deck, beach gear included, and steps from the sand.
 
 ## Better for Longer Stays
 
@@ -40,6 +40,6 @@ The longer the trip, the more vacation rentals tend to outperform hotels. Laundr
 
 Hotels still serve a purpose, particularly for short trips. But for families planning a beach vacation near Clearwater, Indian Rocks Beach, Largo, or St. Petersburg, vacation rentals often provide a better overall experience.
 
-[Browse all Sea & City Rentals properties](https://seaandcityrentals.com/properties) to find thoughtfully designed vacation homes that give families the space, comfort, and amenities needed for an unforgettable Gulf Coast vacation.
+[Browse all Sea & City Rentals properties](https://www.seaandcityrentals.com/properties) to find thoughtfully designed vacation homes that give families the space, comfort, and amenities needed for an unforgettable Gulf Coast vacation.
 
-[Sea & City Rentals](https://seaandcityrentals.com) — book direct and save.
+[Sea & City Rentals](https://www.seaandcityrentals.com) — book direct and save.
