@@ -66,9 +66,35 @@ async function normalizeCatastrophicSsrResponse(response: Response): Promise<Res
   return brandedErrorResponse();
 }
 
+const CANONICAL_HOST = "www.seaandcityrentals.com";
+const SITE_HOSTS = new Set([
+  CANONICAL_HOST,
+  "seaandcityrentals.com",
+  "seaandcityrentals.net",
+  "www.seaandcityrentals.net",
+]);
+// Machine endpoints (Stripe webhook, email hooks, server functions) are called on whichever
+// address they were set up with, and callers may not follow a redirect.
+const NO_REDIRECT_PREFIXES = ["/api/", "/lovable/", "/email/", "/_serverFn/"];
+
+// Send every page view to https://www.seaandcityrentals.com so Google sees one address per page.
+function redirectToCanonicalHost(request: Request): Response | null {
+  if (request.method !== "GET" && request.method !== "HEAD") return null;
+  const url = new URL(request.url);
+  if (!SITE_HOSTS.has(url.hostname)) return null; // local dev and preview addresses
+  if (url.hostname === CANONICAL_HOST && url.protocol === "https:") return null;
+  if (NO_REDIRECT_PREFIXES.some((prefix) => url.pathname.startsWith(prefix))) return null;
+  url.protocol = "https:";
+  url.hostname = CANONICAL_HOST;
+  url.port = "";
+  return new Response(null, { status: 301, headers: { location: url.toString() } });
+}
+
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
+      const redirect = redirectToCanonicalHost(request);
+      if (redirect) return redirect;
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);
       return await normalizeCatastrophicSsrResponse(response);
