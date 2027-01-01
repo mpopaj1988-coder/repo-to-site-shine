@@ -216,7 +216,7 @@ const data: Omit<Property, "image" | "images" | "imageAlts">[] = [
     title: "Modern Retreat | 1BR · Balcony · Sleeps 2",
     seoTitle: "St. Pete Vacation Rental for Couples | 1BR With Balcony",
     heading: "St. Pete Vacation Rental for Couples",
-    description: "Editorial 1BR St. Pete retreat with king bed, private balcony and chef kitchen — minutes to the waterfront. Adults-only escape for 2.",
+    description: "Editorial 1BR St. Pete retreat with king bed, private balcony and chef kitchen — minutes to the waterfront. Designed for two.",
     bedrooms: 1, bathrooms: 1, sleeps: 2,
     feature: "Private Balcony",
     rating: 4.86, reviews: 95,
