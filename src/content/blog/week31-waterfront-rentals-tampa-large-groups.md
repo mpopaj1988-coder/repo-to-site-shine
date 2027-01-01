@@ -2,6 +2,7 @@
 title: "Vacation Rentals Near Tampa for Large Groups"
 description: "Planning a group trip to Tampa Bay? What to look for in a rental that fits everyone, and two pool homes near the beach that sleep 11 and 14."
 publishDate: "2026-06-09"
+updated: "2026-12-30"
 author: "Sea & City Rentals"
 tags: ["tampa", "large groups", "pool", "family reunions"]
 ---

@@ -2,6 +2,7 @@
 title: "Where to Stay in Tampa Before a Cruise"
 description: "Sailing from Port of Tampa? Arriving a day early is the smartest move you can make. Here's where to stay and what to do before you board."
 publishDate: "2026-06-23"
+updated: "2026-12-30"
 author: "Sea & City Rentals"
 tags: ["tampa", "cruise", "port of tampa", "vacation rentals"]
 ---

@@ -2,6 +2,7 @@
 title: "10 Things to Do in Tampa Bay on a Rainy Day"
 description: "The afternoon storm has rolled in and the beach is temporarily off the table. Tampa Bay has a genuinely solid lineup of indoor and covered activities — here's the full list."
 publishDate: "2026-08-28"
+updated: "2027-01-01"
 author: "Sea & City Rentals"
 ---
 The afternoon storm has rolled in, the beach is temporarily off the table, and someone in your group is about to say 'so what do we do now?' Here's the answer. Tampa Bay has a genuinely solid lineup of indoor and covered activities that make rainy afternoons feel like part of the plan rather than a disruption to it.

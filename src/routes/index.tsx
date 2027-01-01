@@ -37,7 +37,7 @@ export const Route = createFileRoute("/")({
     meta: [
       {
         title:
-          "Tampa Bay Vacation Rentals | Sea & City Rentals — St. Pete, Clearwater & Gulf Beaches",
+          "Tampa Bay Vacation Rentals | Sea & City Rentals",
       },
       {
         name: "description",
@@ -65,10 +65,12 @@ export const Route = createFileRoute("/")({
           "@id": "https://www.seaandcityrentals.com/#lodgingbusiness",
           name: "Sea & City Rentals",
           description:
-            "Beautifully furnished Florida vacation rentals in Tampa Bay, St. Petersburg and the Gulf Beaches.",
+            "Eight vacation rentals in St. Petersburg, Clearwater, Largo and Indian Rocks Beach, managed by the owners.",
           url: "https://www.seaandcityrentals.com/",
           mainEntityOfPage: "https://www.seaandcityrentals.com/",
-          areaServed: ["Tampa, FL", "St. Petersburg, FL", "Clearwater, FL", "Largo, FL", "Indian Rocks Beach, FL"],
+          telephone: "248-766-2957",
+          image: "https://www.seaandcityrentals.com/og.jpg",
+          areaServed: ["St. Petersburg, FL", "Clearwater, FL", "Largo, FL", "Indian Rocks Beach, FL"],
         }),
       },
     ],
@@ -287,7 +289,7 @@ function Index() {
               loading="lazy"
             />
             <div className="absolute -bottom-6 -right-6 hidden rounded-md bg-[var(--color-deep)] px-6 py-5 text-white shadow-lg md:block">
-              <p className="font-display text-3xl">9</p>
+              <p className="font-display text-3xl">{properties.length}</p>
               <p className="text-[10px] uppercase tracking-[0.25em] text-white/70">Properties</p>
             </div>
           </div>

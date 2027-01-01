@@ -2,6 +2,7 @@
 title: "New Year's Eve in Tampa Bay: Where to Actually Go"
 description: "Fireworks over the bay, downtown countdowns, beach bonfires, and quiet rental nights. The honest guide to New Year's Eve on the Gulf Coast."
 publishDate: "2026-11-27"
+updated: "2027-01-01"
 author: "Sea & City Rentals"
 ---
 New Year's Eve on the Gulf Coast is what you make of it. There are big organized events, beach gatherings, dinner-and-fireworks combos, and the very valid option of a quiet rental with the people you actually like. Here's the lay of the land.

@@ -130,7 +130,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
               url: `${SITE_URL}/`,
               logo: `${SITE_URL}/og.jpg`,
               telephone: PHONE,
-              areaServed: ["Tampa, FL", "St. Petersburg, FL", "Clearwater, FL", "Largo, FL", "Indian Rocks Beach, FL"],
+              areaServed: ["St. Petersburg, FL", "Clearwater, FL", "Largo, FL", "Indian Rocks Beach, FL"],
             },
             {
               "@type": "WebSite",

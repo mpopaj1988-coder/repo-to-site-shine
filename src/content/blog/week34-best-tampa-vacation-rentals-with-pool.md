@@ -2,6 +2,7 @@
 title: "Best Tampa Vacation Rentals With a Pool"
 description: "A private pool changes everything about a Florida vacation. Here's what to look for when booking a pool rental in Tampa — and why it's worth it."
 publishDate: "2026-06-16"
+updated: "2026-12-30"
 author: "Sea & City Rentals"
 tags: ["tampa", "pool", "vacation rentals", "family"]
 ---

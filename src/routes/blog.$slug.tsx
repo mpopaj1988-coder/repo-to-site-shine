@@ -15,7 +15,7 @@ export const Route = createFileRoute("/blog/$slug")({
     const url = `${SITE_URL}/blog/${post.slug}`;
     return {
       meta: [
-        { title: `${post.title} — Sea & City Rentals` },
+        { title: post.title.length <= 38 ? `${post.title} — Sea & City Rentals` : post.title },
         { name: "description", content: post.description },
         { property: "og:type", content: "article" },
         { property: "og:title", content: post.title },

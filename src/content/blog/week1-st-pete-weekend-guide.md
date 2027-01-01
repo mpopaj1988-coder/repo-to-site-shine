@@ -2,6 +2,7 @@
 title: "The Ultimate Weekend Guide to St. Pete Beach"
 description: "Everything you need for an unforgettable long weekend in St. Pete Beach — beaches, food, sunsets, day trips, and insider tips that make you feel like a local."
 publishDate: "2026-05-08"
+updated: "2027-01-01"
 author: "Sea & City Rentals"
 ---
 There is a moment — usually right after you kick off your shoes and feel the white powder of St. Pete Beach between your toes — when you ask yourself why you don't come here every single year. The Gulf Coast water is that impossible shade of turquoise. The sunset turns the sky into something you'd expect on a postcard. And the vibe? Laid-back, welcoming, and just the right amount of lively.
