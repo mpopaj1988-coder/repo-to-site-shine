@@ -20,7 +20,7 @@ This means visitors can enjoy Clearwater attractions while staying in a quieter 
 
 Although Clearwater Beach is famous, many visitors prefer staying in Indian Rocks Beach because it offers less traffic, easier parking, a more relaxing atmosphere, larger vacation rentals, and less crowded beaches. Then they simply visit Clearwater when they want additional activities.
 
-Our [Indian Rocks Beach vacation rental with a private hot tub](https://seaandcityrentals.com/listings/irb-a) is the perfect base for this strategy — walk to the beach in the morning, drive to Clearwater in the afternoon, come home to a private hot tub in the evening. The [2-bedroom IRB coastal home](https://seaandcityrentals.com/listings/irb-b) works the same way and sleeps 6 comfortably.
+Our [Indian Rocks Beach vacation rental with a private hot tub](https://www.seaandcityrentals.com/listings/irb-a) is the perfect base for this strategy — walk to the beach in the morning, drive to Clearwater in the afternoon, come home to a private hot tub in the evening. The [2-bedroom IRB coastal home](https://www.seaandcityrentals.com/listings/irb-b) works the same way and sleeps 6 comfortably.
 
 ## Attractions Near Clearwater Beach
 
@@ -28,7 +28,7 @@ Popular attractions include Pier 60, dolphin cruises, beach shops, waterfront di
 
 ## The Best Strategy
 
-Many experienced travelers choose to stay in Indian Rocks Beach and visit Clearwater Beach. This provides the best balance between convenience and relaxation. For larger groups who need more bedrooms, the [Clearwater pool home that sleeps 14](https://seaandcityrentals.com/listings/clearwater) is 9 minutes from Clearwater Beach and has a heated pool on top of it.
+Many experienced travelers choose to stay in Indian Rocks Beach and visit Clearwater Beach. This provides the best balance between convenience and relaxation. For larger groups who need more bedrooms, the [Clearwater pool home that sleeps 14](https://www.seaandcityrentals.com/listings/clearwater) is 9 minutes from Clearwater Beach and has a heated pool on top of it.
 
 ## Vacation Rentals vs Hotels
 
@@ -38,6 +38,6 @@ Families often find vacation rentals more comfortable because they offer more sp
 
 Indian Rocks Beach and Clearwater Beach are close enough that visitors can enjoy both during a single trip. Many families find that staying in Indian Rocks Beach provides a more relaxing vacation while still allowing easy access to Clearwater's attractions.
 
-[Browse Sea & City Rentals properties](https://seaandcityrentals.com/properties) to find vacation accommodations that make it easy to explore both destinations while enjoying the comfort of a home away from home.
+[Browse Sea & City Rentals properties](https://www.seaandcityrentals.com/properties) to find vacation accommodations that make it easy to explore both destinations while enjoying the comfort of a home away from home.
 
-[Sea & City Rentals](https://seaandcityrentals.com) — book direct and save.
+[Sea & City Rentals](https://www.seaandcityrentals.com) — book direct and save.

@@ -53,11 +53,11 @@ The trail starts downtown and runs about 46 miles north to Tarpon Springs. Cool 
 
 ### 10. Make a day of Gasparilla
 
-Tampa's pirate festival is Saturday, January 30, and the family-friendly Children's Gasparilla is January 23. Our [Gasparilla guide](https://seaandcityrentals.com/blog/gasparilla-pirate-festival-visitors-guide) has the details.
+Tampa's pirate festival is Saturday, January 30, and the family-friendly Children's Gasparilla is January 23. Our [Gasparilla guide](https://www.seaandcityrentals.com/blog/gasparilla-pirate-festival-visitors-guide) has the details.
 
 ### 11. Eat outside
 
-Winter is patio season. Our [St. Pete restaurant guide](https://seaandcityrentals.com/blog/week6-where-to-eat-st-pete) covers where locals actually eat.
+Winter is patio season. Our [St. Pete restaurant guide](https://www.seaandcityrentals.com/blog/week6-where-to-eat-st-pete) covers where locals actually eat.
 
 ### 12. Plan ahead for race weekend
 
@@ -67,9 +67,9 @@ The Firestone Grand Prix of St. Petersburg takes over downtown's waterfront stre
 
 Our four St. Pete homes put you close to all of this:
 
-* The [private hot tub bungalow](https://seaandcityrentals.com/listings/stpete-hottub) has an outdoor hot tub under mature bamboo, and there's no better way to end a cool winter evening. It sleeps four and is three blocks from Central Avenue.
-* The [Sun-Soaked 2BR condo](https://seaandcityrentals.com/listings/stpete-sunsoaked) sleeps six and is steps from Central Ave restaurants and Crescent Lake.
-* The [Modern Retreat](https://seaandcityrentals.com/listings/stpete-modern) is a one-bedroom for two with a private balcony, minutes from the St. Pete Pier.
-* The [Art & Character bungalow](https://seaandcityrentals.com/listings/stpete-patio) sleeps six, with a dartboard game room for chilly nights in.
+* The [private hot tub bungalow](https://www.seaandcityrentals.com/listings/stpete-hottub) has an outdoor hot tub under mature bamboo, and there's no better way to end a cool winter evening. It sleeps four and is three blocks from Central Avenue.
+* The [Sun-Soaked 2BR condo](https://www.seaandcityrentals.com/listings/stpete-sunsoaked) sleeps six and is steps from Central Ave restaurants and Crescent Lake.
+* The [Modern Retreat](https://www.seaandcityrentals.com/listings/stpete-modern) is a one-bedroom for two with a private balcony, minutes from the St. Pete Pier.
+* The [Art & Character bungalow](https://www.seaandcityrentals.com/listings/stpete-patio) sleeps four, with a dartboard game room for chilly nights in.
 
-[Book direct](https://seaandcityrentals.com/properties) for the best rate, with no booking-site fees.
+[Book direct](https://www.seaandcityrentals.com/properties) for the best rate, with no booking-site fees.

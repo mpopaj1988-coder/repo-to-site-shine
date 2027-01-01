@@ -21,10 +21,10 @@ One of the first decisions when planning a trip to the Tampa Bay area is where t
 **Keep in mind:** Downtown faces east across Tampa Bay, not the Gulf. The Gulf beaches, like St. Pete Beach and Pass-a-Grille, are about 20 minutes away by car, so plan beach days as outings.
 
 **Our homes:** We have four in St. Pete:
-* The [Sun-Soaked 2BR condo](https://seaandcityrentals.com/listings/stpete-sunsoaked), which sleeps six and is steps from Central Avenue and Crescent Lake
-* The [Art & Character bungalow](https://seaandcityrentals.com/listings/stpete-patio), which sleeps six and has a dartboard game room
-* The [private hot tub bungalow](https://seaandcityrentals.com/listings/stpete-hottub), which sleeps four
-* The [Modern Retreat](https://seaandcityrentals.com/listings/stpete-modern), a one-bedroom for two with a private balcony
+* The [Sun-Soaked 2BR condo](https://www.seaandcityrentals.com/listings/stpete-sunsoaked), which sleeps six and is steps from Central Avenue and Crescent Lake
+* The [Art & Character bungalow](https://www.seaandcityrentals.com/listings/stpete-patio), which sleeps four and has a dartboard game room
+* The [private hot tub bungalow](https://www.seaandcityrentals.com/listings/stpete-hottub), which sleeps four
+* The [Modern Retreat](https://www.seaandcityrentals.com/listings/stpete-modern), a one-bedroom for two with a private balcony
 
 ## Option 2: Indian Rocks Beach
 
@@ -38,7 +38,7 @@ One of the first decisions when planning a trip to the Tampa Bay area is where t
 
 **Keep in mind:** Nightlife and big-city dining are a drive away. Downtown St. Pete is about half an hour south, and Clearwater Beach is a short drive north.
 
-**Our homes:** [IRB A](https://seaandcityrentals.com/listings/irb-a) and [IRB B](https://seaandcityrentals.com/listings/irb-b) each sleep six and have a private hot tub, and both are steps from the sand, with beach gear included.
+**Our homes:** [IRB A](https://www.seaandcityrentals.com/listings/irb-a) and [IRB B](https://www.seaandcityrentals.com/listings/irb-b) each sleep six and have a private hot tub, and both are steps from the sand, with beach gear included.
 
 ## Option 3: A Pool Home in Clearwater or Largo
 
@@ -52,8 +52,8 @@ One of the first decisions when planning a trip to the Tampa Bay area is where t
 **Keep in mind:** You'll drive to the beach, but it's close.
 
 **Our homes:**
-* The [Clearwater pool home](https://seaandcityrentals.com/listings/clearwater) sleeps 14, nine minutes from Clearwater Beach.
-* The [Largo pool home](https://seaandcityrentals.com/listings/largo) sleeps 11, five minutes from Indian Rocks Beach.
+* The [Clearwater pool home](https://www.seaandcityrentals.com/listings/clearwater) sleeps 14, nine minutes from Clearwater Beach.
+* The [Largo pool home](https://www.seaandcityrentals.com/listings/largo) sleeps 11, five minutes from Indian Rocks Beach.
 
 ## A Quick Way to Decide
 
@@ -69,8 +69,8 @@ Have a week? Split it. Spend a few nights in downtown St. Pete for restaurants a
 
 ## More Help Choosing
 
-* Our [St. Petersburg guide](https://seaandcityrentals.com/explore/st-petersburg) and [Clearwater Beach guide](https://seaandcityrentals.com/explore/clearwater-beach)
-* [Indian Rocks Beach vs. Clearwater Beach](https://seaandcityrentals.com/blog/week45-indian-rocks-beach-vs-clearwater-beach)
-* [Largo vs. Clearwater for your vacation](https://seaandcityrentals.com/blog/week48-largo-vs-clearwater-vacation)
+* Our [St. Petersburg guide](https://www.seaandcityrentals.com/explore/st-petersburg) and [Clearwater Beach guide](https://www.seaandcityrentals.com/explore/clearwater-beach)
+* [Indian Rocks Beach vs. Clearwater Beach](https://www.seaandcityrentals.com/blog/week45-indian-rocks-beach-vs-clearwater-beach)
+* [Largo vs. Clearwater for your vacation](https://www.seaandcityrentals.com/blog/week48-largo-vs-clearwater-vacation)
 
-Whichever you choose, [book direct](https://seaandcityrentals.com/properties) to skip the booking-site fees.
+Whichever you choose, [book direct](https://www.seaandcityrentals.com/properties) to skip the booking-site fees.

@@ -8,7 +8,7 @@ October is when the Gulf Coast event calendar wakes back up after summer. Cooler
 
 ## Clearwater Jazz Holiday
 
-A long-running multi-day jazz festival held at Coachman Park in downtown Clearwater. National headliners, a beautiful waterfront setting, and a genuinely mixed crowd. Tickets sell out — book accommodation early. [Find Clearwater-area properties at Sea & City Rentals](https://seaandcityrentals.com).
+A long-running multi-day jazz festival held at Coachman Park in downtown Clearwater. National headliners, a beautiful waterfront setting, and a genuinely mixed crowd. Tickets sell out — book accommodation early. [Find Clearwater-area properties at Sea & City Rentals](https://www.seaandcityrentals.com).
 
 ## Ribfest St. Pete
 
@@ -28,4 +28,4 @@ Last weekend of October at John's Pass Village in Madeira Beach. Fresh Gulf seaf
 
 ## Planning Around Events
 
-Festival weekends mean tighter accommodation availability and higher rates closer to the date. Booking 4–6 weeks out gets you the best selection. For Clearwater Jazz Holiday, the [Indian Rocks Beach vacation rental](https://seaandcityrentals.com/listings/irb-a) is a 15-minute drive from Coachman Park and much better value than anything on the Clearwater Beach strip. Groups coming for Guavaween in Tampa should look at the [Clearwater pool home that sleeps 14](https://seaandcityrentals.com/listings/clearwater) — 20 minutes from Tampa airport, with a heated pool to recover at afterward. [Browse all available properties](https://seaandcityrentals.com/properties) to see what's open for October.
+Festival weekends mean tighter accommodation availability and higher rates closer to the date. Booking 4–6 weeks out gets you the best selection. For Clearwater Jazz Holiday, the [Indian Rocks Beach vacation rental](https://www.seaandcityrentals.com/listings/irb-a) is a 15-minute drive from Coachman Park and much better value than anything on the Clearwater Beach strip. Groups coming for Guavaween in Tampa should look at the [Clearwater pool home that sleeps 14](https://www.seaandcityrentals.com/listings/clearwater) — 20 minutes from Tampa airport, with a heated pool to recover at afterward. [Browse all available properties](https://www.seaandcityrentals.com/properties) to see what's open for October.

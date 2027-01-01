@@ -20,7 +20,7 @@ Probably the most famous seafood spot on Clearwater Beach, and for good reason. 
 
 Old-school, no-pretense seafood in a waterfront setting. Buckets of crab, boiled shrimp, and cold beer. The kind of place where the paper on the table serves as a placemat and a garbage bag simultaneously. Go hungry.
 
-Stone crab season runs October–May. If your trip overlaps, don't skip it — [ask your Sea & City Rentals host](https://seaandcityrentals.com) which local spots have the best claws when you arrive. Large groups can base themselves at the [Clearwater pool home that sleeps 14](https://seaandcityrentals.com/listings/clearwater), 9 minutes from Clearwater Beach. Guests based at the [walk-to-beach rental at Indian Rocks Beach](https://seaandcityrentals.com/listings/irb-a) can walk to Crabby Bill's original location in under 10 minutes.
+Stone crab season runs October–May. If your trip overlaps, don't skip it — [ask your Sea & City Rentals host](https://www.seaandcityrentals.com) which local spots have the best claws when you arrive. Large groups can base themselves at the [Clearwater pool home that sleeps 14](https://www.seaandcityrentals.com/listings/clearwater), 9 minutes from Clearwater Beach. Guests based at the [walk-to-beach rental at Indian Rocks Beach](https://www.seaandcityrentals.com/listings/irb-a) can walk to Crabby Bill's original location in under 10 minutes.
 
 ## The Elevated Options
 
@@ -40,4 +40,4 @@ If your trip overlaps with stone crab season, you are fortunate. Florida stone c
 
 Ask. Any good seafood restaurant in this area will tell you exactly what's fresh local catch and what's not. The grouper, snapper, and mahi are frequently local and fresh. Locals ask. You should too.
 
-Staying in the city instead of on the beach? Our [Modern Retreat](https://seaandcityrentals.com/listings/stpete-modern) in St. Pete is a one-bedroom for two with a chef's kitchen and a private balcony, minutes from the St. Pete Pier and Central Avenue dining. For a group of up to six, the [Sun-Soaked 2BR condo](https://seaandcityrentals.com/listings/stpete-sunsoaked) is steps from Central Ave restaurants.
+Staying in the city instead of on the beach? Our [Modern Retreat](https://www.seaandcityrentals.com/listings/stpete-modern) in St. Pete is a one-bedroom for two with a chef's kitchen and a private balcony, minutes from the St. Pete Pier and Central Avenue dining. For a group of up to six, the [Sun-Soaked 2BR condo](https://www.seaandcityrentals.com/listings/stpete-sunsoaked) is steps from Central Ave restaurants.

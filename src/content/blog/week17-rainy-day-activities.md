@@ -6,13 +6,13 @@ author: "Sea & City Rentals"
 ---
 The afternoon storm has rolled in, the beach is temporarily off the table, and someone in your group is about to say 'so what do we do now?' Here's the answer. Tampa Bay has a genuinely solid lineup of indoor and covered activities that make rainy afternoons feel like part of the plan rather than a disruption to it.
 
-Rainy afternoons are temporary — storms typically clear in 60–90 minutes. [Book a property with a covered lanai at seaandcityrentals.com](https://seaandcityrentals.com) and watch the storm from there with a cold drink before heading back to the beach. The [Largo pool home](https://seaandcityrentals.com/listings/largo) — 3 bedrooms, heated pool, sleeps 11 — has a lit gazebo that makes a rainy afternoon feel like part of the plan. For beach-side groups, the [Indian Rocks Beach coastal home](https://seaandcityrentals.com/listings/irb-b) puts you five minutes from Splash Harbour Water Park when the storms roll in.
+Rainy afternoons are temporary — storms typically clear in 60–90 minutes. [Book a property with a covered lanai at seaandcityrentals.com](https://www.seaandcityrentals.com) and watch the storm from there with a cold drink before heading back to the beach. The [Largo pool home](https://www.seaandcityrentals.com/listings/largo) — 3 bedrooms, heated pool, sleeps 11 — has a lit gazebo that makes a rainy afternoon feel like part of the plan. For beach-side groups, the [Indian Rocks Beach coastal home](https://www.seaandcityrentals.com/listings/irb-b) puts you five minutes from Splash Harbour Water Park when the storms roll in.
 
 ## 1. The Salvador Dali Museum — St. Pete
 
 One of the great art museums in the South. The building itself — designed with a flowing geodesic glass structure — is remarkable. Inside, one of the largest collections of Dali's work outside of Spain. Budget two hours minimum. The gift shop is excellent.
 
-If you're staying downtown, the museum is a short ride away: our [Modern Retreat](https://seaandcityrentals.com/listings/stpete-modern) is minutes from the waterfront museums, and the [Art & Character bungalow](https://seaandcityrentals.com/listings/stpete-patio), with its dartboard game room, is a good place to wait out a storm with friends.
+If you're staying downtown, the museum is a short ride away: our [Modern Retreat](https://www.seaandcityrentals.com/listings/stpete-modern) is minutes from the waterfront museums, and the [Art & Character bungalow](https://www.seaandcityrentals.com/listings/stpete-patio), with its dartboard game room, is a good place to wait out a storm with friends.
 
 ## 2. Clearwater Marine Aquarium
 

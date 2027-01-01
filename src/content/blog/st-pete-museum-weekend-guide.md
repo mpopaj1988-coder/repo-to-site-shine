@@ -52,8 +52,8 @@ If the Chihuly Collection leaves you wanting more glass, the Imagine Museum, whi
 
 ## Where to Stay
 
-* The [Modern Retreat](https://seaandcityrentals.com/listings/stpete-modern) is a one-bedroom for two, with curated art on its sage-green walls and a private balcony, minutes from the waterfront museums.
-* The [Sun-Soaked 2BR condo](https://seaandcityrentals.com/listings/stpete-sunsoaked) sleeps six and is about a five-minute Uber from the St. Pete Pier and the waterfront museums.
-* The [Art & Character bungalow](https://seaandcityrentals.com/listings/stpete-patio) brings the art home, with oversized statement paintings and a dartboard game room. It sleeps six.
+* The [Modern Retreat](https://www.seaandcityrentals.com/listings/stpete-modern) is a one-bedroom for two, with curated art on its sage-green walls and a private balcony, minutes from the waterfront museums.
+* The [Sun-Soaked 2BR condo](https://www.seaandcityrentals.com/listings/stpete-sunsoaked) sleeps six and is about a five-minute Uber from the St. Pete Pier and the waterfront museums.
+* The [Art & Character bungalow](https://www.seaandcityrentals.com/listings/stpete-patio) brings the art home, with oversized statement paintings and a dartboard game room. It sleeps four.
 
-Also in town for race weekend? Here's our [Grand Prix of St. Petersburg guide](https://seaandcityrentals.com/blog/grand-prix-st-petersburg-race-weekend-guide). When you're ready, [book direct](https://seaandcityrentals.com/properties) to skip the booking-site fees.
+Also in town for race weekend? Here's our [Grand Prix of St. Petersburg guide](https://www.seaandcityrentals.com/blog/grand-prix-st-petersburg-race-weekend-guide). When you're ready, [book direct](https://www.seaandcityrentals.com/properties) to skip the booking-site fees.

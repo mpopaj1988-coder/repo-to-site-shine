@@ -10,7 +10,7 @@ Planning a family vacation sounds exciting — until it's time to book accommoda
 
 Many families initially search for hotels, only to realize they'll need three or four rooms to fit everyone comfortably. Between nightly room rates, parking fees, resort fees, and the challenge of keeping everyone together, hotels often become more expensive and less convenient than expected.
 
-That's why more families are choosing large vacation rentals instead. A property like this [Clearwater pool home that sleeps 14](https://seaandcityrentals.com/listings/clearwater) — with a heated pool, a fenced yard and four bedrooms — costs less per person than four hotel rooms and keeps everyone under one roof.
+That's why more families are choosing large vacation rentals instead. A property like this [Clearwater pool home that sleeps 14](https://www.seaandcityrentals.com/listings/clearwater) — with a heated pool, a fenced yard and four bedrooms — costs less per person than four hotel rooms and keeps everyone under one roof.
 
 ## Everyone Stays Together
 
@@ -73,9 +73,9 @@ When the property itself becomes part of the vacation, guests often enjoy the tr
 
 ## Planning a Tampa Family Vacation?
 
-If you're traveling with multiple families, grandparents, or a large group, a [Tampa Bay pool home that sleeps 14](https://seaandcityrentals.com/listings/clearwater) is worth a serious look before you book hotel rooms. For smaller groups or beach-focused trips, [Sea & City Rentals also has properties at Indian Rocks Beach](https://seaandcityrentals.com/listings/irb-a) that sleep up to 6 with a private hot tub and steps-to-the-beach access.
+If you're traveling with multiple families, grandparents, or a large group, a [Tampa Bay pool home that sleeps 14](https://www.seaandcityrentals.com/listings/clearwater) is worth a serious look before you book hotel rooms. For smaller groups or beach-focused trips, [Sea & City Rentals also has properties at Indian Rocks Beach](https://www.seaandcityrentals.com/listings/irb-a) that sleep up to 6 with a private hot tub and steps-to-the-beach access.
 
-[Sea & City Rentals](https://seaandcityrentals.com) offers spacious Tampa Bay vacation homes featuring private pools, waterfront views, large gathering spaces, and room for the entire family to stay together.
+[Sea & City Rentals](https://www.seaandcityrentals.com) offers spacious Tampa Bay vacation homes featuring private pools, waterfront views, large gathering spaces, and room for the entire family to stay together.
 
 ## Check Availability Early
 

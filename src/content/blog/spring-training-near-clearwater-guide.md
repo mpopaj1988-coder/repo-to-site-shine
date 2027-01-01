@@ -23,7 +23,7 @@ MLB has scheduled spring training to start on February 19, but if the lockout dr
 
 ## Toronto Blue Jays: TD Ballpark, Dunedin
 
-The Blue Jays have trained in Dunedin since their first season, in 1977. TD Ballpark is a short walk from Dunedin's charming downtown, with its restaurants and breweries, so it's easy to make a day of it. Our [Dunedin guide](https://seaandcityrentals.com/blog/week22-dunedin-guide) has ideas.
+The Blue Jays have trained in Dunedin since their first season, in 1977. TD Ballpark is a short walk from Dunedin's charming downtown, with its restaurants and breweries, so it's easy to make a day of it. Our [Dunedin guide](https://www.seaandcityrentals.com/blog/week22-dunedin-guide) has ideas.
 
 ## New York Yankees: George M. Steinbrenner Field, Tampa
 
@@ -45,12 +45,12 @@ If you want to see more teams, several more Grapefruit League ballparks are with
 * **Arrive early.** Gates open well before first pitch, and watching the players warm up is part of the fun.
 * **Weekday games are less crowded** and often have better seats available.
 * **Pair it with the beach.** A morning on the sand and an afternoon at the ballpark is the classic spring training day.
-* **Check our [February events guide](https://seaandcityrentals.com/blog/tampa-bay-events-february-2027)** for what else is going on while you're here.
+* **Check our [February events guide](https://www.seaandcityrentals.com/blog/tampa-bay-events-february-2027)** for what else is going on while you're here.
 
 ## Where to Stay
 
-* The [Clearwater pool home](https://seaandcityrentals.com/listings/clearwater) is a short drive from BayCare Ballpark and nine minutes from Clearwater Beach. It sleeps 14 with a heated pool, fire pit and fenced yard, making it great for a group of fans or the whole family.
-* The [Largo pool home](https://seaandcityrentals.com/listings/largo) sleeps 11, with a heated pool and a lit gazebo, and it's twenty minutes from Clearwater and five from Indian Rocks Beach.
-* If the beach comes first, our [Indian Rocks Beach homes](https://seaandcityrentals.com/listings/irb-a) are steps from the Gulf, each with a private hot tub.
+* The [Clearwater pool home](https://www.seaandcityrentals.com/listings/clearwater) is a short drive from BayCare Ballpark and nine minutes from Clearwater Beach. It sleeps 14 with a heated pool, fire pit and fenced yard, making it great for a group of fans or the whole family.
+* The [Largo pool home](https://www.seaandcityrentals.com/listings/largo) sleeps 11, with a heated pool and a lit gazebo, and it's twenty minutes from Clearwater and five from Indian Rocks Beach.
+* If the beach comes first, our [Indian Rocks Beach homes](https://www.seaandcityrentals.com/listings/irb-a) are steps from the Gulf, each with a private hot tub.
 
-See our [Clearwater Beach guide](https://seaandcityrentals.com/explore/clearwater-beach) for more on the area, and [book direct](https://seaandcityrentals.com/properties) to skip the booking-site fees.
+See our [Clearwater Beach guide](https://www.seaandcityrentals.com/explore/clearwater-beach) for more on the area, and [book direct](https://www.seaandcityrentals.com/properties) to skip the booking-site fees.

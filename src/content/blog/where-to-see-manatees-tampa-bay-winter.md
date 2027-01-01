@@ -19,7 +19,7 @@ The center opened for its 40th season on November 1, 2026. Past seasons have run
 
 ## 2. Craig Park and Spring Bayou, Tarpon Springs
 
-On cool days, manatees drift into Spring Bayou in Tarpon Springs, and you can often watch them from the shore at Craig Park. It's free, it's in the town's historic district, and you can pair it with lunch at the sponge docks. (Our [Tarpon Springs guide](https://seaandcityrentals.com/blog/week26-tarpon-springs) has more on what to do there.)
+On cool days, manatees drift into Spring Bayou in Tarpon Springs, and you can often watch them from the shore at Craig Park. It's free, it's in the town's historic district, and you can pair it with lunch at the sponge docks. (Our [Tarpon Springs guide](https://www.seaandcityrentals.com/blog/week26-tarpon-springs) has more on what to do there.)
 
 Parking nearby is limited, and the walkway around the bayou isn't railed everywhere, so keep a hand on little ones. Sightings depend on the weather; the colder the day, the better your odds.
 
@@ -39,8 +39,8 @@ Manatees are protected by state and federal law. Watch from a respectful distanc
 
 ## Where to Stay
 
-* The [Clearwater pool home](https://seaandcityrentals.com/listings/clearwater) is about half an hour from Tarpon Springs and the closest of our homes to Crystal River. It sleeps 14, with a heated pool for warming up afterward.
-* The [Largo pool home](https://seaandcityrentals.com/listings/largo) sleeps 11, with a heated pool, a fire pit and a lit gazebo, and it's five minutes from Indian Rocks Beach.
-* In the city, our St. Pete homes are the closest to the Apollo Beach viewing center, and the [private hot tub bungalow](https://seaandcityrentals.com/listings/stpete-hottub) has a hot tub waiting when you get back.
+* The [Clearwater pool home](https://www.seaandcityrentals.com/listings/clearwater) is about half an hour from Tarpon Springs and the closest of our homes to Crystal River. It sleeps 14, with a heated pool for warming up afterward.
+* The [Largo pool home](https://www.seaandcityrentals.com/listings/largo) sleeps 11, with a heated pool, a fire pit and a lit gazebo, and it's five minutes from Indian Rocks Beach.
+* In the city, our St. Pete homes are the closest to the Apollo Beach viewing center, and the [private hot tub bungalow](https://www.seaandcityrentals.com/listings/stpete-hottub) has a hot tub waiting when you get back.
 
-[Book direct](https://seaandcityrentals.com/properties) and skip the booking-site fees.
+[Book direct](https://www.seaandcityrentals.com/properties) and skip the booking-site fees.

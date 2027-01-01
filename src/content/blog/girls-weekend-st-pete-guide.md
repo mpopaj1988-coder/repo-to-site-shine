@@ -44,9 +44,9 @@ Sleep in, then pick one:
 
 Two of our St. Pete homes are made for friend groups:
 
-* The [Art & Character bungalow](https://seaandcityrentals.com/listings/stpete-patio) was built for friend groups, bachelorettes and creative weekends. It sleeps six across a king bed, a queen sofa bed and a futon, with oversized statement art, a dartboard game room and an easy walk to downtown nightlife.
-* The [Sun-Soaked 2BR condo](https://seaandcityrentals.com/listings/stpete-sunsoaked) is a light-filled designer condo for a girls' weekend or foodie escape. It sleeps six, with two king beds and a sofa bed, steps from Central Avenue restaurants.
+* The [Art & Character bungalow](https://www.seaandcityrentals.com/listings/stpete-patio) was built for friend groups, bachelorettes and creative weekends. It sleeps four across a king bed, a queen sofa bed and a futon, with oversized statement art, a dartboard game room and an easy walk to downtown nightlife.
+* The [Sun-Soaked 2BR condo](https://www.seaandcityrentals.com/listings/stpete-sunsoaked) is a light-filled designer condo for a girls' weekend or foodie escape. It sleeps six, with two king beds and a sofa bed, steps from Central Avenue restaurants.
 
-**Prefer a beach weekend?** [IRB A](https://seaandcityrentals.com/listings/irb-a) at Indian Rocks Beach sleeps six, with Insta-ready interiors, a LOVE wall, and an enclosed private hot tub under a neon sign and string lights, steps from the Gulf.
+**Prefer a beach weekend?** [IRB A](https://www.seaandcityrentals.com/listings/irb-a) at Indian Rocks Beach sleeps six, with Insta-ready interiors, a LOVE wall, and an enclosed private hot tub under a neon sign and string lights, steps from the Gulf.
 
-[Book direct](https://seaandcityrentals.com/properties) to skip the booking-site fees, and save the difference for brunch.
+[Book direct](https://www.seaandcityrentals.com/properties) to skip the booking-site fees, and save the difference for brunch.

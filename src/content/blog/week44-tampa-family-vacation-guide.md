@@ -32,7 +32,7 @@ This is where many visitors make an expensive mistake.
 
 Families often book multiple hotel rooms because they assume that's the easiest option. However, once parking fees, resort fees, and separate rooms are added together, hotels can become surprisingly expensive.
 
-Many larger families are now choosing vacation rentals instead. A [Clearwater pool home that sleeps 14](https://seaandcityrentals.com/listings/clearwater) keeps everyone together and costs less per person than three separate hotel rooms.
+Many larger families are now choosing vacation rentals instead. A [Clearwater pool home that sleeps 14](https://www.seaandcityrentals.com/listings/clearwater) keeps everyone together and costs less per person than three separate hotel rooms.
 
 A family vacation rental provides:
 
@@ -56,7 +56,7 @@ Benefits include:
 * Fishing opportunities
 * Quiet residential setting
 
-Families often appreciate having a peaceful home base after spending the day exploring attractions. For beach-focused trips or smaller family groups, [Indian Rocks Beach rentals](https://seaandcityrentals.com/listings/irb-a) put you steps from the Gulf with a hot tub and all beach gear included.
+Families often appreciate having a peaceful home base after spending the day exploring attractions. For beach-focused trips or smaller family groups, [Indian Rocks Beach rentals](https://www.seaandcityrentals.com/listings/irb-a) put you steps from the Gulf with a hot tub and all beach gear included.
 
 ## Sample 4-Day Tampa Family Itinerary
 
@@ -93,6 +93,6 @@ Tampa Bay offers an incredible combination of beaches, attractions, and outdoor 
 
 The key is choosing accommodations that become part of the vacation experience rather than simply a place to sleep.
 
-If you're traveling with multiple generations, extended family, or a larger group, a waterfront vacation rental with a private pool often provides more space, more comfort, and better value than multiple hotel rooms. [Browse all Sea & City Rentals properties](https://seaandcityrentals.com/properties) to find the right fit for your group size and budget.
+If you're traveling with multiple generations, extended family, or a larger group, a waterfront vacation rental with a private pool often provides more space, more comfort, and better value than multiple hotel rooms. [Browse all Sea & City Rentals properties](https://www.seaandcityrentals.com/properties) to find the right fit for your group size and budget.
 
-[Sea & City Rentals](https://seaandcityrentals.com) offers family-friendly vacation homes throughout Tampa Bay designed for unforgettable family getaways.
+[Sea & City Rentals](https://www.seaandcityrentals.com) offers family-friendly vacation homes throughout Tampa Bay designed for unforgettable family getaways.

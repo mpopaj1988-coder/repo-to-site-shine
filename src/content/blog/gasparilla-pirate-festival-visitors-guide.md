@@ -40,8 +40,8 @@ Gasparilla season keeps going into February with the Sant'Yago Illuminated Knigh
 
 Hotels near the parade route fill up and get pricey for Gasparilla weekend, so many visitors stay across the bay and drive or ride in for the day. Downtown St. Petersburg is about 30 minutes from Tampa on a normal day (plan for more on parade day), and you get St. Pete's restaurants and waterfront for the rest of your trip.
 
-* For a group of friends, our [Art & Character bungalow](https://seaandcityrentals.com/listings/stpete-patio) sleeps six, has a dartboard game room for the night before, and is a walk from downtown St. Pete's bars.
-* The [Sun-Soaked 2BR condo](https://seaandcityrentals.com/listings/stpete-sunsoaked) also sleeps six, with two king beds and a sofa bed, steps from Central Avenue.
-* Bringing the whole family for Children's Gasparilla? The [Clearwater pool home](https://seaandcityrentals.com/listings/clearwater) sleeps 14, with a heated pool and a fenced yard, and it's about 20 minutes from Tampa International Airport.
+* For a group of friends, our [Art & Character bungalow](https://www.seaandcityrentals.com/listings/stpete-patio) sleeps four, has a dartboard game room for the night before, and is a walk from downtown St. Pete's bars.
+* The [Sun-Soaked 2BR condo](https://www.seaandcityrentals.com/listings/stpete-sunsoaked) sleeps six, with two king beds and a sofa bed, steps from Central Avenue.
+* Bringing the whole family for Children's Gasparilla? The [Clearwater pool home](https://www.seaandcityrentals.com/listings/clearwater) sleeps 14, with a heated pool and a fenced yard, and it's about 20 minutes from Tampa International Airport.
 
-For more to do while you're in town, see our [Tampa city guide](https://seaandcityrentals.com/explore/tampa). When you're ready, [book direct with Sea & City Rentals](https://seaandcityrentals.com/properties) and skip the booking-site fees.
+For more to do while you're in town, see our [Tampa city guide](https://www.seaandcityrentals.com/explore/tampa). When you're ready, [book direct with Sea & City Rentals](https://www.seaandcityrentals.com/properties) and skip the booking-site fees.

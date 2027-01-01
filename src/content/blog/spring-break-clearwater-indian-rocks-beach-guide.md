@@ -37,7 +37,7 @@ Both are on the same stretch of barrier-island coastline, a short drive apart, b
 
 **Indian Rocks Beach** is quieter and more residential, with small beach-access paths, local restaurants and room to spread out on the sand. Families who want an easy beach day often prefer it.
 
-Many visitors stay at one and spend a day at the other. Our [Indian Rocks Beach vs. Clearwater Beach comparison](https://seaandcityrentals.com/blog/week45-indian-rocks-beach-vs-clearwater-beach) goes deeper.
+Many visitors stay at one and spend a day at the other. Our [Indian Rocks Beach vs. Clearwater Beach comparison](https://www.seaandcityrentals.com/blog/week45-indian-rocks-beach-vs-clearwater-beach) goes deeper.
 
 ## Spring Break Tips
 
@@ -45,12 +45,12 @@ Many visitors stay at one and spend a day at the other. Our [Indian Rocks Beach 
 * **Hit the beach early.** Parking lots fill up fast on spring break weekends, and mornings are calmer anyway.
 * **Take the trolley.** The Suncoast Beach Trolley runs along Gulf Boulevard between Clearwater Beach and Treasure Island, with stops in Indian Rocks Beach. Check psta.net for schedules.
 * **Pack serious sun protection.** The March sun is stronger than it feels, especially on the water.
-* **Have a rainy-day backup.** Spring is usually dry, but here are our [favorite rainy-day activities](https://seaandcityrentals.com/blog/week17-rainy-day-activities) just in case.
+* **Have a rainy-day backup.** Spring is usually dry, but here are our [favorite rainy-day activities](https://www.seaandcityrentals.com/blog/week17-rainy-day-activities) just in case.
 
 ## Where to Stay
 
-* **For big families and groups:** The [Clearwater pool home](https://seaandcityrentals.com/listings/clearwater) sleeps 14, with four bedrooms, a heated pool with string lights, a stone fire pit, a fenced yard and outdoor dining for eight. It's nine minutes from Clearwater Beach.
-* **For a resort-style backyard:** The [Largo pool home](https://seaandcityrentals.com/listings/largo) sleeps 11, with a heated pool and waterfall, a lit gazebo, a fire pit and a bunk room for the kids. It's five minutes from Indian Rocks Beach and twenty from Clearwater.
-* **To walk to the sand:** Our two Indian Rocks Beach homes each sleep six and have a private hot tub. [IRB A](https://seaandcityrentals.com/listings/irb-a) is steps from the Gulf with a sunset deck, and at [IRB B](https://seaandcityrentals.com/listings/irb-b) you're on the sand in under a minute. Both come with beach essentials, so you don't need to pack chairs.
+* **For big families and groups:** The [Clearwater pool home](https://www.seaandcityrentals.com/listings/clearwater) sleeps 14, with four bedrooms, a heated pool with string lights, a stone fire pit, a fenced yard and outdoor dining for eight. It's nine minutes from Clearwater Beach.
+* **For a resort-style backyard:** The [Largo pool home](https://www.seaandcityrentals.com/listings/largo) sleeps 11, with a heated pool and waterfall, a lit gazebo, a fire pit and a bunk room for the kids. It's five minutes from Indian Rocks Beach and twenty from Clearwater.
+* **To walk to the sand:** Our two Indian Rocks Beach homes each sleep six and have a private hot tub. [IRB A](https://www.seaandcityrentals.com/listings/irb-a) is steps from the Gulf with a sunset deck, and [IRB B](https://www.seaandcityrentals.com/listings/irb-b) is about a five-minute walk from the sand. Both come with beach essentials, so you don't need to pack chairs.
 
-[Book direct with Sea & City Rentals](https://seaandcityrentals.com/properties) to skip the booking-site fees.
+[Book direct with Sea & City Rentals](https://www.seaandcityrentals.com/properties) to skip the booking-site fees.

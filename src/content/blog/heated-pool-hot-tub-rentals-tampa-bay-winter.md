@@ -21,13 +21,13 @@ That's why, for a winter trip, the backyard matters as much as the beach. A heat
 
 Our most-reviewed home sleeps 14 across four bedrooms, so it's made for big families and reunions. The backyard has a heated pool glowing under string lights, a stone fire pit with Adirondack chairs, outdoor dining for eight and a large fenced yard. Clearwater Beach is nine minutes away, and Tampa International Airport is about twenty.
 
-[See the Clearwater pool home](https://seaandcityrentals.com/listings/clearwater)
+[See the Clearwater pool home](https://www.seaandcityrentals.com/listings/clearwater)
 
 ### Largo: Luxury Pool Home
 
 A resort-style backyard five minutes from Indian Rocks Beach. The heated pool has a waterfall, and there's a lit gazebo for dinner, a fire pit and a patio with a couch and a BBQ grill. Inside are three spa-style baths, a quartz chef's kitchen and a bunk room the kids will love. It sleeps 11.
 
-[See the Largo pool home](https://seaandcityrentals.com/listings/largo)
+[See the Largo pool home](https://www.seaandcityrentals.com/listings/largo)
 
 ## Homes With a Private Hot Tub
 
@@ -35,25 +35,25 @@ A resort-style backyard five minutes from Indian Rocks Beach. The heated pool ha
 
 Steps from the Gulf, with a fully enclosed private hot tub under a neon sign and string lights, a deck with a gas grill and sunset views, and beach chairs and umbrellas included. It sleeps six.
 
-[See IRB A](https://seaandcityrentals.com/listings/irb-a)
+[See IRB A](https://www.seaandcityrentals.com/listings/irb-a)
 
 ### Indian Rocks Beach: IRB B
 
-A coastal cottage where you can walk to the white sand in under a minute. Soak in the private hot tub under string lights, then watch the sunset from rocking chairs on the deck. Beach gear is included, and it sleeps six.
+A coastal cottage about a five-minute walk from the white sand. Soak in the private hot tub under string lights, then watch the sunset from rocking chairs on the deck. Beach gear is included, and it sleeps six.
 
-[See IRB B](https://seaandcityrentals.com/listings/irb-b)
+[See IRB B](https://www.seaandcityrentals.com/listings/irb-b)
 
 ### St. Pete: Private Hot Tub Bungalow
 
 A hidden-garden bungalow with a private outdoor hot tub beneath mature bamboo, a patio with a BBQ and a king bed plus a sofa bed for up to four guests. It's in the city, so you can walk to downtown St. Pete's restaurants for dinner and soak when you get back.
 
-[See the hot tub bungalow](https://seaandcityrentals.com/listings/stpete-hottub)
+[See the hot tub bungalow](https://www.seaandcityrentals.com/listings/stpete-hottub)
 
 ## Tips for a Winter Pool Trip
 
 * **Swim in the afternoon.** Early afternoon is the warmest part of a winter day, so plan pool time then.
 * **Pack layers.** Bring a hoodie or a robe for getting out of the water, and a light jacket for the evenings.
-* **Watch for cold fronts.** A few times each winter, a front brings a couple of cooler, breezy days. They're perfect for the hot tub, a museum day or [looking for manatees](https://seaandcityrentals.com/blog/where-to-see-manatees-tampa-bay-winter), which crowd into warm water when it's cold.
+* **Watch for cold fronts.** A few times each winter, a front brings a couple of cooler, breezy days. They're perfect for the hot tub, a museum day or [looking for manatees](https://www.seaandcityrentals.com/blog/where-to-see-manatees-tampa-bay-winter), which crowd into warm water when it's cold.
 * **Use the fire pit.** At the Clearwater and Largo homes, a fire pit evening is a great way to end a winter day. Bring s'mores supplies.
 
-[Book direct](https://seaandcityrentals.com/properties) for the best rate and no booking-site fees.
+[Book direct](https://www.seaandcityrentals.com/properties) for the best rate and no booking-site fees.

@@ -9,7 +9,7 @@ export const Route = createFileRoute("/sitemap.xml")({
   server: {
     handlers: {
       GET: () => {
-        const staticPaths = ["/", "/properties", "/about", "/contact", "/explore", "/reviews", "/blog", "/map"];
+        const staticPaths = ["/", "/properties", "/indian-rocks-beach-vacation-rentals", "/about", "/contact", "/explore", "/reviews", "/blog", "/map"];
         const today = new Date().toISOString().split("T")[0];
         const urls = [
           ...staticPaths.map(

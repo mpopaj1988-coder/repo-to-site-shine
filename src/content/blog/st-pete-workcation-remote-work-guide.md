@@ -38,15 +38,15 @@ For a more casual change of scene, Intermezzo Coffee & Cocktails on Central Aven
 
 The whole point of a workcation is the time off around it. Some weekend ideas:
 
-* [Things to do in St. Pete in winter](https://seaandcityrentals.com/blog/st-pete-winter-things-to-do), from the Saturday Morning Market to Sunken Gardens
-* [A museum weekend](https://seaandcityrentals.com/blog/st-pete-museum-weekend-guide) at the Dalí and the city's glass-art museums
-* A ride on the Pinellas Trail. Here's [our guide](https://seaandcityrentals.com/blog/pinellas-trail-biking-guide)
+* [Things to do in St. Pete in winter](https://www.seaandcityrentals.com/blog/st-pete-winter-things-to-do), from the Saturday Morning Market to Sunken Gardens
+* [A museum weekend](https://www.seaandcityrentals.com/blog/st-pete-museum-weekend-guide) at the Dalí and the city's glass-art museums
+* A ride on the Pinellas Trail. Here's [our guide](https://www.seaandcityrentals.com/blog/pinellas-trail-biking-guide)
 
 ## Where to Stay
 
 Two of our St. Pete homes are especially good for working remotely:
 
-* The [Sun-Soaked 2BR condo](https://seaandcityrentals.com/listings/stpete-sunsoaked) is made for a remote-work refresh, with fast Wi-Fi, an updated kitchen, a washer and dryer and two king bedrooms, so two people can each take calls from a separate room. It's steps from Central Avenue and Crescent Lake.
-* The [Modern Retreat](https://seaandcityrentals.com/listings/stpete-modern) is a calm one-bedroom for working creatives, with a chef's kitchen, a private balcony with garden views, fast Wi-Fi and free parking, minutes from the waterfront.
+* The [Sun-Soaked 2BR condo](https://www.seaandcityrentals.com/listings/stpete-sunsoaked) is made for a remote-work refresh, with fast Wi-Fi, an updated kitchen, a washer and dryer and two king bedrooms, so two people can each take calls from a separate room. It's steps from Central Avenue and Crescent Lake.
+* The [Modern Retreat](https://www.seaandcityrentals.com/listings/stpete-modern) is a calm one-bedroom for working creatives, with a chef's kitchen, a private balcony with garden views, fast Wi-Fi and free parking, minutes from the waterfront.
 
-Planning to stay a while? [Book direct](https://seaandcityrentals.com/properties), skip the booking-site fees and message us with any questions about your dates.
+Planning to stay a while? [Book direct](https://www.seaandcityrentals.com/properties), skip the booking-site fees and message us with any questions about your dates.

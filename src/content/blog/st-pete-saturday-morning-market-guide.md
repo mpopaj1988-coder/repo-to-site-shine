@@ -42,9 +42,9 @@ The market is right by the waterfront, so it's easy to turn it into a full Satur
 * **Before:** Coffee at Intermezzo Coffee & Cocktails on Central Avenue.
 * **After:** Walk the waterfront parks to the St. Pete Pier, which has a splash pad, a playground and great views back at the city.
 * **Brunch:** If the market didn't fill you up, Birch & Vine on Beach Drive serves weekend brunch with bottomless mimosas.
-* **Afternoon:** The Dalí Museum is a short walk south along the waterfront. Its special exhibition, "Dalí: Disruption + Devotion," is on view through April 18, 2027. Here's [our guide to a museum weekend](https://seaandcityrentals.com/blog/st-pete-museum-weekend-guide) in St. Pete.
+* **Afternoon:** The Dalí Museum is a short walk south along the waterfront. Its special exhibition, "Dalí: Disruption + Devotion," is on view through April 18, 2027. Here's [our guide to a museum weekend](https://www.seaandcityrentals.com/blog/st-pete-museum-weekend-guide) in St. Pete.
 
-For more ideas, see our list of [things to do in St. Pete in winter](https://seaandcityrentals.com/blog/st-pete-winter-things-to-do).
+For more ideas, see our list of [things to do in St. Pete in winter](https://www.seaandcityrentals.com/blog/st-pete-winter-things-to-do).
 
 ## Cooking at Home
 
@@ -54,9 +54,9 @@ If you're staying in a home with a kitchen, the market is the best place to shop
 
 Our St. Pete homes all have kitchens and are close to downtown:
 
-* The [Sun-Soaked 2BR condo](https://seaandcityrentals.com/listings/stpete-sunsoaked) has an updated kitchen and sleeps six. You can walk to downtown St. Pete.
-* The [private hot tub bungalow](https://seaandcityrentals.com/listings/stpete-hottub) sleeps four, has a patio with a BBQ for grilling your market finds, and is a walk from downtown.
-* The [Modern Retreat](https://seaandcityrentals.com/listings/stpete-modern) has a chef's kitchen and sleeps two.
-* The [Art & Character bungalow](https://seaandcityrentals.com/listings/stpete-patio) sleeps six and is a walk from Central Avenue.
+* The [Sun-Soaked 2BR condo](https://www.seaandcityrentals.com/listings/stpete-sunsoaked) has an updated kitchen and sleeps six. You can walk to downtown St. Pete.
+* The [private hot tub bungalow](https://www.seaandcityrentals.com/listings/stpete-hottub) sleeps four, has a patio with a BBQ for grilling your market finds, and is a walk from downtown.
+* The [Modern Retreat](https://www.seaandcityrentals.com/listings/stpete-modern) has a chef's kitchen and sleeps two.
+* The [Art & Character bungalow](https://www.seaandcityrentals.com/listings/stpete-patio) sleeps four and is a walk from Central Avenue.
 
-[Book direct](https://seaandcityrentals.com/properties) to skip the booking-site fees.
+[Book direct](https://www.seaandcityrentals.com/properties) to skip the booking-site fees.

@@ -103,6 +103,7 @@ supabase/
 |---|---|
 | `/` | Homepage — hero slider, property grid, reviews, about, blog preview |
 | `/properties` | Full property listing with category filters |
+| `/indian-rocks-beach-vacation-rentals` | Town landing page for the two IRB homes (search traffic) |
 | `/listings/$slug` | Property detail page (pricing, availability, reviews, gallery) |
 | `/blog` | Blog index |
 | `/blog/$slug` | Individual blog post |

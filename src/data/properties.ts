@@ -46,6 +46,10 @@ export type Property = {
   alt: string;
   location: string;
   title: string;
+  /** Browser tab and Google result title for the listing page. Keep under 60 characters. */
+  seoTitle: string;
+  /** Main heading (h1) on the listing page. `title` stays the name on cards, emails and bookings. */
+  heading: string;
   description: string;
   bedrooms: number;
   bathrooms: number;
@@ -74,6 +78,8 @@ const data: Omit<Property, "image" | "images" | "imageAlts">[] = [
     alt: "Largo Florida designer pool home with gazebo, fire pit and covered patio near Indian Rocks Beach",
     location: "Largo, FL",
     title: "Luxury 3BR 3BA | Heated Pool | Sleeps 11",
+    seoTitle: "Largo FL Vacation Rental With Pool | 3BR, Sleeps 11",
+    heading: "Largo Vacation Rental With Heated Pool",
     description: "Largo pool home 5 minutes from Indian Rocks Beach — heated pool, lit gazebo, fire pit and 3 spa baths. Sleeps 11. Book direct.",
     bedrooms: 3, bathrooms: 3, sleeps: 11,
     feature: "Heated Pool",
@@ -99,7 +105,9 @@ const data: Omit<Property, "image" | "images" | "imageAlts">[] = [
     alt: "Indian Rocks Beach Florida 2-bedroom coastal vacation home with private hot tub",
     location: "Indian Rocks Beach, FL",
     title: "Walk to Beach | Hot Tub | 2BR Coastal House",
-    description: "Walk to Indian Rocks Beach in seconds — 2BR coastal home with private hot tub, sunny deck and beach gear included. Sleeps 6.",
+    seoTitle: "Indian Rocks Beach House Rental | Hot Tub, Walk to Beach",
+    heading: "Indian Rocks Beach House Rental, Steps From the Sand",
+    description: "About a 5-minute walk to Indian Rocks Beach — 2BR coastal home with private hot tub, sunny deck and beach gear included. Sleeps 6.",
     bedrooms: 2, bathrooms: 2, sleeps: 6,
     feature: "Hot Tub",
     rating: 4.96, reviews: 90,
@@ -107,7 +115,7 @@ const data: Omit<Property, "image" | "images" | "imageAlts">[] = [
     href: "https://seaandcityrentals.hospitable.rentals/",
     directBookingUrl: "https://seaandcityrentals.hospitable.rentals/listings/d6509a01-5557-50cd-b5bd-2e9db649f1c3",
     tagline: "Beach house bliss — steps from the Gulf.",
-    longDescription: "The Indian Rocks Beach hideaway you picture when you daydream about Florida — a 2-bedroom coastal cottage where you can leave your shoes at the door and walk to the white sand in under a minute. A private hot tub bubbles under string lights on a sunny deck stocked with rocking chairs, a gas grill and palm-shaded views. Two bedrooms — each with two beds — plus a queen sofa bed comfortably sleep six, while marble counters, designer baths and premium linens elevate every quiet morning. Walkable dining and ice cream are at your door; sunset over the Gulf is your nightly tradition.",
+    longDescription: "The Indian Rocks Beach hideaway you picture when you daydream about Florida — a 2-bedroom coastal cottage where you can leave your shoes at the door and walk to the white sand in about five minutes. A private hot tub bubbles under string lights on a sunny deck stocked with rocking chairs, a gas grill and palm-shaded views. Two bedrooms — each with two beds — plus a queen sofa bed comfortably sleep six, while marble counters, designer baths and premium linens elevate every quiet morning. Walkable dining and ice cream are at your door; sunset over the Gulf is your nightly tradition.",
     amenities: ["Private hot tub","Sunny deck + grill","Steps to the beach","Beach essentials provided","Marble kitchen","Two designer baths","Premium linens","Fast Wi-Fi","Washer & dryer","Central A/C"],
     highlights: [
       { icon: "🛁", title: "Private hot tub", body: "Soak under string lights every night." },
@@ -124,6 +132,8 @@ const data: Omit<Property, "image" | "images" | "imageAlts">[] = [
     alt: "Clearwater Florida 4-bedroom family pool home with fenced yard and fire pit",
     location: "Clearwater, FL",
     title: "Family Pool Getaway | 9 Min to Clearwater Beach",
+    seoTitle: "Clearwater Vacation Rental With Heated Pool | Sleeps 14",
+    heading: "Clearwater Vacation Rental With Heated Pool",
     description: "4BR Clearwater pool home, 9 minutes to the beach — heated pool, fire pit, fenced yard and bunk room. Sleeps 14. 283+ five-star stays.",
     bedrooms: 4, bathrooms: 2, sleeps: 14,
     feature: "Heated Pool",
@@ -150,6 +160,8 @@ const data: Omit<Property, "image" | "images" | "imageAlts">[] = [
     alt: "Indian Rocks Beach Florida vacation rental with deck at sunset, hot tub and Gulf views",
     location: "Indian Rocks Beach, FL",
     title: "Walk to Beach | Hot Tub | 2BR · Sleeps 6",
+    seoTitle: "Indian Rocks Beach Rental | Hot Tub, Sunset Deck, Sleeps 6",
+    heading: "Indian Rocks Beach Vacation Rental With Private Hot Tub",
     description: "Steps from Indian Rocks Beach — 2BR Gulf-side home with private hot tub, sunset deck and Insta-ready interiors. Sleeps 6.",
     bedrooms: 2, bathrooms: 2, sleeps: 6,
     feature: "Hot Tub",
@@ -175,6 +187,8 @@ const data: Omit<Property, "image" | "images" | "imageAlts">[] = [
     alt: "St Petersburg Florida sun-soaked designer 2-bedroom condo near downtown",
     location: "St. Petersburg, FL",
     title: "Sun-Soaked | 2BR · 1BA · Sleeps 6",
+    seoTitle: "St. Pete Vacation Rental Near Downtown | 2BR, Sleeps 6",
+    heading: "St. Pete Vacation Rental Near Downtown",
     description: "Walk to downtown St. Pete — light-filled 2BR designer condo with two king beds, sleeps 6. Steps to Central Ave restaurants and Crescent Lake.",
     bedrooms: 2, bathrooms: 1, sleeps: 6,
     feature: "Sofa Bed Incl.",
@@ -200,6 +214,8 @@ const data: Omit<Property, "image" | "images" | "imageAlts">[] = [
     alt: "St Petersburg Florida modern 1-bedroom designer retreat with private balcony",
     location: "St. Petersburg, FL",
     title: "Modern Retreat | 1BR · Balcony · Sleeps 2",
+    seoTitle: "St. Pete Vacation Rental for Couples | 1BR With Balcony",
+    heading: "St. Pete Vacation Rental for Couples",
     description: "Editorial 1BR St. Pete retreat with king bed, private balcony and chef kitchen — minutes to the waterfront. Adults-only escape for 2.",
     bedrooms: 1, bathrooms: 1, sleeps: 2,
     feature: "Private Balcony",
@@ -225,6 +241,8 @@ const data: Omit<Property, "image" | "images" | "imageAlts">[] = [
     alt: "St Petersburg Florida vacation rental with private outdoor hot tub and bamboo garden",
     location: "St. Petersburg, FL",
     title: "Private Hot Tub | 1BR · Sleeps 4",
+    seoTitle: "St. Pete Vacation Rental With Private Hot Tub | Sleeps 4",
+    heading: "St. Pete Vacation Rental With Private Hot Tub",
     description: "St. Pete bungalow with private outdoor hot tub, bamboo garden and BBQ — sleeps 4, walk to downtown. King bed plus sofa bed.",
     bedrooms: 1, bathrooms: 1, sleeps: 4,
     feature: "Hot Tub + Sofa Bed",
@@ -244,21 +262,23 @@ const data: Omit<Property, "image" | "images" | "imageAlts">[] = [
   {
     slug: "stpete-patio",
     cleaningFee: 95,
-    hospitableId: "865c1555-746e-4496-8b2c-20f45659d020",
-    airbnbUrl: "https://www.airbnb.com/rooms/1533433121539399451",
+    hospitableId: "c6c8d71d-d4f8-4940-a45d-cadb1a446802",
+    airbnbUrl: "https://www.airbnb.com/rooms/820493265915647824",
     lat: 27.7867277, lng: -82.6393307,
     alt: "St Petersburg Florida 1-bedroom rental with bold art, game room and open plan living",
     location: "St. Petersburg, FL",
-    title: "Art & Character | 1BR · 3 Beds · Sleeps 6",
-    description: "Bold St. Pete 1BR with statement art, dartboard game room and 3 beds — sleeps 6. Walk to downtown nightlife and Central Ave.",
-    bedrooms: 1, bathrooms: 1, sleeps: 6,
+    title: "Art & Character | 1BR · 3 Beds · Sleeps 4",
+    seoTitle: "St. Pete Vacation Rental | Game Room, Sleeps 4",
+    heading: "St. Pete Vacation Rental With Game Room",
+    description: "Bold St. Pete 1BR with statement art, dartboard game room and 3 beds — sleeps 4. Walk to downtown nightlife and Central Ave.",
+    bedrooms: 1, bathrooms: 1, sleeps: 4,
     feature: "Game Room · 3 Beds",
     rating: 4.8, reviews: 15,
     categories: ["City"],
     href: "https://seaandcityrentals.hospitable.rentals/",
-    directBookingUrl: "https://seaandcityrentals.hospitable.rentals/listings/d60f44e9-181c-5c24-b9ca-ebf65a8d776e",
+    directBookingUrl: "https://seaandcityrentals.hospitable.rentals/listings/28baf51d-16c7-5d8a-a1d0-ff22c06ba8a6",
     tagline: "Bold art, game room, downtown charm.",
-    longDescription: "A character-packed St. Pete bungalow that turns a 1-bedroom footprint into a six-guest playground — built for friend groups, bachelorettes and creative weekends downtown. Oversized abstract paintings climb the walls of an open-plan living room that flows into a custom dartboard game room and an updated kitchen ready for late dinners and morning mimosas. A king bed, queen sofa bed and futon comfortably sleep six, with smart TVs, fast Wi-Fi and crisp linens throughout. Walk to St. Pete's nightlife, Central Avenue restaurants and craft cocktail bars in minutes — Uber to the Pier or the Gulf in under twenty.",
+    longDescription: "A character-packed St. Pete bungalow that turns a 1-bedroom footprint into a four-guest playground — built for friend groups, bachelorettes and creative weekends downtown. Oversized abstract paintings climb the walls of an open-plan living room that flows into a custom dartboard game room and an updated kitchen ready for late dinners and morning mimosas. A king bed, queen sofa bed and futon comfortably sleep four, with smart TVs, fast Wi-Fi and crisp linens throughout. Walk to St. Pete's nightlife, Central Avenue restaurants and craft cocktail bars in minutes — Uber to the Pier or the Gulf in under twenty.",
     amenities: ["Game room with dartboard","Statement art throughout","Open plan living","King + sofa bed + futon","Updated kitchen","Walk to downtown","Smart TV","Fast Wi-Fi","Washer & dryer","Central A/C"],
     highlights: [
       { icon: "🎨", title: "Statement art", body: "Oversized abstract paintings throughout." },

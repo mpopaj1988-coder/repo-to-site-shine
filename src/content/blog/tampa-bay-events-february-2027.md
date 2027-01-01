@@ -13,7 +13,7 @@ The Florida State Fair takes over the Florida State Fairgrounds in Tampa for 12 
 
 ## Valentine's and Presidents' Day Weekend (February 13–15)
 
-Valentine's Day falls on a Sunday this year, and Monday is Presidents' Day, so it's a three-day weekend for many couples. Book dinner reservations early. Our [Valentine's weekend guide to St. Pete](https://seaandcityrentals.com/blog/valentines-weekend-st-pete-couples-guide) has a full plan.
+Valentine's Day falls on a Sunday this year, and Monday is Presidents' Day, so it's a three-day weekend for many couples. Book dinner reservations early. Our [Valentine's weekend guide to St. Pete](https://www.seaandcityrentals.com/blog/valentines-weekend-st-pete-couples-guide) has a full plan.
 
 ## Sant'Yago Illuminated Knight Parade
 
@@ -35,7 +35,7 @@ All 30 Major League teams are scheduled to open spring training on February 19. 
 
 ## All Month Long
 
-* **Manatee season:** Manatees gather in warm water all winter. Here's [where to see them](https://seaandcityrentals.com/blog/where-to-see-manatees-tampa-bay-winter).
+* **Manatee season:** Manatees gather in warm water all winter. Here's [where to see them](https://www.seaandcityrentals.com/blog/where-to-see-manatees-tampa-bay-winter).
 * **The Dalí's special exhibition:** "Dalí: Disruption + Devotion" is on view through April 18, 2027, included with general admission.
 * **Saturday Morning Market:** Every Saturday from 9 a.m. to 2 p.m. in downtown St. Pete.
 * **Sunsets at Pier 60:** Clearwater Beach's free nightly sunset celebration with street performers and artisans, weather permitting.
@@ -46,12 +46,12 @@ Early March is busy, so book now if you're coming:
 
 * **Firestone Grand Prix of St. Petersburg (March 5–7):** IndyCar's season opener on downtown St. Pete's waterfront streets. Track construction usually starts a few weeks before race weekend, so expect some downtown street closures and detours during February.
 * **Florida Strawberry Festival (March 4–14):** In Plant City, east of Tampa.
-* **Spring break:** Start with [our planning guide](https://seaandcityrentals.com/blog/spring-break-clearwater-indian-rocks-beach-guide) for Clearwater and Indian Rocks Beach.
+* **Spring break:** Start with [our planning guide](https://www.seaandcityrentals.com/blog/spring-break-clearwater-indian-rocks-beach-guide) for Clearwater and Indian Rocks Beach.
 
 ## Where to Stay
 
-* **For couples:** In St. Pete, the [Modern Retreat](https://seaandcityrentals.com/listings/stpete-modern) is a one-bedroom for two with a private balcony, and the [private hot tub bungalow](https://seaandcityrentals.com/listings/stpete-hottub) has its own outdoor hot tub.
-* **For spring training:** The [Clearwater pool home](https://seaandcityrentals.com/listings/clearwater) sleeps 14 and is a short drive from BayCare Ballpark, and the [Largo pool home](https://seaandcityrentals.com/listings/largo) sleeps 11 with a heated pool.
-* **For the beach:** Our homes at Indian Rocks Beach, [IRB A](https://seaandcityrentals.com/listings/irb-a) and [IRB B](https://seaandcityrentals.com/listings/irb-b), are steps from the Gulf.
+* **For couples:** In St. Pete, the [Modern Retreat](https://www.seaandcityrentals.com/listings/stpete-modern) is a one-bedroom for two with a private balcony, and the [private hot tub bungalow](https://www.seaandcityrentals.com/listings/stpete-hottub) has its own outdoor hot tub.
+* **For spring training:** The [Clearwater pool home](https://www.seaandcityrentals.com/listings/clearwater) sleeps 14 and is a short drive from BayCare Ballpark, and the [Largo pool home](https://www.seaandcityrentals.com/listings/largo) sleeps 11 with a heated pool.
+* **For the beach:** Our homes at Indian Rocks Beach, [IRB A](https://www.seaandcityrentals.com/listings/irb-a) and [IRB B](https://www.seaandcityrentals.com/listings/irb-b), are steps from the Gulf.
 
-[Book direct](https://seaandcityrentals.com/properties) and skip the booking-site fees.
+[Book direct](https://www.seaandcityrentals.com/properties) and skip the booking-site fees.

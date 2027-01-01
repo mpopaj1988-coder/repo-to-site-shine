@@ -18,11 +18,11 @@ If you want to see Pinellas County at your own pace, get on a bike. The Fred Mar
 
 ### Downtown Dunedin
 
-The most popular stop on the trail. It runs right through downtown Dunedin, which is lined with restaurants, breweries, coffee shops and boutiques. Park, ride a few miles in either direction, and come back for lunch. See our [Dunedin guide](https://seaandcityrentals.com/blog/week22-dunedin-guide) for where to eat.
+The most popular stop on the trail. It runs right through downtown Dunedin, which is lined with restaurants, breweries, coffee shops and boutiques. Park, ride a few miles in either direction, and come back for lunch. See our [Dunedin guide](https://www.seaandcityrentals.com/blog/week22-dunedin-guide) for where to eat.
 
 ### North to Tarpon Springs
 
-The northern end of the trail takes you through Palm Harbor's old downtown and into Tarpon Springs, a town with deep Greek roots. Lock up the bikes and explore the sponge docks and the Greek bakeries and restaurants. Our [Tarpon Springs guide](https://seaandcityrentals.com/blog/week26-tarpon-springs) has the details. In winter, you might also spot manatees in Spring Bayou on a cold morning.
+The northern end of the trail takes you through Palm Harbor's old downtown and into Tarpon Springs, a town with deep Greek roots. Lock up the bikes and explore the sponge docks and the Greek bakeries and restaurants. Our [Tarpon Springs guide](https://www.seaandcityrentals.com/blog/week26-tarpon-springs) has the details. In winter, you might also spot manatees in Spring Bayou on a cold morning.
 
 ### Downtown St. Pete
 
@@ -43,8 +43,8 @@ Several local bike shops and tour companies rent regular bikes and e-bikes, and 
 
 ## Where to Stay Near the Trail
 
-* The [Largo pool home](https://seaandcityrentals.com/listings/largo) puts you in Largo, one of the towns along the trail, and it's five minutes from Indian Rocks Beach. It sleeps 11, and the heated pool is a great place to recover after a ride.
-* The [Sun-Soaked 2BR condo](https://seaandcityrentals.com/listings/stpete-sunsoaked) in St. Pete sleeps six and is a walk from downtown, where the trail begins. It's also steps from Crescent Lake, whose path is great for an easy jog or walk.
-* The [Clearwater pool home](https://seaandcityrentals.com/listings/clearwater) sleeps 14, which makes it a good base for a big group of riders. The trail runs through Clearwater, too.
+* The [Largo pool home](https://www.seaandcityrentals.com/listings/largo) puts you in Largo, one of the towns along the trail, and it's five minutes from Indian Rocks Beach. It sleeps 11, and the heated pool is a great place to recover after a ride.
+* The [Sun-Soaked 2BR condo](https://www.seaandcityrentals.com/listings/stpete-sunsoaked) in St. Pete sleeps six and is a walk from downtown, where the trail begins. It's also steps from Crescent Lake, whose path is great for an easy jog or walk.
+* The [Clearwater pool home](https://www.seaandcityrentals.com/listings/clearwater) sleeps 14, which makes it a good base for a big group of riders. The trail runs through Clearwater, too.
 
-[Book direct](https://seaandcityrentals.com/properties) to skip the booking-site fees.
+[Book direct](https://www.seaandcityrentals.com/properties) to skip the booking-site fees.

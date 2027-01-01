@@ -16,7 +16,7 @@ St. Pete Beach is a barrier island on Florida's Gulf Coast, sitting just west of
 
 ### Morning: Get Your Bearings
 
-Fly in, grab your rental car at TPA, and head over the Gandy or Howard Frankland Bridge. Stop at Publix on Gulf Blvd to stock up on snacks and breakfast basics — you'll thank yourself when you're not scrambling for coffee at 7am. Check into your [vacation rental](https://seaandcityrentals.com) and walk the beach first before you plant yourself on it. If your group is large, the [Clearwater pool home](https://seaandcityrentals.com/listings/clearwater) — 4 bedrooms with a heated pool and fenced yard that sleeps 14 — is one of the best large-group options in the whole region.
+Fly in, grab your rental car at TPA, and head over the Gandy or Howard Frankland Bridge. Stop at Publix on Gulf Blvd to stock up on snacks and breakfast basics — you'll thank yourself when you're not scrambling for coffee at 7am. Check into your [vacation rental](https://www.seaandcityrentals.com) and walk the beach first before you plant yourself on it. If your group is large, the [Clearwater pool home](https://www.seaandcityrentals.com/listings/clearwater) — 4 bedrooms with a heated pool and fenced yard that sleeps 14 — is one of the best large-group options in the whole region.
 
 ### Afternoon: Beach Time (Done Right)
 
@@ -28,13 +28,13 @@ Fly in, grab your rental car at TPA, and head over the Gandy or Howard Frankland
 
 The Gulf Coast sunset is the real headline act of any trip here. Grab a drink from a beachfront bar around 7:30–8pm and just be present for it. For dinner, walk Corey Avenue and pick what looks good. For craft beer, Mastry's Brewing Co. on Blind Pass Road, at the north end of the island, is a local favorite.
 
-Already thinking about where to stay? [Browse Sea & City Rentals properties](https://seaandcityrentals.com/properties) across downtown St. Pete, Clearwater, Largo and Indian Rocks Beach — book direct and skip the Airbnb fees entirely. For a quieter base just 20 minutes up the coast, the [walk-to-beach rental at Indian Rocks Beach](https://seaandcityrentals.com/listings/irb-a) with a hot tub is a great option for smaller groups.
+Already thinking about where to stay? [Browse Sea & City Rentals properties](https://www.seaandcityrentals.com/properties) across downtown St. Pete, Clearwater, Largo and Indian Rocks Beach — book direct and skip the Airbnb fees entirely. For a quieter base just 20 minutes up the coast, the [walk-to-beach rental at Indian Rocks Beach](https://www.seaandcityrentals.com/listings/irb-a) with a hot tub is a great option for smaller groups.
 
 ## Day 2: Downtown St. Pete + Waterfront
 
 Downtown St. Petersburg is one of the best mid-size city downtowns in the entire South — walkable, with a thriving arts and restaurant scene right on Tampa Bay. Plan to spend most of Day 2 here.
 
-Would you rather wake up downtown? Our [Sun-Soaked 2BR condo](https://seaandcityrentals.com/listings/stpete-sunsoaked) sleeps six and is steps from Central Ave and Crescent Lake, and the [private hot tub bungalow](https://seaandcityrentals.com/listings/stpete-hottub) sleeps four, three blocks from Central Avenue. Both are about a 20-minute drive from St. Pete Beach.
+Would you rather wake up downtown? Our [Sun-Soaked 2BR condo](https://www.seaandcityrentals.com/listings/stpete-sunsoaked) sleeps six and is steps from Central Ave and Crescent Lake, and the [private hot tub bungalow](https://www.seaandcityrentals.com/listings/stpete-hottub) sleeps four, three blocks from Central Avenue. Both are about a 20-minute drive from St. Pete Beach.
 
 ### Morning: Coffee & the Warehouse Arts District
 

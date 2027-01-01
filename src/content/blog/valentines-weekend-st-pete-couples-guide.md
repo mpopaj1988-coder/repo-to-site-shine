@@ -36,7 +36,7 @@ If you have Presidents' Day off, take it slow. Catch a glassblowing demonstratio
 
 Two of our St. Pete homes are made for couples:
 
-* The [Modern Retreat](https://seaandcityrentals.com/listings/stpete-modern) is designed for two: a king bed, a spa-style bath, a chef's kitchen and a private balcony with garden views, minutes from the St. Pete Pier and Central Avenue dining. It's an adults-only home, made for anniversaries and babymoons.
-* The [private hot tub bungalow](https://seaandcityrentals.com/listings/stpete-hottub) has a king bed and its own outdoor hot tub in a bamboo garden, three blocks from Central Avenue. A soak under the stars is hard to beat on a cool February night.
+* The [Modern Retreat](https://www.seaandcityrentals.com/listings/stpete-modern) is designed for two: a king bed, a spa-style bath, a chef's kitchen and a private balcony with garden views, minutes from the St. Pete Pier and Central Avenue dining. It's made for anniversaries and babymoons.
+* The [private hot tub bungalow](https://www.seaandcityrentals.com/listings/stpete-hottub) has a king bed and its own outdoor hot tub in a bamboo garden, three blocks from Central Avenue. A soak under the stars is hard to beat on a cool February night.
 
-Valentine's and Presidents' Day weekend books up early, so reserve your stay as soon as your dates are set. [Book direct](https://seaandcityrentals.com/properties) and skip the booking-site fees.
+Valentine's and Presidents' Day weekend books up early, so reserve your stay as soon as your dates are set. [Book direct](https://www.seaandcityrentals.com/properties) and skip the booking-site fees.

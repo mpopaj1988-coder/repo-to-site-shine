@@ -22,13 +22,13 @@ Unlike some of Florida's larger beach destinations, Indian Rocks Beach maintains
 
 Indian Rocks Beach is particularly popular with families. Parents appreciate the safe beach environment, walkable areas, local restaurants, and nearby attractions. Children enjoy the beach, Splash Harbour Water Park, dolphin tours, and outdoor activities.
 
-Our [Indian Rocks Beach vacation rental with a private hot tub](https://seaandcityrentals.com/listings/irb-a) is steps from the sand and includes all beach gear — exactly the kind of home base that makes a family beach trip effortless. The [2-bedroom IRB coastal home](https://seaandcityrentals.com/listings/irb-b) offers the same walk-to-beach convenience and is equally popular with returning families.
+Our [Indian Rocks Beach vacation rental with a private hot tub](https://www.seaandcityrentals.com/listings/irb-a) is steps from the sand and includes all beach gear — exactly the kind of home base that makes a family beach trip effortless. The [2-bedroom IRB coastal home](https://www.seaandcityrentals.com/listings/irb-b) offers the same walk-to-beach convenience and is equally popular with returning families.
 
 ## Close to Everything
 
 One of Indian Rocks Beach's biggest advantages is its location. Visitors can easily explore Clearwater Beach, Largo, downtown St. Petersburg, and Tampa attractions while staying in a quieter setting.
 
-For larger families or groups who want even more room, the [Largo pool home that sleeps 11](https://seaandcityrentals.com/listings/largo) is five minutes from IRB and gives everyone their own space.
+For larger families or groups who want even more room, the [Largo pool home that sleeps 11](https://www.seaandcityrentals.com/listings/largo) is five minutes from IRB and gives everyone their own space.
 
 ## Great Restaurants
 
@@ -42,6 +42,6 @@ Indian Rocks Beach is ideal for vacation rentals because guests can enjoy full k
 
 If you're looking for a relaxing beach vacation with easy access to Clearwater attractions, Indian Rocks Beach is absolutely worth visiting. Many travelers who discover it end up returning year after year.
 
-[Browse Sea & City Rentals properties](https://seaandcityrentals.com/properties) for accommodations near the beach that make it easy to experience everything Indian Rocks Beach has to offer.
+See our [Indian Rocks Beach vacation rentals](https://www.seaandcityrentals.com/indian-rocks-beach-vacation-rentals), about a 5-minute walk from the sand, that make it easy to experience everything Indian Rocks Beach has to offer.
 
-[Sea & City Rentals](https://seaandcityrentals.com) — book direct and save.
+[Sea & City Rentals](https://www.seaandcityrentals.com) — book direct and save.

@@ -18,7 +18,7 @@ The best vacation rentals and family-friendly properties often book months in ad
 
 Many travelers focus exclusively on Clearwater Beach and overlook nearby areas like Indian Rocks Beach, Largo, and St. Petersburg. These communities often offer more space, lower prices, and easier parking.
 
-Our [Indian Rocks Beach beach house with a hot tub](https://seaandcityrentals.com/listings/irb-a) and [2-bedroom IRB coastal home](https://seaandcityrentals.com/listings/irb-b) are both walk-to-beach and 15 minutes from everything Clearwater has to offer — at a fraction of the beachfront price. For large groups, the [Clearwater pool home that sleeps 14](https://seaandcityrentals.com/listings/clearwater) is just 9 minutes from Clearwater Beach.
+Our [Indian Rocks Beach beach house with a hot tub](https://www.seaandcityrentals.com/listings/irb-a) and [2-bedroom IRB coastal home](https://www.seaandcityrentals.com/listings/irb-b) are both walk-to-beach and 15 minutes from everything Clearwater has to offer — at a fraction of the beachfront price. For large groups, the [Clearwater pool home that sleeps 14](https://www.seaandcityrentals.com/listings/clearwater) is just 9 minutes from Clearwater Beach.
 
 ## Mistake #3: Underestimating Parking Costs
 
@@ -36,6 +36,6 @@ Florida weather makes pools one of the most valuable amenities. Many guests tell
 
 A little planning can dramatically improve your Clearwater Beach vacation. By considering nearby areas and choosing accommodations that fit your family's needs, you can avoid common frustrations and focus on enjoying your trip.
 
-[Browse all Sea & City Rentals properties](https://seaandcityrentals.com/properties) for family-friendly vacation homes throughout Clearwater, Indian Rocks Beach, Largo, and St. Petersburg.
+[Browse all Sea & City Rentals properties](https://www.seaandcityrentals.com/properties) for family-friendly vacation homes throughout Clearwater, Indian Rocks Beach, Largo, and St. Petersburg.
 
-[Sea & City Rentals](https://seaandcityrentals.com) — book direct and save.
+[Sea & City Rentals](https://www.seaandcityrentals.com) — book direct and save.

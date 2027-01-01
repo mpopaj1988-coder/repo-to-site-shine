@@ -38,15 +38,15 @@ The track is built on city streets, so race weekend changes how downtown works:
 
 ## Beyond the Track
 
-Race weekend is a great excuse to explore downtown St. Pete. Book dinner reservations early, because restaurants are packed all weekend. Our guide to [where to eat in St. Pete](https://seaandcityrentals.com/blog/week6-where-to-eat-st-pete) has local favorites by neighborhood. Out on the St. Pete Pier, you can watch the bay from Teak or the open-air Pier Teaki tiki bar above it.
+Race weekend is a great excuse to explore downtown St. Pete. Book dinner reservations early, because restaurants are packed all weekend. Our guide to [where to eat in St. Pete](https://www.seaandcityrentals.com/blog/week6-where-to-eat-st-pete) has local favorites by neighborhood. Out on the St. Pete Pier, you can watch the bay from Teak or the open-air Pier Teaki tiki bar above it.
 
 ## Where to Stay
 
 Hotels near the track sell out early for race weekend, and our four St. Pete homes are close to downtown:
 
-* The [Sun-Soaked 2BR condo](https://seaandcityrentals.com/listings/stpete-sunsoaked) sleeps six with two king beds and a sofa bed. You can walk to downtown, and the St. Pete Pier is about a five-minute Uber away.
-* The [Art & Character bungalow](https://seaandcityrentals.com/listings/stpete-patio) sleeps six and has a dartboard game room for the nights after the race. It's a walk from downtown's bars and restaurants.
-* The [private hot tub bungalow](https://seaandcityrentals.com/listings/stpete-hottub) sleeps four, three blocks from Central Avenue, with a hot tub for after a long day on your feet.
-* The [Modern Retreat](https://seaandcityrentals.com/listings/stpete-modern) is a one-bedroom for two, minutes from the St. Pete Pier, with free parking.
+* The [Sun-Soaked 2BR condo](https://www.seaandcityrentals.com/listings/stpete-sunsoaked) sleeps six with two king beds and a sofa bed. You can walk to downtown, and the St. Pete Pier is about a five-minute Uber away.
+* The [Art & Character bungalow](https://www.seaandcityrentals.com/listings/stpete-patio) sleeps four and has a dartboard game room for the nights after the race. It's a walk from downtown's bars and restaurants.
+* The [private hot tub bungalow](https://www.seaandcityrentals.com/listings/stpete-hottub) sleeps four, three blocks from Central Avenue, with a hot tub for after a long day on your feet.
+* The [Modern Retreat](https://www.seaandcityrentals.com/listings/stpete-modern) is a one-bedroom for two, minutes from the St. Pete Pier, with free parking.
 
-Race weekend books up early, so reserve as soon as you know you're going. [Book direct](https://seaandcityrentals.com/properties) to skip the booking-site fees.
+Race weekend books up early, so reserve as soon as you know you're going. [Book direct](https://www.seaandcityrentals.com/properties) to skip the booking-site fees.

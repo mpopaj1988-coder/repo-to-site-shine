@@ -5,14 +5,18 @@ import { properties, type Property, SITE_URL } from "@/data/properties";
 import { track } from "@/lib/analytics";
 
 export const Route = createFileRoute("/explore")({
-  head: () => ({
+  head: ({ matches }) => ({
     meta: [
       { title: "Explore Tampa Bay — Neighborhood Guides | Sea & City Rentals" },
       { name: "description", content: "Local guides to Tampa, St. Petersburg and Clearwater Beach — where to eat, what to do and how to get around, written by your Sea & City Rentals hosts." },
       { property: "og:title", content: "Explore Tampa Bay — Sea & City Rentals" },
       { property: "og:description", content: "Neighborhood guides for Tampa, St. Pete and Clearwater Beach." },
     ],
-    links: [{ rel: "canonical", href: `${SITE_URL}/explore` }],
+    // This route also wraps every /explore/$slug guide, which sets its own canonical.
+    links:
+      matches[matches.length - 1]?.routeId === "/explore"
+        ? [{ rel: "canonical", href: `${SITE_URL}/explore` }]
+        : [],
   }),
   component: ExplorePage,
 });

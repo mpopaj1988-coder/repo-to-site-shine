@@ -19,7 +19,6 @@ Indian Rocks Beach offers a relaxed atmosphere, walkable neighborhoods, outdoor 
 Not all pet-friendly rentals are created equal. Look for:
 
 * Spacious outdoor areas
-* Easy beach access
 * Nearby parks
 * Durable flooring
 * Clear pet policies
@@ -51,6 +50,6 @@ Many pet owners prefer vacation rentals because they provide more space, fewer r
 
 Instead of navigating crowded hotel hallways and elevators, guests can enjoy a more relaxed experience that feels like home.
 
-If you're planning a Gulf Coast vacation with your furry family member, Indian Rocks Beach offers the perfect combination of beach access, relaxation, and pet-friendly accommodations.
+If you're planning a Gulf Coast vacation with your furry family member, Indian Rocks Beach offers a relaxed, walkable base with pet-friendly places to stay. Just note that pets aren't allowed on the beach itself, and the city's fine is $500. The nearest dog beaches are at Honeymoon Island and Fort De Soto.
 
-[Sea & City Rentals](https://seaandcityrentals.com) welcomes pets at select properties and provides comfortable accommodations near some of Florida's most beautiful beaches. For pet owners at Indian Rocks Beach, the [Indian Rocks Beach vacation rental](https://seaandcityrentals.com/listings/irb-a) offers walk-to-beach access during early morning and evening hours — the best times for dogs on Pinellas beaches. A second IRB option, the [Indian Rocks Beach coastal home](https://seaandcityrentals.com/listings/irb-b), also provides that beachside walkability. Groups traveling with larger dogs who need more outdoor space may prefer the [Clearwater pool home](https://seaandcityrentals.com/listings/clearwater), which has a large fenced yard.
+[Sea & City Rentals](https://www.seaandcityrentals.com) welcomes pets at select properties and provides comfortable accommodations near some of Florida's most beautiful beaches. For pet owners at Indian Rocks Beach, the [Indian Rocks Beach vacation rental](https://www.seaandcityrentals.com/listings/irb-a) is about a 5-minute walk from the beach. A second IRB option, the [Indian Rocks Beach coastal home](https://www.seaandcityrentals.com/listings/irb-b), is right next door. See both on our [Indian Rocks Beach vacation rentals](https://www.seaandcityrentals.com/indian-rocks-beach-vacation-rentals) page. Groups traveling with larger dogs who need more outdoor space may prefer the [Clearwater pool home](https://www.seaandcityrentals.com/listings/clearwater), which has a large fenced yard.

@@ -54,15 +54,15 @@ On Blind Pass Road at the north end of St. Pete Beach, in a converted auto repai
 
 A Pass-a-Grille favorite that reopened in February 2026. Stop in after a morning on the beach at the quiet south end of the island.
 
-Make reservations the Thursday before your weekend trip — popular spots book out quickly. And [ask your Sea & City Rentals host](https://seaandcityrentals.com) for their personal favorites — always the most useful food intel you'll get.
+Make reservations the Thursday before your weekend trip — popular spots book out quickly. And [ask your Sea & City Rentals host](https://www.seaandcityrentals.com) for their personal favorites — always the most useful food intel you'll get.
 
 ## Where to Stay to Eat Like a Local
 
 Want to walk to dinner? Our four St. Pete homes are close to Central Ave:
 
-* The [Sun-Soaked 2BR condo](https://seaandcityrentals.com/listings/stpete-sunsoaked) sleeps six with two king beds and is steps from Central Ave restaurants and Crescent Lake.
-* The [Art & Character bungalow](https://seaandcityrentals.com/listings/stpete-patio) sleeps six, has a dartboard game room, and is a walk from downtown nightlife.
-* The [private hot tub bungalow](https://seaandcityrentals.com/listings/stpete-hottub) sleeps four and is three blocks from Central Avenue.
-* The [Modern Retreat](https://seaandcityrentals.com/listings/stpete-modern) is a one-bedroom for two with a chef's kitchen and a private balcony.
+* The [Sun-Soaked 2BR condo](https://www.seaandcityrentals.com/listings/stpete-sunsoaked) sleeps six with two king beds and is steps from Central Ave restaurants and Crescent Lake.
+* The [Art & Character bungalow](https://www.seaandcityrentals.com/listings/stpete-patio) sleeps four, has a dartboard game room, and is a walk from downtown nightlife.
+* The [private hot tub bungalow](https://www.seaandcityrentals.com/listings/stpete-hottub) sleeps four and is three blocks from Central Avenue.
+* The [Modern Retreat](https://www.seaandcityrentals.com/listings/stpete-modern) is a one-bedroom for two with a chef's kitchen and a private balcony.
 
-Staying in the area with a big group? The [Clearwater pool home](https://seaandcityrentals.com/listings/clearwater) — 4 bedrooms, heated pool, sleeps 14 — is a natural base for groups who want the full Tampa Bay experience. For smaller groups who want to be right by the sand, the [walk-to-beach rental at Indian Rocks Beach](https://seaandcityrentals.com/listings/irb-a) is a drive down Gulf Boulevard from the St. Pete Beach spots on this list.
+Staying in the area with a big group? The [Clearwater pool home](https://www.seaandcityrentals.com/listings/clearwater) — 4 bedrooms, heated pool, sleeps 14 — is a natural base for groups who want the full Tampa Bay experience. For smaller groups who want to be right by the sand, the [walk-to-beach rental at Indian Rocks Beach](https://www.seaandcityrentals.com/listings/irb-a) is a drive down Gulf Boulevard from the St. Pete Beach spots on this list.

@@ -16,13 +16,13 @@ Clearwater Beach hosts one of the biggest Fourth of July celebrations on the Gul
 
 Downtown St. Petersburg puts on a fireworks show over Tampa Bay, typically launched from the waterfront near the St. Pete Pier. The views from the pier, from Vinoy Park, and from waterfront restaurants are excellent. This show attracts a slightly older, more local crowd.
 
-Staying downtown? Our [Modern Retreat](https://seaandcityrentals.com/listings/stpete-modern) is minutes from the St. Pete Pier, and the [Sun-Soaked 2BR condo](https://seaandcityrentals.com/listings/stpete-sunsoaked) is about a five-minute Uber away, so you can skip the hunt for parking.
+Staying downtown? Our [Modern Retreat](https://www.seaandcityrentals.com/listings/stpete-modern) is minutes from the St. Pete Pier, and the [Sun-Soaked 2BR condo](https://www.seaandcityrentals.com/listings/stpete-sunsoaked) is about a five-minute Uber away, so you can skip the hunt for parking.
 
 ### Safety Harbor / Philippe Park
 
 For a lower-key Fourth, Safety Harbor shoots fireworks over Old Tampa Bay — Philippe Park is a great viewing spot with room to spread out, and the community vibe is warm and festive without the crowds of the big beach events.
 
-The Fourth is exactly when a vacation rental beats a hotel. Full kitchen for the day, private outdoor space for the pre-fireworks gathering, and no checkout at 11am. [Browse properties at seaandcityrentals.com.](https://seaandcityrentals.com) For large groups celebrating together, the [4-bedroom Clearwater pool home](https://seaandcityrentals.com/listings/clearwater) sleeps 14 and has outdoor space built for exactly this kind of gathering. Groups staying on the beach side should look at the [beachside rental at Indian Rocks Beach](https://seaandcityrentals.com/listings/irb-b) — walk to the beach for the fireworks, then walk back.
+The Fourth is exactly when a vacation rental beats a hotel. Full kitchen for the day, private outdoor space for the pre-fireworks gathering, and no checkout at 11am. [Browse properties at seaandcityrentals.com.](https://www.seaandcityrentals.com) For large groups celebrating together, the [4-bedroom Clearwater pool home](https://www.seaandcityrentals.com/listings/clearwater) sleeps 14 and has outdoor space built for exactly this kind of gathering. Groups staying on the beach side should look at the [beachside rental at Indian Rocks Beach](https://www.seaandcityrentals.com/listings/irb-b) — walk to the beach for the fireworks, then walk back.
 
 ## On the Water
 

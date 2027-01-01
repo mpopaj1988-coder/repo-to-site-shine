@@ -6,11 +6,11 @@ author: "Sea & City Rentals"
 ---
 Let's be honest: leaving your dog behind when you go on vacation is the worst part of going on vacation. The good news? The Tampa Bay area is genuinely one of the best places in Florida to travel with your dog — and yes, that includes the beach.
 
-Traveling with a dog? [Sea & City Rentals has pet-friendly properties](https://seaandcityrentals.com) across Clearwater, Indian Rocks Beach, St. Pete, and more. Just let us know you're bringing a pup. For larger groups traveling with dogs, the [Clearwater pool home that sleeps 14](https://seaandcityrentals.com/listings/clearwater) has a large fenced yard.
+Traveling with a dog? [Sea & City Rentals has pet-friendly properties](https://www.seaandcityrentals.com) across Clearwater, Indian Rocks Beach, St. Pete, and more. Just let us know you're bringing a pup. For larger groups traveling with dogs, the [Clearwater pool home that sleeps 14](https://www.seaandcityrentals.com/listings/clearwater) has a large fenced yard.
 
-## Fred Howard Park Beach — Tarpon Springs
+## Honeymoon Island Dog Beach — Dunedin
 
-The gold standard for dog beaches in the area. Fred Howard Park has a designated dog beach where your pup can run off-leash, splash in the Gulf, and meet every other dog who had the good sense to come here. The water is calm and shallow, parking is easy, and the vibe is relaxed. Go early in summer — the lot fills fast on weekends.
+Honeymoon Island State Park sets aside a stretch of beach at its southern end for dogs. Keep your dog on a leash, bring water, and check the park's current rules before you drive out. It's the closest dog beach to Clearwater and Dunedin.
 
 ## Philippe Park — Safety Harbor
 
@@ -20,9 +20,11 @@ Not a beach exactly, but one of the best dog-friendly parks on Tampa Bay. Philip
 
 Fort De Soto has a dedicated off-leash dog beach at the northeast corner of the park — separate from the main swimming beaches and completely worth the detour. It's fenced, the water access is great, and dogs absolutely lose their minds with happiness here.
 
-## Indian Rocks Beach Access Points
+## Where Dogs Can't Go: Indian Rocks Beach and County Beaches
 
-Dogs on leashes are welcome on the beach in Indian Rocks Beach before 9am and after 5pm. If you're staying in an IRB rental and want to do an early morning or sunset walk with your dog, this is the move — the beach is gorgeous, the crowds are minimal, and your dog will never let you sleep in again. Both the [Indian Rocks Beach vacation rental](https://seaandcityrentals.com/listings/irb-a) and the [Indian Rocks Beach coastal home](https://seaandcityrentals.com/listings/irb-b) are walk-to-beach properties that work well for pet-owners who want quick beach access at the right hours.
+Pets aren't allowed on the sand in Indian Rocks Beach at any hour, and [the city's fine is $500](https://indian-rocks-beach.com/our-community/visitors-welcome). Dogs are also banned from Pinellas County beaches, including Fred Howard Park and Sand Key, with one exception: the dog beach at Fort De Soto.
+
+You can still bring your dog on a beach trip. Our [Indian Rocks Beach vacation rentals](https://www.seaandcityrentals.com/indian-rocks-beach-vacation-rentals) are pet friendly, the neighborhood streets are good for leashed walks, and the city has a dog park. Plan a half-day at Honeymoon Island or Fort De Soto for beach time.
 
 ## Anderson Park — Tarpon Springs
 
@@ -33,5 +35,5 @@ A quieter option with lake access, picnic shelters, and a relaxed atmosphere tha
 * Bring fresh water — dogs dehydrate fast in Florida heat, and saltwater makes it worse
 * Pack a portable bowl and a shade tent if your dog isn't used to direct sun
 * Rinse your dog off after saltwater — it dries out their coat and can irritate skin
-* Check local leash laws before you go — rules vary by beach and time of day
+* Check local leash laws before you go — rules vary by beach
 * Bring a towel (for them — you'll share yours anyway)

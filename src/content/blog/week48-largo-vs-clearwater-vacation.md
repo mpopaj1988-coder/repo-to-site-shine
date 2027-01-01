@@ -40,11 +40,11 @@ Many families choose Largo because it provides quick access to the beaches witho
 
 For families traveling with children, Largo often offers better overall value. Vacation rentals in Largo frequently provide multiple bedrooms, full kitchens, outdoor entertainment areas, and private pools — while Clearwater Beach remains only a short drive away.
 
-If your group is larger, our [Clearwater pool home that sleeps 14](https://seaandcityrentals.com/listings/clearwater) is 9 minutes from Clearwater Beach and 20 minutes from Tampa airport.
+If your group is larger, our [Clearwater pool home that sleeps 14](https://www.seaandcityrentals.com/listings/clearwater) is 9 minutes from Clearwater Beach and 20 minutes from Tampa airport.
 
 ## Best of Both Worlds
 
-One of the biggest advantages of staying in Largo is flexibility. Guests can enjoy beach days in Clearwater, sunsets at [Indian Rocks Beach](https://seaandcityrentals.com/listings/irb-a), and dining in St. Petersburg while returning each evening to a larger, more private vacation home.
+One of the biggest advantages of staying in Largo is flexibility. Guests can enjoy beach days in Clearwater, sunsets at [Indian Rocks Beach](https://www.seaandcityrentals.com/listings/irb-a), and dining in St. Petersburg while returning each evening to a larger, more private vacation home.
 
 ## Final Verdict
 
@@ -54,6 +54,6 @@ Choose Largo if you want more space, better value, and a relaxing home base clos
 
 Many families find that Largo provides the ideal balance between convenience and comfort.
 
-[Sea & City Rentals](https://seaandcityrentals.com/properties) offers vacation homes throughout Largo and the surrounding Gulf Coast communities, making it easy to enjoy everything Clearwater and Indian Rocks Beach have to offer.
+[Sea & City Rentals](https://www.seaandcityrentals.com/properties) offers vacation homes throughout Largo and the surrounding Gulf Coast communities, making it easy to enjoy everything Clearwater and Indian Rocks Beach have to offer.
 
-[Sea & City Rentals](https://seaandcityrentals.com) — book direct and save.
+[Sea & City Rentals](https://www.seaandcityrentals.com) — book direct and save.
