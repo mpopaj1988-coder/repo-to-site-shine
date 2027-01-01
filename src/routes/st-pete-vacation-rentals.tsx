@@ -10,7 +10,7 @@ const PATH = "/st-pete-vacation-rentals";
 const URL = `${SITE_URL}${PATH}`;
 const TITLE = "St. Pete Vacation Rentals Near Downtown | Book Direct";
 const DESCRIPTION =
-  "Four St. Pete vacation rentals by Crescent Lake, 5 minutes from downtown, with free parking and pets welcome. One has a private hot tub. Book direct.";
+  "Four St. Pete vacation rentals by Crescent Lake, 5 minutes from downtown, with free parking and pets welcome. Two have a private hot tub. Book direct.";
 
 const ORDER = ["stpete-sunsoaked", "stpete-modern", "stpete-hottub", "stpete-patio"];
 const stpeteHomes = properties
@@ -178,8 +178,8 @@ function StPeteRentals() {
           the largest, with two king beds and a sofa bed for up to 6. For two people, the{" "}
           {link("stpete-modern", "one-bedroom with a private balcony")} is the quiet choice. If you
           want a hot tub, the {link("stpete-hottub", "hot tub bungalow")} has its own tub and a
-          fenced patio with a grill. The {link("stpete-patio", "art-filled one-bedroom")} has a game room
-          and three beds. Both sleep 4.
+          fenced patio with a grill. The {link("stpete-patio", "art-filled top-floor one-bedroom")} has a
+          private hot tub and fenced yard too, plus a dartboard game room. Both sleep 4.
           Every home has a full kitchen, fast Wi-Fi and a smart TV.
         </p>
       </section>
