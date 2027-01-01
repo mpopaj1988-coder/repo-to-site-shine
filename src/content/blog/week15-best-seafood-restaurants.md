@@ -28,10 +28,6 @@ Stone crab season runs October–May. If your trip overlaps, don't skip it — [
 
 Waterfront dining on the Intracoastal with a kitchen that takes seafood seriously. Chef-driven preparations, thoughtful wine list, and a dog-friendly patio. The mahi and stone crab (in season) are highlights.
 
-### Sea Salt — Downtown St. Pete
-
-The most ambitious seafood restaurant in the St. Pete area. Chef Roger Radwan's menu showcases Gulf seafood alongside global influences. Make a reservation. Sit at the bar if you're solo and ask what's fresh.
-
 ### The Castaway — St. Pete Beach
 
 A waterfront institution with fresh catch specials that change daily, a raw bar, and a setting that reminds you why you came here. The whole Florida red snapper when it's available is exceptional.
@@ -43,3 +39,5 @@ If your trip overlaps with stone crab season, you are fortunate. Florida stone c
 ## A Note on Fresh vs. Frozen
 
 Ask. Any good seafood restaurant in this area will tell you exactly what's fresh local catch and what's not. The grouper, snapper, and mahi are frequently local and fresh. Locals ask. You should too.
+
+Staying in the city instead of on the beach? Our [Modern Retreat](https://www.seaandcityrentals.com/listings/stpete-modern) in St. Pete is a one-bedroom for two with a chef's kitchen and a private balcony, minutes from the St. Pete Pier and Central Avenue dining. For a group of up to six, the [Sun-Soaked 2BR condo](https://www.seaandcityrentals.com/listings/stpete-sunsoaked) is steps from Central Ave restaurants.

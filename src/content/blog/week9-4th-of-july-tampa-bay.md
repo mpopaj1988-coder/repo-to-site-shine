@@ -16,6 +16,8 @@ Clearwater Beach hosts one of the biggest Fourth of July celebrations on the Gul
 
 Downtown St. Petersburg puts on a fireworks show over Tampa Bay, typically launched from the waterfront near the St. Pete Pier. The views from the pier, from Vinoy Park, and from waterfront restaurants are excellent. This show attracts a slightly older, more local crowd.
 
+Staying downtown? Our [Modern Retreat](https://www.seaandcityrentals.com/listings/stpete-modern) is minutes from the St. Pete Pier, and the [Sun-Soaked 2BR condo](https://www.seaandcityrentals.com/listings/stpete-sunsoaked) is about a five-minute Uber away, so you can skip the hunt for parking.
+
 ### Safety Harbor / Philippe Park
 
 For a lower-key Fourth, Safety Harbor shoots fireworks over Old Tampa Bay — Philippe Park is a great viewing spot with room to spread out, and the community vibe is warm and festive without the crowds of the big beach events.

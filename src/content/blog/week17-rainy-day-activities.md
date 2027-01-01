@@ -12,6 +12,8 @@ Rainy afternoons are temporary — storms typically clear in 60–90 minutes. [B
 
 One of the great art museums in the South. The building itself — designed with a flowing geodesic glass structure — is remarkable. Inside, one of the largest collections of Dali's work outside of Spain. Budget two hours minimum. The gift shop is excellent.
 
+If you're staying downtown, the museum is a short ride away: our [Modern Retreat](https://www.seaandcityrentals.com/listings/stpete-modern) is minutes from the waterfront museums, and the [Art & Character bungalow](https://www.seaandcityrentals.com/listings/stpete-patio), with its dartboard game room, is a good place to wait out a storm with friends.
+
 ## 2. Clearwater Marine Aquarium
 
 If you haven't been and the weather is driving you indoors, this is the most obvious call. A genuine marine rescue facility, not just an aquarium — the dolphins and sea turtles here are resident animals that couldn't survive in the wild. Educational, moving, and well worth the afternoon.
@@ -24,13 +26,13 @@ Kings Dining & Entertainment has locations in both St. Pete and Tampa — upscal
 
 The Tampa Bay area has a solid escape room scene. Escape Countdown in St. Pete and Trapped Escape Room in Tampa are both well-reviewed. Good for groups, teens who've run out of beach energy, or couples who want a competitive afternoon. Most rooms accommodate 4–8 people and run about an hour.
 
-## 5. Museum of Science & Industry (MOSI) — Tampa
+## 5. MOSI (Museum of Science & Innovation) — Tampa
 
-Tampa's science museum has exhibits ranging from a butterfly garden to a hurricane simulator to a planetarium. Great for families when the beach isn't an option. The IMAX theater is worth checking what's showing.
+Tampa's science museum, renamed in 2026 from the Museum of Science & Industry, is packed with hands-on exhibits. Great for families when the beach isn't an option. Its newer digital dome theater, one of the largest planetariums in the country, is worth checking what's showing.
 
-## 6. Locale Market — St. Pete
+## 6. The Chihuly Collection — St. Pete
 
-A long, leisurely lunch at Locale Market during a rainstorm is genuinely enjoyable. The food hall format means everyone picks exactly what they want, the quality is consistently high, and there's no reason to rush. Order wine and wait out the storm in comfort.
+Dale Chihuly's glass art fills a gallery on Central Avenue, and a ticket also gets you into a live glassblowing demonstration at the Morean Arts Center's glass studio across the street. It's a great way to spend a stormy hour. Check the demonstration schedule before you go.
 
 ## 7. Craft Brewery Afternoon
 
