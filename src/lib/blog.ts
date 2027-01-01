@@ -32,6 +32,8 @@ export type BlogPostMeta = {
   title: string;
   description: string;
   publishDate: string; // ISO date (YYYY-MM-DD)
+  /** Date of the last real edit (YYYY-MM-DD), if the post changed after it was published. */
+  updated?: string;
   author?: string;
   cover?: string;
   tags?: string[];
@@ -61,6 +63,7 @@ function parseAll(): BlogPost[] {
       title: String(data.title ?? slug),
       description: String(data.description ?? ""),
       publishDate: String(data.publishDate ?? "1970-01-01"),
+      updated: data.updated ? String(data.updated) : undefined,
       author: data.author ? String(data.author) : undefined,
       cover: data.cover ? String(data.cover) : undefined,
       tags: Array.isArray(data.tags) ? data.tags.map(String) : undefined,
@@ -91,4 +94,12 @@ export function getPostBySlug(slug: string): BlogPost | undefined {
 
 export function getAllPostSlugsForSitemap(): string[] {
   return ALL_POSTS.filter((p) => isPublished(p)).map((p) => p.slug);
+}
+
+/** Published posts with the date each last really changed, for the sitemap. */
+export function getPostsForSitemap(): { slug: string; lastmod: string }[] {
+  return ALL_POSTS.filter((p) => isPublished(p)).map((p) => ({
+    slug: p.slug,
+    lastmod: p.updated && p.updated > p.publishDate ? p.updated : p.publishDate,
+  }));
 }

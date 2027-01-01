@@ -10,6 +10,7 @@ const GUIDE_TO_LOCATIONS: Record<string, string[]> = {
   tampa: ["Tampa"],
   "st-petersburg": ["St. Petersburg"],
   "clearwater-beach": ["Clearwater", "Largo", "Indian Rocks Beach"],
+  "indian-rocks-beach": ["Indian Rocks Beach", "Largo"],
 };
 
 function propertiesForGuide(slug: string) {
@@ -26,7 +27,9 @@ export const Route = createFileRoute("/explore/$slug")({
   head: ({ loaderData }) => {
     const g = loaderData?.guide;
     if (!g) return { meta: [{ title: "Neighborhood Guide — Sea & City Rentals" }] };
-    const title = `${g.city} Travel Guide: Beaches, Food & Things to Do`;
+    const longTitle = `${g.city} Travel Guide: Beaches, Food & Things to Do`;
+    // Keep titles under 60 characters so Google shows them whole.
+    const title = longTitle.length <= 60 ? longTitle : `${g.city} Guide: Food, Beaches & Things to Do`;
     const description = g.intro.slice(0, 158);
     const url = `${SITE_URL}/explore/${g.slug}`;
     const allAttractionNames = g.sections.flatMap((s) => s.items.map((i) => i.name));

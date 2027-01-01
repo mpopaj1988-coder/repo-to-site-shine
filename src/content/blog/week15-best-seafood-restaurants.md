@@ -2,6 +2,7 @@
 title: "Best Seafood Restaurants in Clearwater and St. Pete"
 description: "The grouper is fresh, the stone crab claws are cracked that morning, and the shrimp have never seen a freezer. Here's where to eat seafood in Clearwater and St. Pete."
 publishDate: "2026-08-14"
+updated: "2027-01-01"
 author: "Sea & City Rentals"
 ---
 You're on the Gulf Coast. The water is right there. The grouper is fresh, the stone crab claws are cracked that morning, and the shrimp have never seen a freezer. Eating mediocre seafood here would be a choice, and we're not going to let that happen to you.

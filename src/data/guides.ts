@@ -1,6 +1,7 @@
 import guideTampa from "@/assets/guide-tampa.jpg?format=webp&quality=85&as=url";
 import guideStpete from "@/assets/guide-stpete.jpg?format=webp&quality=85&as=url";
 import guideClearwater from "@/assets/guide-clearwater.jpg?format=webp&quality=85&as=url";
+import guideIrb from "@/assets/hero-irb.jpg?format=webp&quality=85&as=url";
 
 export type GuideItem = {
   type: string;
@@ -782,6 +783,208 @@ export const guides: Guide[] = [
       { label: "Tampa International Airport", minutes: 35 },
       { label: "St. Petersburg downtown", minutes: 35 },
       { label: "Indian Rocks Beach", minutes: 15 },
+    ],
+  },
+  {
+    slug: "indian-rocks-beach",
+    city: "Indian Rocks Beach",
+    state: "FL",
+    tagline: "A small, quiet Gulf beach town between Clearwater and St. Pete, with local seafood, a water park and easy sunsets.",
+    hero: guideIrb,
+    heroAlt: "Indian Rocks Beach Florida Gulf beach and sand",
+    intro: "Indian Rocks Beach restaurants, beaches and things to do, from a host with two homes in town: where we eat, where to swim, and what's worth the short drive.",
+    knownFor: [
+      "Quiet public beach accesses along Gulf Boulevard",
+      "Fresh Gulf seafood on Gulf Boulevard",
+      "Splash Harbour Water Park",
+      "Gulf sunsets without the Clearwater crowds",
+      "The Suncoast Beach Trolley along Gulf Boulevard",
+      "Dolphins in the Intracoastal Waterway",
+    ],
+    sections: [
+      {
+        heading: "Where to Eat",
+        items: [
+          {
+            type: "Beach Seafood Shack",
+            name: "The Original Crabby Bill's",
+            desc: "The town's best-known seafood spot, a few steps from the beach. Crab legs, smoked fish dip and live music most evenings.",
+            detail: "📍 401 Gulf Blvd",
+          },
+          {
+            type: "Local Seafood Favorite",
+            name: "Guppy's On the Beach",
+            desc: "Upscale but relaxed seafood across the street from the beach. Book for dinner, because there's usually a wait.",
+            detail: "📍 1701 Gulf Blvd",
+          },
+          {
+            type: "Casual Seafood",
+            name: "Keegan's Seafood Grille",
+            desc: "A longtime local spot known for grouper cheeks and she-crab soup. No reservations, so come early.",
+            detail: "📍 1519 Gulf Blvd",
+          },
+          {
+            type: "Pizza",
+            name: "Slyce Indian Rocks Beach",
+            desc: "Pizza by the slice or whole pies, gluten-free crust, garlic knots and a full bar. Easy with kids.",
+            detail: "📍 311 Gulf Blvd",
+          },
+          {
+            type: "Bakery & Coffee",
+            name: "Pipo & Betty's Bakery",
+            desc: "Pastries, breakfast sandwiches and lattes near the beach. The line moves fast. Open mornings until 2 PM.",
+            detail: "📍 435 Gulf Blvd",
+          },
+          {
+            type: "Breakfast & Deli",
+            name: "Indian Rocks Cafe Deli & Market",
+            desc: "Coffee, breakfast, sandwiches and açaí bowls, made to order. Dogs are welcome.",
+            detail: "📍 1401 Gulf Blvd",
+          },
+        ],
+        tip: {
+          title: "🦀 Local Tip",
+          body: "Most of the town's restaurants are on Gulf Boulevard, so from our homes you can walk to dinner and skip the parking.",
+        },
+      },
+      {
+        heading: "Nearest Beaches",
+        items: [
+          {
+            type: "Your Home Beach",
+            name: "Indian Rocks Beach",
+            desc: "Wide, soft sand and calm Gulf water, reached from public access points along Gulf Boulevard. Quieter than Clearwater Beach.",
+            detail: "📍 Gulf Blvd beach accesses",
+          },
+          {
+            type: "Boardwalk & Beach",
+            name: "Town Square Nature Park",
+            desc: "A short mangrove boardwalk with beach access, picnic tables and restrooms in Indian Shores, just south of town.",
+            detail: "📍 23 191st Ave, Indian Shores",
+          },
+          {
+            type: "Big Beach Day",
+            name: "Clearwater Beach",
+            desc: "White sand, Pier 60 and the sunset festival. About 20 minutes north by car.",
+            detail: "📍 Pier 60, Clearwater Beach",
+          },
+          {
+            type: "Dog Beach",
+            name: "Honeymoon Island State Park",
+            desc: "Dogs aren't allowed on Indian Rocks Beach, but this state park off Dunedin has a dog beach.",
+            detail: "📍 Dunedin",
+          },
+          {
+            type: "Dog Beach & Nature",
+            name: "Fort De Soto Park",
+            desc: "A large county park at the southern tip of Pinellas with beaches, trails and a dog beach.",
+            detail: "📍 Tierra Verde",
+          },
+        ],
+        tip: {
+          title: "🌅 Beach Tip",
+          body: "City beach parking costs $4.50 an hour from 8 AM to 10 PM. If you're staying within walking distance, leave the car at home.",
+        },
+      },
+      {
+        heading: "Nightlife",
+        items: [
+          {
+            type: "Beach Bar",
+            name: "Hurricane Eddie's",
+            desc: "A relaxed beach bar with live music, trivia nights and a kitchen open until 10 PM.",
+            detail: "📍 1407 Gulf Blvd",
+          },
+          {
+            type: "Live Music & Seafood",
+            name: "The Original Crabby Bill's",
+            desc: "Live bands most evenings and cold drinks on the deck.",
+            detail: "📍 401 Gulf Blvd",
+          },
+          {
+            type: "Waterfront Bar",
+            name: "Caddy's Indian Shores",
+            desc: "Two bars on the Intracoastal with live music and sunset views. A short drive south.",
+            detail: "📍 20025 Gulf Blvd, Indian Shores",
+          },
+        ],
+        tip: {
+          title: "🎶 Nightlife Tip",
+          body: "Indian Rocks Beach winds down early. For a late night out, head to downtown St. Pete and Central Avenue.",
+        },
+      },
+      {
+        heading: "Fitness & Wellness",
+        items: [
+          {
+            type: "Walk & Bike",
+            name: "Fred Marquis Pinellas Trail",
+            desc: "A 38-mile paved trail from St. Petersburg to Tarpon Springs. The nearest stretch is about 5 minutes by car.",
+            detail: "📍 Trail access in Largo",
+          },
+          {
+            type: "Nature Park",
+            name: "George C. McGough Nature Park",
+            desc: "Boardwalks, a turtle pond, a birds of prey exhibit and a pier on the Intracoastal. Great with kids.",
+            detail: "📍 11901 146th St N, Largo",
+          },
+          {
+            type: "Picnic Park",
+            name: "Chief Chic-A-Si Park",
+            desc: "A small, shaded city park in town, good for a picnic or a barbecue.",
+            detail: "📍 4th Ave N & 2nd St",
+          },
+        ],
+        tip: {
+          title: "🚲 Active Tip",
+          body: "Early morning is the best time for a beach walk. It's cooler and quieter, and you may spot dolphins offshore.",
+        },
+      },
+      {
+        heading: "Things To Do",
+        items: [
+          {
+            type: "Water Park",
+            name: "Splash Harbour Water Park",
+            desc: "Slides, a lazy river and splash zones for small kids, with mini golf next door. Buy tickets ahead.",
+            detail: "📍 399 2nd St",
+          },
+          {
+            type: "Wildlife",
+            name: "Seaside Seabird Sanctuary",
+            desc: "A nonprofit bird rescue where you can see pelicans and other rescued seabirds up close.",
+            detail: "📍 18328 Gulf Blvd, Indian Shores",
+          },
+          {
+            type: "Aquarium",
+            name: "Clearwater Marine Aquarium",
+            desc: "The rescue aquarium from Dolphin Tale, with dolphins, sea turtles and otters. About 15 minutes away.",
+            detail: "📍 249 Windward Passage, Clearwater",
+          },
+          {
+            type: "Boardwalk & Shops",
+            name: "John's Pass Village & Boardwalk",
+            desc: "Shops, seafood, boat tours and fishing charters on the water. About 25 minutes south.",
+            detail: "📍 12945 Village Blvd, Madeira Beach",
+          },
+          {
+            type: "Getting Around",
+            name: "Suncoast Beach Trolley",
+            desc: "The county trolley runs along Gulf Boulevard between Clearwater and St. Pete Beach, with stops in town.",
+            detail: "📍 Stops along Gulf Blvd",
+          },
+        ],
+        tip: {
+          title: "🐬 Local Tip",
+          body: "Sea turtles nest here from May 1 to October 31. In the evening, fill in holes and knock down sandcastles so they can cross the beach.",
+        },
+      },
+    ],
+    driveTimes: [
+      { label: "Clearwater Marine Aquarium", minutes: 15 },
+      { label: "Pier 60, Clearwater Beach", minutes: 20 },
+      { label: "John's Pass Village", minutes: 25 },
+      { label: "Largo pool home", minutes: 5 },
     ],
   },
 ];

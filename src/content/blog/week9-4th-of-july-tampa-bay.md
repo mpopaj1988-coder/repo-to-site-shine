@@ -2,6 +2,7 @@
 title: "4th of July in Tampa Bay: Fireworks, Events & Where to Stay"
 description: "Fourth of July on the Gulf Coast is the real deal — fireworks over the water, watercraft parades, and warm summer nights. Here's how to make the most of it."
 publishDate: "2026-07-03"
+updated: "2027-01-01"
 author: "Sea & City Rentals"
 ---
 Fourth of July on the Gulf Coast is the real deal. Fireworks over the water, patriotic beach crowds, watercraft parades on the Intracoastal, and the kind of warm summer night that makes you glad to be wherever you are.

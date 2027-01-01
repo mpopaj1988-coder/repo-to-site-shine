@@ -41,9 +41,8 @@ export function Footer() {
             Locations
           </p>
           <ul className="mt-5 space-y-3 text-sm text-white/85">
-            <li>St. Petersburg, FL</li>
-            <li>Clearwater, FL</li>
-            <li>Largo, FL</li>
+            <li><Link to="/st-pete-vacation-rentals" className="hover:text-[var(--color-sea)]">St. Petersburg, FL</Link></li>
+            <li><Link to="/clearwater-vacation-rentals" className="hover:text-[var(--color-sea)]">Clearwater &amp; Largo pool homes</Link></li>
             <li><Link to="/indian-rocks-beach-vacation-rentals" className="hover:text-[var(--color-sea)]">Indian Rocks Beach, FL</Link></li>
           </ul>
           <p className="mt-8 text-xs font-semibold uppercase tracking-[0.25em] text-white/60">
@@ -59,6 +58,7 @@ export function Footer() {
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-6 py-6 text-xs text-white/50 sm:flex-row lg:px-10">
           <p>© {new Date().getFullYear()} Sea &amp; City Rentals. All rights reserved.</p>
+          <p className="flex gap-4"><Link to="/privacy" className="hover:text-white">Privacy</Link><Link to="/terms" className="hover:text-white">Booking terms</Link></p>
           <p>Florida vacation rentals · Tampa Bay · St. Pete · Gulf Beaches</p>
         </div>
       </div>

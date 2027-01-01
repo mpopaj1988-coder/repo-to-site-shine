@@ -26,6 +26,7 @@ const GUIDE_TO_LOCATIONS: Record<string, string[]> = {
   tampa: ["Tampa"],
   "st-petersburg": ["St. Petersburg"],
   "clearwater-beach": ["Clearwater", "Largo", "Indian Rocks Beach"],
+  "indian-rocks-beach": ["Indian Rocks Beach", "Largo"],
 };
 
 function topStayForGuide(slug: string): Property | null {

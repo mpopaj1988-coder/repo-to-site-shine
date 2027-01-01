@@ -10,14 +10,18 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as UnsubscribeRouteImport } from './routes/unsubscribe'
+import { Route as TermsRouteImport } from './routes/terms'
+import { Route as StPeteVacationRentalsRouteImport } from './routes/st-pete-vacation-rentals'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as RobotsDottxtRouteImport } from './routes/robots[.]txt'
 import { Route as ReviewsRouteImport } from './routes/reviews'
 import { Route as PropertiesRouteImport } from './routes/properties'
+import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as MapRouteImport } from './routes/map'
 import { Route as IndianRocksBeachVacationRentalsRouteImport } from './routes/indian-rocks-beach-vacation-rentals'
 import { Route as ExploreRouteImport } from './routes/explore'
 import { Route as ContactRouteImport } from './routes/contact'
+import { Route as ClearwaterVacationRentalsRouteImport } from './routes/clearwater-vacation-rentals'
 import { Route as CancelBookingRouteImport } from './routes/cancel-booking'
 import { Route as BlogRouteImport } from './routes/blog'
 import { Route as AboutRouteImport } from './routes/about'
@@ -63,6 +67,16 @@ const UnsubscribeRoute = UnsubscribeRouteImport.update({
   path: '/unsubscribe',
   getParentRoute: () => rootRouteImport,
 } as any)
+const TermsRoute = TermsRouteImport.update({
+  id: '/terms',
+  path: '/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StPeteVacationRentalsRoute = StPeteVacationRentalsRouteImport.update({
+  id: '/st-pete-vacation-rentals',
+  path: '/st-pete-vacation-rentals',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   id: '/sitemap.xml',
   path: '/sitemap.xml',
@@ -81,6 +95,11 @@ const ReviewsRoute = ReviewsRouteImport.update({
 const PropertiesRoute = PropertiesRouteImport.update({
   id: '/properties',
   path: '/properties',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MapRoute = MapRouteImport.update({
@@ -104,6 +123,12 @@ const ContactRoute = ContactRouteImport.update({
   path: '/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ClearwaterVacationRentalsRoute =
+  ClearwaterVacationRentalsRouteImport.update({
+    id: '/clearwater-vacation-rentals',
+    path: '/clearwater-vacation-rentals',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const CancelBookingRoute = CancelBookingRouteImport.update({
   id: '/cancel-booking',
   path: '/cancel-booking',
@@ -316,14 +341,18 @@ export interface FileRoutesByFullPath {
   '/about': typeof AboutRoute
   '/blog': typeof BlogRouteWithChildren
   '/cancel-booking': typeof CancelBookingRoute
+  '/clearwater-vacation-rentals': typeof ClearwaterVacationRentalsRoute
   '/contact': typeof ContactRoute
   '/explore': typeof ExploreRouteWithChildren
   '/indian-rocks-beach-vacation-rentals': typeof IndianRocksBeachVacationRentalsRoute
   '/map': typeof MapRoute
+  '/privacy': typeof PrivacyRoute
   '/properties': typeof PropertiesRoute
   '/reviews': typeof ReviewsRoute
   '/robots.txt': typeof RobotsDottxtRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/st-pete-vacation-rentals': typeof StPeteVacationRentalsRoute
+  '/terms': typeof TermsRoute
   '/unsubscribe': typeof UnsubscribeRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/blog/rss.xml': typeof BlogRssDotxmlRoute
@@ -366,14 +395,18 @@ export interface FileRoutesByTo {
   '/about': typeof AboutRoute
   '/blog': typeof BlogRouteWithChildren
   '/cancel-booking': typeof CancelBookingRoute
+  '/clearwater-vacation-rentals': typeof ClearwaterVacationRentalsRoute
   '/contact': typeof ContactRoute
   '/explore': typeof ExploreRouteWithChildren
   '/indian-rocks-beach-vacation-rentals': typeof IndianRocksBeachVacationRentalsRoute
   '/map': typeof MapRoute
+  '/privacy': typeof PrivacyRoute
   '/properties': typeof PropertiesRoute
   '/reviews': typeof ReviewsRoute
   '/robots.txt': typeof RobotsDottxtRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/st-pete-vacation-rentals': typeof StPeteVacationRentalsRoute
+  '/terms': typeof TermsRoute
   '/unsubscribe': typeof UnsubscribeRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/blog/rss.xml': typeof BlogRssDotxmlRoute
@@ -417,14 +450,18 @@ export interface FileRoutesById {
   '/about': typeof AboutRoute
   '/blog': typeof BlogRouteWithChildren
   '/cancel-booking': typeof CancelBookingRoute
+  '/clearwater-vacation-rentals': typeof ClearwaterVacationRentalsRoute
   '/contact': typeof ContactRoute
   '/explore': typeof ExploreRouteWithChildren
   '/indian-rocks-beach-vacation-rentals': typeof IndianRocksBeachVacationRentalsRoute
   '/map': typeof MapRoute
+  '/privacy': typeof PrivacyRoute
   '/properties': typeof PropertiesRoute
   '/reviews': typeof ReviewsRoute
   '/robots.txt': typeof RobotsDottxtRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/st-pete-vacation-rentals': typeof StPeteVacationRentalsRoute
+  '/terms': typeof TermsRoute
   '/unsubscribe': typeof UnsubscribeRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/blog/rss.xml': typeof BlogRssDotxmlRoute
@@ -469,14 +506,18 @@ export interface FileRouteTypes {
     | '/about'
     | '/blog'
     | '/cancel-booking'
+    | '/clearwater-vacation-rentals'
     | '/contact'
     | '/explore'
     | '/indian-rocks-beach-vacation-rentals'
     | '/map'
+    | '/privacy'
     | '/properties'
     | '/reviews'
     | '/robots.txt'
     | '/sitemap.xml'
+    | '/st-pete-vacation-rentals'
+    | '/terms'
     | '/unsubscribe'
     | '/blog/$slug'
     | '/blog/rss.xml'
@@ -519,14 +560,18 @@ export interface FileRouteTypes {
     | '/about'
     | '/blog'
     | '/cancel-booking'
+    | '/clearwater-vacation-rentals'
     | '/contact'
     | '/explore'
     | '/indian-rocks-beach-vacation-rentals'
     | '/map'
+    | '/privacy'
     | '/properties'
     | '/reviews'
     | '/robots.txt'
     | '/sitemap.xml'
+    | '/st-pete-vacation-rentals'
+    | '/terms'
     | '/unsubscribe'
     | '/blog/$slug'
     | '/blog/rss.xml'
@@ -569,14 +614,18 @@ export interface FileRouteTypes {
     | '/about'
     | '/blog'
     | '/cancel-booking'
+    | '/clearwater-vacation-rentals'
     | '/contact'
     | '/explore'
     | '/indian-rocks-beach-vacation-rentals'
     | '/map'
+    | '/privacy'
     | '/properties'
     | '/reviews'
     | '/robots.txt'
     | '/sitemap.xml'
+    | '/st-pete-vacation-rentals'
+    | '/terms'
     | '/unsubscribe'
     | '/blog/$slug'
     | '/blog/rss.xml'
@@ -620,14 +669,18 @@ export interface RootRouteChildren {
   AboutRoute: typeof AboutRoute
   BlogRoute: typeof BlogRouteWithChildren
   CancelBookingRoute: typeof CancelBookingRoute
+  ClearwaterVacationRentalsRoute: typeof ClearwaterVacationRentalsRoute
   ContactRoute: typeof ContactRoute
   ExploreRoute: typeof ExploreRouteWithChildren
   IndianRocksBeachVacationRentalsRoute: typeof IndianRocksBeachVacationRentalsRoute
   MapRoute: typeof MapRoute
+  PrivacyRoute: typeof PrivacyRoute
   PropertiesRoute: typeof PropertiesRoute
   ReviewsRoute: typeof ReviewsRoute
   RobotsDottxtRoute: typeof RobotsDottxtRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
+  StPeteVacationRentalsRoute: typeof StPeteVacationRentalsRoute
+  TermsRoute: typeof TermsRoute
   UnsubscribeRoute: typeof UnsubscribeRoute
   EmailUnsubscribeRoute: typeof EmailUnsubscribeRoute
   GuestgrowthSampleRoute: typeof GuestgrowthSampleRoute
@@ -672,6 +725,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof UnsubscribeRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/terms': {
+      id: '/terms'
+      path: '/terms'
+      fullPath: '/terms'
+      preLoaderRoute: typeof TermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/st-pete-vacation-rentals': {
+      id: '/st-pete-vacation-rentals'
+      path: '/st-pete-vacation-rentals'
+      fullPath: '/st-pete-vacation-rentals'
+      preLoaderRoute: typeof StPeteVacationRentalsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/sitemap.xml': {
       id: '/sitemap.xml'
       path: '/sitemap.xml'
@@ -700,6 +767,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PropertiesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/map': {
       id: '/map'
       path: '/map'
@@ -726,6 +800,13 @@ declare module '@tanstack/react-router' {
       path: '/contact'
       fullPath: '/contact'
       preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clearwater-vacation-rentals': {
+      id: '/clearwater-vacation-rentals'
+      path: '/clearwater-vacation-rentals'
+      fullPath: '/clearwater-vacation-rentals'
+      preLoaderRoute: typeof ClearwaterVacationRentalsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/cancel-booking': {
@@ -1032,14 +1113,18 @@ const rootRouteChildren: RootRouteChildren = {
   AboutRoute: AboutRoute,
   BlogRoute: BlogRouteWithChildren,
   CancelBookingRoute: CancelBookingRoute,
+  ClearwaterVacationRentalsRoute: ClearwaterVacationRentalsRoute,
   ContactRoute: ContactRoute,
   ExploreRoute: ExploreRouteWithChildren,
   IndianRocksBeachVacationRentalsRoute: IndianRocksBeachVacationRentalsRoute,
   MapRoute: MapRoute,
+  PrivacyRoute: PrivacyRoute,
   PropertiesRoute: PropertiesRoute,
   ReviewsRoute: ReviewsRoute,
   RobotsDottxtRoute: RobotsDottxtRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
+  StPeteVacationRentalsRoute: StPeteVacationRentalsRoute,
+  TermsRoute: TermsRoute,
   UnsubscribeRoute: UnsubscribeRoute,
   EmailUnsubscribeRoute: EmailUnsubscribeRoute,
   GuestgrowthSampleRoute: GuestgrowthSampleRoute,

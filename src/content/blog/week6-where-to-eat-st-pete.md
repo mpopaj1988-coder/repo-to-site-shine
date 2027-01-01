@@ -2,6 +2,7 @@
 title: "Where to Eat in St. Pete: Local Favorites by Neighborhood"
 description: "A neighborhood-by-neighborhood guide to the best restaurants in St. Petersburg FL — heavy on places locals actually go, light on tourist traps."
 publishDate: "2026-06-12"
+updated: "2027-01-01"
 author: "Sea & City Rentals"
 ---
 *Updated December 2026: we took out restaurants that have closed since this guide first ran and added newer favorites.*

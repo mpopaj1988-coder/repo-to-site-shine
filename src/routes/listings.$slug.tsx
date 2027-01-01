@@ -9,6 +9,7 @@ import { Bath, BedDouble, Users, Star, MapPin, BookOpen, ChevronLeft, ChevronRig
 import { PropertyGallery } from "@/components/site/PropertyGallery";
 import { getListingPricing, getListingReviews, getListingAvailability, type Pricing, type ReviewItem, type CalendarDay } from "@/lib/hospitable.functions";
 import { track } from "@/lib/analytics";
+import { MAX_PETS, PET_FEE_PER_PET } from "@/data/pets";
 
 export const Route = createFileRoute("/listings/$slug")({
   validateSearch: (search: Record<string, string>) => ({
@@ -42,7 +43,6 @@ export const Route = createFileRoute("/listings/$slug")({
   head: ({ loaderData }) => {
     const p = loaderData?.property;
     const pricing = loaderData?.pricing ?? null;
-    const reviews = loaderData?.reviews ?? [];
     if (!p) return { meta: [{ title: "Listing — Sea & City Rentals" }] };
     const title = p.seoTitle;
     const desc = `${p.tagline} ${p.description}`.slice(0, 158);
@@ -54,9 +54,9 @@ export const Route = createFileRoute("/listings/$slug")({
       "@context": "https://schema.org",
       "@type": "VacationRental",
       "@id": `${url}#lodging`,
-      name: p.title,
+      name: p.heading,
       description: p.longDescription,
-      image: p.images,
+      image: p.images.map((src) => (src.startsWith("http") ? src : `${SITE_URL}${src}`)),
       address: { "@type": "PostalAddress", addressLocality: p.location.split(",")[0].trim(), addressRegion: "FL", addressCountry: "US" },
       geo: p.lat && p.lng ? { "@type": "GeoCoordinates", latitude: p.lat, longitude: p.lng } : undefined,
       telephone: PHONE,
@@ -80,16 +80,9 @@ export const Route = createFileRoute("/listings/$slug")({
       numberOfRooms: p.bedrooms,
       occupancy: { "@type": "QuantitativeValue", maxValue: p.sleeps },
       amenityFeature: p.amenities.map((a) => ({ "@type": "LocationFeatureSpecification", name: a })),
-      aggregateRating: p.reviews > 0 ? { "@type": "AggregateRating", ratingValue: p.rating, reviewCount: p.reviews } : undefined,
-      review: reviews.length > 0
-        ? reviews.map((r) => ({
-            "@type": "Review",
-            reviewRating: { "@type": "Rating", ratingValue: r.rating, bestRating: 5 },
-            author: { "@type": "Person", name: "Verified guest" },
-            datePublished: r.date,
-            reviewBody: r.text.length > 500 ? r.text.slice(0, 497) + "…" : r.text,
-          }))
-        : undefined,
+      // Ratings and reviews come from Airbnb and other booking sites. Google's review rules
+      // don't allow marking up ratings gathered from other websites, so they stay visible on
+      // the page but are left out of this structured data.
     };
     if (pricing) {
       ld.priceRange = `$${pricing.min}-$${pricing.max}`;
@@ -176,14 +169,14 @@ export const Route = createFileRoute("/listings/$slug")({
 });
 
 // Map property location -> neighborhood guide slug.
-// Largo / Indian Rocks Beach / Clearwater all roll up to the Clearwater Beach guide;
+// Largo / Clearwater roll up to the Clearwater Beach guide; Indian Rocks Beach has its own;
 // St. Petersburg -> st-petersburg; Tampa -> tampa.
 const LOCATION_TO_GUIDE: Record<string, string> = {
   "Tampa": "tampa",
   "St. Petersburg": "st-petersburg",
   "Clearwater": "clearwater-beach",
   "Largo": "clearwater-beach",
-  "Indian Rocks Beach": "clearwater-beach",
+  "Indian Rocks Beach": "indian-rocks-beach",
 };
 
 function guideForProperty(location: string) {
@@ -447,6 +440,7 @@ function ListingPage() {
             <ul className="mt-6 space-y-3 border-t border-border pt-5 text-sm text-muted-foreground">
               <li className="flex items-start gap-2"><span>💰</span> Save up to 15% vs. Airbnb</li>
               <li className="flex items-start gap-2"><span>💬</span> Direct line to your host</li>
+              <li className="flex items-start gap-2"><span>🐾</span> Pets welcome: up to {MAX_PETS}, ${PET_FEE_PER_PET} per pet per stay</li>
             </ul>
             <div className="mt-5 border-t border-border pt-4">
               <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[var(--color-sea)]">
