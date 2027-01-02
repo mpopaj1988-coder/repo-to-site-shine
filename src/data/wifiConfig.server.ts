@@ -226,7 +226,7 @@ export const WIFI_CONFIG: Record<string, PropertyHouseInfo> = {
 
   "stpete-sunsoaked": {
     propertyName: "Sun-Soaked St. Pete (Apt 1)",
-    wifiNetwork: "spectrumD3",
+    wifiNetwork: "spectrum-setup-D3",
     wifiPassword: "marbletheory468",
     checkInTime: "3:00 PM",
     checkoutTime: "11:00 AM",
@@ -251,7 +251,7 @@ export const WIFI_CONFIG: Record<string, PropertyHouseInfo> = {
 
   "stpete-modern": {
     propertyName: "Modern Retreat St. Pete (Apt 2)",
-    wifiNetwork: "spectrumD3",
+    wifiNetwork: "spectrum-setup-D3",
     wifiPassword: "marbletheory468",
     checkInTime: "3:00 PM",
     checkoutTime: "11:00 AM",
